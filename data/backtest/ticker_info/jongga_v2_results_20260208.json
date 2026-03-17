@@ -1,0 +1,225 @@
+{
+  "date": "2026-02-08",
+  "total_candidates": 3,
+  "filtered_count": 3,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "009830",
+      "stock_name": "한화솔루션",
+      "market": "KOSPI",
+      "signal_date": "2026-02-08",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "태양광 산업 호조 및 미국 IRA 수혜 기대감, 주가 상승 모멘텀 지속. 다만, 실적 부진 및 우주용 상용화에 대한 신중한 입장은 제한적 요인.",
+        "total": 8
+      },
+      "themes": [
+        "태양광",
+        "신재생에너지",
+        "미국 IRA"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 42000,
+      "stop_price": 40740,
+      "target_price": 44100,
+      "quantity": 99,
+      "position_size": 4158000,
+      "r_value": 250000.0,
+      "trading_value": 2169531631450,
+      "change_pct": 15.38,
+      "foreign_5d": 2718615,
+      "inst_5d": 2626971,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "핵심 먹거리 ESS 공략 나선 K배터리…북미 시장 두고 각축전",
+          "source": "연합뉴스",
+          "published_at": "2026-02-08T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015892130&office_id=001&code=009830&page=1&sm="
+        },
+        {
+          "title": "[마켓인사이트] 미국서 불어온 훈풍…韓증시 '불장 재개' 기대",
+          "source": "연합뉴스",
+          "published_at": "2026-02-08T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015892081&office_id=001&code=009830&page=1&sm="
+        },
+        {
+          "title": "머스크 한 마디에…한화솔루션 주가 '들썩' [종목+]",
+          "source": "한국경제",
+          "published_at": "2026-02-07T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005248197&office_id=015&code=009830&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "105560",
+      "stock_name": "KB금융",
+      "market": "KOSPI",
+      "signal_date": "2026-02-08",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "최대 실적 달성에도 부실 대출 증가 및 건전성 악화 우려가 존재하나, 주가 상승세가 뚜렷하고 긍정적인 실적 모멘텀이 존재함",
+        "total": 8
+      },
+      "themes": [
+        "실적 개선",
+        "금융지주",
+        "고배당/주주환원"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 149300,
+      "stop_price": 144821,
+      "target_price": 156765,
+      "quantity": 27,
+      "position_size": 4031100,
+      "r_value": 250000.0,
+      "trading_value": 581930906600,
+      "change_pct": 7.03,
+      "foreign_5d": 118555,
+      "inst_5d": 300050,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "지난해 은행 순이익 최대라지만…부실 대출도 증가",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-08T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000831703&office_id=422&code=105560&page=1&sm="
+        },
+        {
+          "title": "반환점 돈 4분기 실적 시즌…상장사 65% 기대치 밑돌아",
+          "source": "연합뉴스",
+          "published_at": "2026-02-08T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015892104&office_id=001&code=105560&page=1&sm="
+        },
+        {
+          "title": "삼성전자도 뛰어넘었다…고액 자산가들 코스닥에 뭉칫돈",
+          "source": "한국경제",
+          "published_at": "2026-02-08T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005248322&office_id=015&code=105560&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "010060",
+      "stock_name": "OCI홀딩스",
+      "market": "KOSPI",
+      "signal_date": "2026-02-08",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "일론 머스크의 우주 데이터센터 구상 발표로 태양광 테마가 강세를 보이며 OCI홀딩스 주가가 상승 모멘텀을 얻고 있음. 2월 9일 실적 발표 예정.",
+        "total": 7
+      },
+      "themes": [
+        "태양광",
+        "신재생에너지",
+        "우주항공"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 151100,
+      "stop_price": 146567,
+      "target_price": 158655,
+      "quantity": 27,
+      "position_size": 4079700,
+      "r_value": 250000.0,
+      "trading_value": 146240962650,
+      "change_pct": 9.1,
+      "foreign_5d": -3800,
+      "inst_5d": 131449,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "일론 머스크 효과에 ‘들썩’…태양광 ETF 수익률 날았다[펀드와치]",
+          "source": "이데일리",
+          "published_at": "2026-02-08T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006215204&office_id=018&code=010060&page=1&sm="
+        },
+        {
+          "title": "태양광주 춤추게 한 ‘우주 데이터센터’…시기상조 우려도 교차",
+          "source": "지디넷코리아",
+          "published_at": "2026-02-08T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0002409680&office_id=092&code=010060&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 3,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 3
+  },
+  "processing_time_ms": 67908.52308273315,
+  "updated_at": "2026-02-08T16:10:51.922391"
+}

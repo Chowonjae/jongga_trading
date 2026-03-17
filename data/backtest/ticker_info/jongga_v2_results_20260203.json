@@ -1,0 +1,507 @@
+{
+  "date": "2026-02-03",
+  "total_candidates": 7,
+  "filtered_count": 7,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "005930",
+      "stock_name": "삼성전자",
+      "market": "KOSPI",
+      "signal_date": "2026-02-03",
+      "grade": "A",
+      "score": {
+        "news": 3,
+        "volume": 3,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 0,
+        "llm_reason": "삼성전자 주가가 급등하고 HBM 매출이 큰 폭으로 증가할 것으로 예상되며, 엔비디아와의 HBM4 공급 계약이 임박하여 확실한 호재로 판단됨",
+        "total": 9
+      },
+      "themes": [
+        "AI반도체",
+        "HBM"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": false
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 167500,
+      "stop_price": 162475,
+      "target_price": 175875,
+      "quantity": 49,
+      "position_size": 8207500,
+      "r_value": 250000.0,
+      "trading_value": 5904994460482,
+      "change_pct": 11.37,
+      "foreign_5d": -15592964,
+      "inst_5d": -3800506,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "김정호 KAIST 교수 \"HBF, 2038년 HBM 수요 넘는다\"",
+          "source": "한국경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005246206&office_id=015&code=005930&page=1&sm="
+        },
+        {
+          "title": "김정호 KAIST 교수 “HBF가 2038년엔 HBM 수요 뛰어넘을 ...",
+          "source": "매일경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005631591&office_id=009&code=005930&page=1&sm="
+        },
+        {
+          "title": "'워시쇼크' 이겨낸 코스피, 최대 상승폭 기록…삼성전자 11% 불기둥",
+          "source": "한국경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005246205&office_id=015&code=005930&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "272210",
+      "stock_name": "한화시스템",
+      "market": "KOSPI",
+      "signal_date": "2026-02-03",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "우주항공청장 내정 및 방산·우주항공 테마 강세, 2025년 4분기 매출 성장 기대 등으로 긍정적 호재.",
+        "total": 9
+      },
+      "themes": [
+        "방산",
+        "우주항공"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 119500,
+      "stop_price": 115915,
+      "target_price": 125475,
+      "quantity": 34,
+      "position_size": 4063000,
+      "r_value": 250000.0,
+      "trading_value": 1569106813400,
+      "change_pct": 28.63,
+      "foreign_5d": -142351,
+      "inst_5d": 153071,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'워시쇼크' 이겨낸 코스피, 최대 상승폭 기록…삼성전자 11% 불기둥",
+          "source": "한국경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005246205&office_id=015&code=272210&page=1&sm="
+        },
+        {
+          "title": "\"방산 다음은 여기\" 우르르…李 대통령이 밀자 '주가 불기둥' [종목+...",
+          "source": "한국경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005246026&office_id=015&code=272210&page=1&sm="
+        },
+        {
+          "title": "한화시스템·CJ·LIG넥스원 회사채 수요예측에 3조원",
+          "source": "한국경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005245968&office_id=015&code=272210&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "006800",
+      "stock_name": "미래에셋증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-03",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "스페이스X xAI 인수 기대감 및 증시 활황으로 인한 실적 개선 기대감, 기관 순매수 유입",
+        "total": 9
+      },
+      "themes": [
+        "스페이스X",
+        "우주항공",
+        "증권"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 49950,
+      "stop_price": 48451,
+      "target_price": 52447,
+      "quantity": 83,
+      "position_size": 4145850,
+      "r_value": 250000.0,
+      "trading_value": 911638977175,
+      "change_pct": 24.72,
+      "foreign_5d": 709070,
+      "inst_5d": -350978,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'워시쇼크' 이겨낸 코스피, 최대 상승폭 기록…삼성전자 11% 불기둥",
+          "source": "한국경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005246205&office_id=015&code=006800&page=1&sm="
+        },
+        {
+          "title": "SGC에너지, KT·미래에셋증권과 손잡고 300MW급 AI 데이터센터...",
+          "source": "서울경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004586114&office_id=011&code=006800&page=1&sm="
+        },
+        {
+          "title": "SGC에너지, 전북에 300MW급 AI데이터센터 짓는다",
+          "source": "중앙일보",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003500880&office_id=025&code=006800&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "253590",
+      "stock_name": "네오셈",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-03",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "2026년 창사 최대 실적 및 영업이익 천억원대 전망, HBM-HBF 연계 성장 전망 등 긍정적 모멘텀이 부각되고 있음.",
+        "total": 8
+      },
+      "themes": [
+        "HBM",
+        "반도체 장비",
+        "AI 데이터센터"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 18770,
+      "stop_price": 18206,
+      "target_price": 19708,
+      "quantity": 221,
+      "position_size": 4148170,
+      "r_value": 250000.0,
+      "trading_value": 203189340995,
+      "change_pct": 27.08,
+      "foreign_5d": 529979,
+      "inst_5d": 479809,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[한경유레카 특징주] 네오셈, HBF 검사장비 시장 진입에 주목",
+          "source": "한국경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005246070&office_id=015&code=253590&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 아주IB투자 거래대금 188억 ...",
+          "source": "서울신문",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003614003&office_id=081&code=253590&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "474170",
+      "stock_name": "루미르",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-03",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "우주 데이터센터 사업 확대 및 SpaceX와의 추가 계약 기대감으로 주가 상승 모멘텀이 강하게 작용하고 있으며, 기관/외국인 수급도 긍정적이나, 발사 일정 지연 등의 리스크 존재",
+        "total": 8
+      },
+      "themes": [
+        "우주항공",
+        "위성통신"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 20250,
+      "stop_price": 19642,
+      "target_price": 21262,
+      "quantity": 205,
+      "position_size": 4151250,
+      "r_value": 250000.0,
+      "trading_value": 165818171650,
+      "change_pct": 15.32,
+      "foreign_5d": 109679,
+      "inst_5d": 38352,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 아주IB투자 거래대금 188억 ...",
+          "source": "서울신문",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003614003&office_id=081&code=474170&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 네오펙트 거래대금 무려 300억...",
+          "source": "서울신문",
+          "published_at": "2026-02-02T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613627&office_id=081&code=474170&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 네오펙트 거래대금 무려 300...",
+          "source": "서울신문",
+          "published_at": "2026-02-02T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613629&office_id=081&code=474170&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "003530",
+      "stock_name": "한화투자증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-03",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "증권주 강세, 연금 자산 성장, 토스/야놀자/디지털자산 테마 연관 등 복합적인 요인으로 긍정적 모멘텀 형성.",
+        "total": 7
+      },
+      "themes": [
+        "증권",
+        "토스",
+        "디지털자산"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 6820,
+      "stop_price": 6615,
+      "target_price": 7161,
+      "quantity": 610,
+      "position_size": 4160200,
+      "r_value": 250000.0,
+      "trading_value": 122826724810,
+      "change_pct": 12.73,
+      "foreign_5d": 1293712,
+      "inst_5d": 1730184,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "“네트워크 지킨 서클·분리 택한 테더”…美규제 엇갈린 선택",
+          "source": "한국경제TV",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001240334&office_id=215&code=003530&page=1&sm="
+        },
+        {
+          "title": "쇼크 털어낸 코스피, 급락→'급등'…삼전·닉스 '불기둥'",
+          "source": "한국경제TV",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001240256&office_id=215&code=003530&page=1&sm="
+        },
+        {
+          "title": "삼성SDI, “북미 ESS 공급 확대 기대”에 목표가 줄상향",
+          "source": "서울경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004585958&office_id=011&code=003530&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "489790",
+      "stock_name": "한화비전",
+      "market": "KOSPI",
+      "signal_date": "2026-02-03",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "단기 공급망 지연 악재 존재하나, 중장기 AI 및 스마트시티 테마 성장 기대감 유효. 기관 매수세 지속.",
+        "total": 6
+      },
+      "themes": [
+        "AI 보안",
+        "스마트시티",
+        "방산"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 63900,
+      "stop_price": 61983,
+      "target_price": 67095,
+      "quantity": 65,
+      "position_size": 4153500,
+      "r_value": 250000.0,
+      "trading_value": 145740378300,
+      "change_pct": 12.3,
+      "foreign_5d": 602685,
+      "inst_5d": 639703,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "한화비전, AI 경영시스템 국제표준…\"안전한 보안 설루션 제공\"",
+          "source": "연합뉴스",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015881196&office_id=001&code=489790&page=1&sm="
+        },
+        {
+          "title": "한화모멘텀, 홍순재 신임 대표이사 내정…\"신성장 동력 발굴\"",
+          "source": "연합뉴스",
+          "published_at": "2026-02-02T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015878961&office_id=001&code=489790&page=1&sm="
+        },
+        {
+          "title": "한화, 인적분할·주주환원 등 '호평'…시장 반응도 뜨거워",
+          "source": "한국경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005245896&office_id=015&code=489790&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 1,
+    "B": 6,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 5,
+    "KOSDAQ": 2
+  },
+  "processing_time_ms": 378089.182138443,
+  "updated_at": "2026-02-03T16:16:08.274871"
+}

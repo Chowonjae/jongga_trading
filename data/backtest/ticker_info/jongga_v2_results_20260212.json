@@ -1,0 +1,573 @@
+{
+  "date": "2026-02-12",
+  "total_candidates": 8,
+  "filtered_count": 8,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "005930",
+      "stock_name": "삼성전자",
+      "market": "KOSPI",
+      "signal_date": "2026-02-12",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 3,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "삼성전자가 세계 최초로 HBM4를 양산 출하하며 AI·데이터센터 시장 선점에 나섰고, HBM 매출이 2026년 2025년 대비 3배 이상 증가할 것으로 예상되어 확실한 호재로 판단됨.",
+        "total": 10
+      },
+      "themes": [
+        "HBM",
+        "AI반도체",
+        "디스플레이"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 178600,
+      "stop_price": 173242,
+      "target_price": 187530,
+      "quantity": 23,
+      "position_size": 4107800,
+      "r_value": 250000.0,
+      "trading_value": 7278300418200,
+      "change_pct": 6.44,
+      "foreign_5d": -15694257,
+      "inst_5d": 1982197,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "삼성전자, HBM4 양산 출하 개시…세계 최초·최고 성능(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015903620&office_id=001&code=005930&page=1&sm="
+        },
+        {
+          "title": "[특징주] 삼성전자, 6%대 급등…17만전자 넘어 18만전자 가시권(...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015903730&office_id=001&code=005930&page=1&sm="
+        },
+        {
+          "title": "판 뒤집는 '승부수' 될까…삼성전자, 세계 최초 HBM4 양산 출하 ...",
+          "source": "한국경제",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005250711&office_id=015&code=005930&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "005440",
+      "stock_name": "현대지에프홀딩스",
+      "market": "KOSPI",
+      "signal_date": "2026-02-12",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "현대백화점그룹 지배구조 개편 발표로 지배구조 단순화 및 주주환원 기대감이 높아지며 주가가 급등했고, 실적 또한 외형과 수익성 모두 성장하는 모습을 보임.",
+        "total": 7
+      },
+      "themes": [
+        "지배구조 재편",
+        "주주환원",
+        "그룹재편"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 13930,
+      "stop_price": 13512,
+      "target_price": 14626,
+      "quantity": 299,
+      "position_size": 4165070,
+      "r_value": 250000.0,
+      "trading_value": 106598366390,
+      "change_pct": 15.12,
+      "foreign_5d": 89159,
+      "inst_5d": 73357,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "현대百그룹, 현대홈쇼핑 완전자회사로…3천500억원 자사주 소각",
+          "source": "연합뉴스",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015900527&office_id=001&code=005440&page=1&sm="
+        },
+        {
+          "title": "16년만에 ‘상폐’ 예정 현대홈쇼핑…“주주들에겐 긍정적”",
+          "source": "매일경제",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005636478&office_id=009&code=005440&page=1&sm="
+        },
+        {
+          "title": "현대지에프홀딩스, 장중 10%대 강세…\"지배구조 개편 기대\"",
+          "source": "한국경제",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005250459&office_id=015&code=005440&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "071050",
+      "stock_name": "한국금융지주",
+      "market": "KOSPI",
+      "signal_date": "2026-02-12",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "한국투자증권의 순이익 2조원 달성 및 증권사들의 목표주가 상향 조정으로 인한 주가 급등",
+        "total": 7
+      },
+      "themes": [
+        "실적개선",
+        "증권",
+        "배당"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 246500,
+      "stop_price": 239105,
+      "target_price": 258825,
+      "quantity": 16,
+      "position_size": 3944000,
+      "r_value": 250000.0,
+      "trading_value": 181261840500,
+      "change_pct": 8.83,
+      "foreign_5d": -186030,
+      "inst_5d": 280414,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'정밀 냉각기술 상업화' 리센스메디컬 수요예측 [위클리 마켓]",
+          "source": "매일경제",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005636628&office_id=009&code=071050&page=1&sm="
+        },
+        {
+          "title": "한투증권·골드만삭스, 5000억 부동산 대출 공동투자",
+          "source": "한국경제TV",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001241704&office_id=215&code=071050&page=1&sm="
+        },
+        {
+          "title": "방산株 주춤에… 증권가 \"저가 매수 기회\"",
+          "source": "한국경제",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005250749&office_id=015&code=071050&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "028260",
+      "stock_name": "삼성물산",
+      "market": "KOSPI",
+      "signal_date": "2026-02-12",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "KCC 보유 지분 유동화 논의 및 기관 매수세 유입으로 긍정적 흐름.",
+        "total": 7
+      },
+      "themes": [
+        "그룹재편",
+        "저PBR",
+        "건설"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 334000,
+      "stop_price": 323980,
+      "target_price": 350700,
+      "quantity": 12,
+      "position_size": 4008000,
+      "r_value": 250000.0,
+      "trading_value": 187342987250,
+      "change_pct": 5.53,
+      "foreign_5d": 22140,
+      "inst_5d": -18253,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'강남3구 첫 공공재개발' 거여새마을 사업시행계획 인가",
+          "source": "연합뉴스",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015903017&office_id=001&code=028260&page=1&sm="
+        },
+        {
+          "title": "경남아너스빌·우방아이유쉘 신축 단지에 '홈닉'도입",
+          "source": "연합뉴스",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015902116&office_id=001&code=028260&page=1&sm="
+        },
+        {
+          "title": "강남3구 최초 공공재개발 거여새마을 정비사업 사업시행인가",
+          "source": "매일경제",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005636558&office_id=009&code=028260&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "032820",
+      "stock_name": "우리기술",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-12",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "원전 르네상스 테마 부각 및 한미 협력 수혜 기대감으로 주가 급등, APR1400 원전 시스템 건설 제안 호재. 다만, 공매도 급증은 하방 압력 요인.",
+        "total": 7
+      },
+      "themes": [
+        "원전",
+        "한미협력"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 13620,
+      "stop_price": 13211,
+      "target_price": 14301,
+      "quantity": 305,
+      "position_size": 4154100,
+      "r_value": 250000.0,
+      "trading_value": 1460511597275,
+      "change_pct": 10.28,
+      "foreign_5d": 6156823,
+      "inst_5d": -513157,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 케이바이오 거래대금 481억 돌...",
+          "source": "서울신문",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003617518&office_id=081&code=032820&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]개장 직후 인기 검색 종목 20選",
+          "source": "서울신문",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003617352&office_id=081&code=032820&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]‘에스코넥’ 29.99% 폭등…실시간 상승률 1위",
+          "source": "서울신문",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003617354&office_id=081&code=032820&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "042700",
+      "stock_name": "한미반도체",
+      "market": "KOSPI",
+      "signal_date": "2026-02-12",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 0,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "마이크론 HBM4 생산 소식 및 TC본더 장비 주문 증가로 긍정적이지만, 엔비디아 HBM4 초기 공급 실패설 및 특허 소송 리스크 존재",
+        "total": 6
+      },
+      "themes": [
+        "HBM",
+        "반도체 후공정"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": false,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 209500,
+      "stop_price": 203215,
+      "target_price": 219975,
+      "quantity": 19,
+      "position_size": 3980500,
+      "r_value": 250000.0,
+      "trading_value": 1238347366850,
+      "change_pct": 9.97,
+      "foreign_5d": -388710,
+      "inst_5d": 300216,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "美 마이크론 \"HBM4 고객 출하 시작\"…'엔비디아 탈락설' 정면 반...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015902076&office_id=001&code=042700&page=1&sm="
+        },
+        {
+          "title": "코스피 5,400선 첫 돌파…'17만전자' 등극",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000833307&office_id=422&code=042700&page=1&sm="
+        },
+        {
+          "title": "마이크론 \"HBM4 대량 양산, 고객 출하\"…엔비디아 탈락설 일축",
+          "source": "한국경제",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005250524&office_id=015&code=042700&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "047050",
+      "stock_name": "포스코인터내셔널",
+      "market": "KOSPI",
+      "signal_date": "2026-02-12",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "희토류 생산 시작 및 네오디뮴 영구자석 납품 계약, 외국인 매수세 등으로 긍정적 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "희토류",
+        "종합상사",
+        "풍력"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 69000,
+      "stop_price": 66930,
+      "target_price": 72450,
+      "quantity": 60,
+      "position_size": 4140000,
+      "r_value": 250000.0,
+      "trading_value": 180927022850,
+      "change_pct": 6.65,
+      "foreign_5d": 216249,
+      "inst_5d": -151761,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[단독] 포스코인터, 내년 미국서 희토류 첫 생산한다",
+          "source": "한국경제TV",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001241677&office_id=215&code=047050&page=1&sm="
+        },
+        {
+          "title": "SK이노베이션, 포스코인터내셔널 베트남 꾸잉랍 LNG 발전소 놓고 본격...",
+          "source": "파이낸셜뉴스",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005477282&office_id=014&code=047050&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "267270",
+      "stock_name": "HD건설기계",
+      "market": "KOSPI",
+      "signal_date": "2026-02-12",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "건설기계 테마 상승세 및 기관 순매수 집중, 모회사 실적 호조와 4분기 턴어라운드 기대감이 반영되어 긍정적.",
+        "total": 6
+      },
+      "themes": [
+        "건설기계",
+        "HD현대그룹",
+        "수급"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 145000,
+      "stop_price": 140650,
+      "target_price": 152250,
+      "quantity": 28,
+      "position_size": 4060000,
+      "r_value": 250000.0,
+      "trading_value": 178587162700,
+      "change_pct": 6.15,
+      "foreign_5d": -341170,
+      "inst_5d": 574363,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "K2전차, 올해부터 국산 심장 장착한다[양낙규의 Defence Club...",
+          "source": "아시아경제",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005720899&office_id=277&code=267270&page=1&sm="
+        },
+        {
+          "title": "HD현대, 지난해 영업익 6조996억원…전년比 104.5%↑",
+          "source": "더팩트",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000472503&office_id=629&code=267270&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 8,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 7,
+    "KOSDAQ": 1
+  },
+  "processing_time_ms": 254670.05729675293,
+  "updated_at": "2026-02-12T16:14:08.921224"
+}

@@ -1,0 +1,431 @@
+{
+  "date": "2026-01-24",
+  "total_candidates": 6,
+  "filtered_count": 6,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "000250",
+      "stock_name": "삼천당제약",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-24",
+      "grade": "A",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "최대 실적 전망 및 기관/외국인 수급 호조, 바이오주 강세 모멘텀에 힘입어 주가 급등.",
+        "total": 9
+      },
+      "themes": [
+        "바이오시밀러",
+        "당뇨 치료제",
+        "바이오"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 360000,
+      "stop_price": 349200,
+      "target_price": 378000,
+      "quantity": 23,
+      "position_size": 8280000,
+      "r_value": 250000.0,
+      "trading_value": 572134827750,
+      "change_pct": 13.74,
+      "foreign_5d": 47988,
+      "inst_5d": 252893,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "눈앞에 다가온 '천스닥'…코스피와 키맞추기 랠리",
+          "source": "한국경제",
+          "published_at": "2026-01-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005241459&office_id=015&code=000250&page=1&sm="
+        },
+        {
+          "title": "코스피, 5000 찍고 숨고르기…증시 대기자금은 100조 육박",
+          "source": "한국경제",
+          "published_at": "2026-01-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005241421&office_id=015&code=000250&page=1&sm="
+        },
+        {
+          "title": "“그 다이이찌산쿄 아닙니다” 삼천당제약 日파트너십에 ‘왈가왈부...",
+          "source": "서울경제",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004582497&office_id=011&code=000250&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "006800",
+      "stock_name": "미래에셋증권",
+      "market": "KOSPI",
+      "signal_date": "2026-01-24",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "상법개정 수혜 기대감 및 거래대금 증가 전망에 따른 증권주 강세 속 미래에셋증권 주가 상승 모멘텀 강화.",
+        "total": 8
+      },
+      "themes": [
+        "증권주",
+        "증시 활황"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 34800,
+      "stop_price": 33756,
+      "target_price": 36540,
+      "quantity": 119,
+      "position_size": 4141200,
+      "r_value": 250000.0,
+      "trading_value": 805617629000,
+      "change_pct": 16.58,
+      "foreign_5d": 900634,
+      "inst_5d": -646902,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[IPO챗] '올해 1호 상장' 수소기업 덕양에너젠 코스닥 입성",
+          "source": "연합뉴스",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015864721&office_id=001&code=006800&page=1&sm="
+        },
+        {
+          "title": "\"엄마, 용돈 대신 주식 사줘\"…'코스피 5000'에 10대 계좌 폭...",
+          "source": "한국경제",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005241582&office_id=015&code=006800&page=1&sm="
+        },
+        {
+          "title": "오천피에 상법개정 수혜까지…신고가 속출한 증권주",
+          "source": "매일경제",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005626585&office_id=009&code=006800&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "377300",
+      "stock_name": "카카오페이",
+      "market": "KOSPI",
+      "signal_date": "2026-01-24",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "스테이블코인 법제화 기대감 및 플랫폼 사업 안정적 운영으로 긍정적 모멘텀 발생",
+        "total": 7
+      },
+      "themes": [
+        "스테이블코인",
+        "핀테크",
+        "플랫폼"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 67800,
+      "stop_price": 65766,
+      "target_price": 71190,
+      "quantity": 61,
+      "position_size": 4135800,
+      "r_value": 250000.0,
+      "trading_value": 789183164500,
+      "change_pct": 29.89,
+      "foreign_5d": -405361,
+      "inst_5d": 849633,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'295% 폭등' 기억 소환…잠잠하더니 주가 30% 급등한 이유 [종목...",
+          "source": "한국경제",
+          "published_at": "2026-01-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005241504&office_id=015&code=377300&page=1&sm="
+        },
+        {
+          "title": "쿠팡 투자자들 \"한국 정부, 中 위해서 美 기업 공격\" 주장",
+          "source": "한국경제",
+          "published_at": "2026-01-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005241415&office_id=015&code=377300&page=1&sm="
+        },
+        {
+          "title": "쿠팡 美투자사들 “李정부, 中경쟁사 위해 쿠팡 공격” 황당 주장",
+          "source": "동아일보",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003692032&office_id=020&code=377300&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "035420",
+      "stock_name": "NAVER",
+      "market": "KOSPI",
+      "signal_date": "2026-01-24",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 3,
+        "chart": 0,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "NAVER에 대한 직접적인 호재성 뉴스는 부족하나, AI 테마 전반의 강세와 긍정적인 전망이 간접적인 호재로 작용할 수 있음. AI 스피커 관련 글로벌 경쟁 2라운드 진입도 긍정적.",
+        "total": 7
+      },
+      "themes": [
+        "AI",
+        "플랫폼",
+        "인터넷"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": false,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 266000,
+      "stop_price": 258020,
+      "target_price": 279300,
+      "quantity": 15,
+      "position_size": 3990000,
+      "r_value": 250000.0,
+      "trading_value": 1324215574014,
+      "change_pct": 8.35,
+      "foreign_5d": 759231,
+      "inst_5d": 224731,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "‘국대 AI’ 프로젝트로 힘 붙었다…커지는 한국 오픈소스 AI 생태계",
+          "source": "매일경제",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005626708&office_id=009&code=035420&page=1&sm="
+        },
+        {
+          "title": "드라마 방영 후 다운로드 100배↑...‘판사 이한영’에 웃는 네이버웹...",
+          "source": "이데일리",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006206432&office_id=018&code=035420&page=1&sm="
+        },
+        {
+          "title": "그 많던 AI스피커는 어디로 갔을까…글로벌 AI 디바이스 경쟁 2라운드...",
+          "source": "서울경제",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004582515&office_id=011&code=035420&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "090430",
+      "stock_name": "아모레퍼시픽",
+      "market": "KOSPI",
+      "signal_date": "2026-01-24",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "최근 신제품 출시 및 코스피 상승에 따른 외국인/기관 순매수로 주가 강세가 예상되며, 2025년 4분기 및 연간 실적 전망도 긍정적임.",
+        "total": 7
+      },
+      "themes": [
+        "화장품",
+        "K-뷰티",
+        "실적개선"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 133300,
+      "stop_price": 129301,
+      "target_price": 139965,
+      "quantity": 31,
+      "position_size": 4132300,
+      "r_value": 250000.0,
+      "trading_value": 101699696200,
+      "change_pct": 5.21,
+      "foreign_5d": 474514,
+      "inst_5d": 538465,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[금주핫템] 가니·디즈니 캡슐컬렉션·에스트라 '아토베리어 클렌징 ...",
+          "source": "연합뉴스",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015864650&office_id=001&code=090430&page=1&sm="
+        },
+        {
+          "title": "1000가지 만드는 공장에 실수가 없다…‘국내 최초’ 기록세운 이곳",
+          "source": "매일경제",
+          "published_at": "2026-01-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005626080&office_id=009&code=090430&page=1&sm="
+        },
+        {
+          "title": "미국 찍고 유럽으로…K뷰티 브랜드, 글로벌 영토 확장 가속",
+          "source": "머니투데이",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005308823&office_id=008&code=090430&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "347700",
+      "stock_name": "스피어",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-24",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "스페이스X 상장 기대감 및 우주 인프라 구축 관련 테마 상승 모멘텀 발생, 일부 자회사의 사업 확장 기대감도 존재",
+        "total": 6
+      },
+      "themes": [
+        "우주항공",
+        "스페이스X"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 21550,
+      "stop_price": 20903,
+      "target_price": 22627,
+      "quantity": 193,
+      "position_size": 4159150,
+      "r_value": 250000.0,
+      "trading_value": 174260216490,
+      "change_pct": 11.95,
+      "foreign_5d": 1686540,
+      "inst_5d": 46982,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "\"우주에 해법 있어\" 일론 머스크 발언에…스페이스X 관련주 강세[특징....",
+          "source": "이데일리",
+          "published_at": "2026-01-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006205919&office_id=018&code=347700&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 1,
+    "B": 5,
+    "C": 0
+  },
+  "by_market": {
+    "KOSDAQ": 2,
+    "KOSPI": 4
+  },
+  "processing_time_ms": 311308.2022666931,
+  "updated_at": "2026-01-24T16:08:15.849022"
+}

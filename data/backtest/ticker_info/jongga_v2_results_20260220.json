@@ -1,0 +1,430 @@
+{
+  "date": "2026-02-20",
+  "total_candidates": 6,
+  "filtered_count": 6,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "000370",
+      "stock_name": "한화손해보험",
+      "market": "KOSPI",
+      "signal_date": "2026-02-20",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "보험주 자사주 의무 소각 기대감 및 순환매 흐름에 따른 급등 모멘텀 발생",
+        "total": 8
+      },
+      "themes": [
+        "저PBR",
+        "자사주 소각",
+        "순환매"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 9300,
+      "stop_price": 9021,
+      "target_price": 9765,
+      "quantity": 448,
+      "position_size": 4166400,
+      "r_value": 250000.0,
+      "trading_value": 196127816335,
+      "change_pct": 25.17,
+      "foreign_5d": 218290,
+      "inst_5d": 618141,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[특징주] 보험주 잇단 상한가…자사주 의무소각 기대 덕분?",
+          "source": "연합뉴스",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015914185&office_id=001&code=000370&page=1&sm="
+        },
+        {
+          "title": "하이닉스 업은 코스피, 5800 뚫었다…보험주 '상한가' 랠리",
+          "source": "한국경제TV",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001242430&office_id=215&code=000370&page=1&sm="
+        },
+        {
+          "title": "순환매 흐름 속 보험주 '급등'…미래에셋생명 '上'",
+          "source": "한국경제",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005252918&office_id=015&code=000370&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "004020",
+      "stock_name": "현대제철",
+      "market": "KOSPI",
+      "signal_date": "2026-02-20",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "관세 완화 가능성과 반덤핑 효과 기대감이 있지만, 철강업계 역성장과 전기료 부담 문제가 상존",
+        "total": 7
+      },
+      "themes": [
+        "경기민감주",
+        "수출"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 38950,
+      "stop_price": 37781,
+      "target_price": 40897,
+      "quantity": 106,
+      "position_size": 4128700,
+      "r_value": 250000.0,
+      "trading_value": 140008208250,
+      "change_pct": 11.76,
+      "foreign_5d": 347309,
+      "inst_5d": 631253,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "관세 완화 가능성에 반덤핑 효과까지…철강업계, 숨통 트이나",
+          "source": "이데일리",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006221023&office_id=018&code=004020&page=1&sm="
+        },
+        {
+          "title": "K철강 3년째 역성장…포스코·현대제철만 수익성 방어",
+          "source": "뉴시스",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013777146&office_id=003&code=004020&page=1&sm="
+        },
+        {
+          "title": "산업전기료 차등에 셈법 복잡…'밤낮 없는' 석화·철강 어쩌나",
+          "source": "파이낸셜뉴스",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005479984&office_id=014&code=004020&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "032820",
+      "stock_name": "우리기술",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-20",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "미국-이란 전쟁 긴장 고조로 방산주 상승 모멘텀 발생 및 코스닥 거래량 1위 기록.",
+        "total": 7
+      },
+      "themes": [
+        "방산"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 14850,
+      "stop_price": 14404,
+      "target_price": 15592,
+      "quantity": 280,
+      "position_size": 4158000,
+      "r_value": 250000.0,
+      "trading_value": 930536626265,
+      "change_pct": 14.67,
+      "foreign_5d": 3361191,
+      "inst_5d": 740785,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "美·이란 전쟁 긴장 최고조…국내 방산주 줄줄이 급등 [이런국장 저런.....",
+          "source": "서울경제",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004591660&office_id=011&code=032820&page=1&sm="
+        },
+        {
+          "title": "\"美-이란 전쟁 임박 징후\"…방산株 '꿈틀'",
+          "source": "뉴시스",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013775034&office_id=003&code=032820&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 우리기술 거래대금 790억 돌파",
+          "source": "서울신문",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003619358&office_id=081&code=032820&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "004090",
+      "stock_name": "한국석유",
+      "market": "KOSPI",
+      "signal_date": "2026-02-20",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "미국-이란 전면전 우려 및 중동 긴장 고조로 국제유가 급등, 석유·정유주 강세",
+        "total": 6
+      },
+      "themes": [
+        "정유",
+        "석유",
+        "국제유가"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 18840,
+      "stop_price": 18274,
+      "target_price": 19782,
+      "quantity": 221,
+      "position_size": 4163640,
+      "r_value": 250000.0,
+      "trading_value": 198769213550,
+      "change_pct": 15.23,
+      "foreign_5d": 268611,
+      "inst_5d": 98,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "미국·이란 전면전 우려에 석유·정유주 강세[특징주]",
+          "source": "이데일리",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006221316&office_id=018&code=004090&page=1&sm="
+        },
+        {
+          "title": "[특징주] 중동 긴장감 최고조에 국제유가 급등… 정유·석유주 껑충",
+          "source": "동행미디어 시대",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001130574&office_id=417&code=004090&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "024060",
+      "stock_name": "흥구석유",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-20",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "미국-이란 긴장 고조로 인한 유가 상승 및 정유주 강세 전망",
+        "total": 6
+      },
+      "themes": [
+        "정유",
+        "국제유가",
+        "지정학적 리스크"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 19040,
+      "stop_price": 18468,
+      "target_price": 19992,
+      "quantity": 218,
+      "position_size": 4150720,
+      "r_value": 250000.0,
+      "trading_value": 441398728140,
+      "change_pct": 24.36,
+      "foreign_5d": 349845,
+      "inst_5d": -4097,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "\"열흘 안에 결정해라\" 트럼프 압박에 유가 급등…정유주 '강세'",
+          "source": "한국경제",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005252870&office_id=015&code=024060&page=1&sm="
+        },
+        {
+          "title": "미국·이란 전면전 우려에 석유·정유주 강세[특징주]",
+          "source": "이데일리",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006221316&office_id=018&code=024060&page=1&sm="
+        },
+        {
+          "title": "美·이란 군사충돌 우려에 정유주 강세…에쓰오일 52주 신고가[핫종목.....",
+          "source": "뉴스1",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0008783309&office_id=421&code=024060&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "010170",
+      "stock_name": "대한광통신",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-20",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "글로벌 빅테크 AI 데이터센터向 광케이블 수주로 긍정적 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "AI",
+        "데이터센터",
+        "광통신"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 4110,
+      "stop_price": 3986,
+      "target_price": 4315,
+      "quantity": 1013,
+      "position_size": 4163430,
+      "r_value": 250000.0,
+      "trading_value": 234354098366,
+      "change_pct": 14.97,
+      "foreign_5d": 900805,
+      "inst_5d": 500897,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "대한광통신, 글로벌 빅테크 AI 데이터센터向 광케이블 1차 물량 수주",
+          "source": "이데일리",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006221353&office_id=018&code=010170&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 우리기술 거래대금 790억 돌파",
+          "source": "서울신문",
+          "published_at": "2026-02-20T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003619358&office_id=081&code=010170&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 6,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 3,
+    "KOSDAQ": 3
+  },
+  "processing_time_ms": 98437.61229515076,
+  "updated_at": "2026-02-20T16:11:24.213872"
+}

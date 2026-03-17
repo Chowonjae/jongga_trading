@@ -1,0 +1,568 @@
+{
+  "date": "2026-01-31",
+  "total_candidates": 8,
+  "filtered_count": 8,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "033780",
+      "stock_name": "KT&G",
+      "market": "KOSPI",
+      "signal_date": "2026-01-31",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "블랙록의 5% 이상 지분 취득 공시로 주가가 사상 최고가를 경신하며 기관 수급이 호조를 보임",
+        "total": 8
+      },
+      "themes": [
+        "기관투자",
+        "가치투자",
+        "배당주"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 153900,
+      "stop_price": 149283,
+      "target_price": 161595,
+      "quantity": 27,
+      "position_size": 4155300,
+      "r_value": 250000.0,
+      "trading_value": 140964411550,
+      "change_pct": 5.7,
+      "foreign_5d": 400647,
+      "inst_5d": -267100,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "세계 최대 운용사 '블랙록'이 대주주…KT&G '최고가' 마감",
+          "source": "한국경제",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005244787&office_id=015&code=033780&page=1&sm="
+        },
+        {
+          "title": "블랙록이 더 사들였다…KT&G, 사상최고가 마감",
+          "source": "한국경제TV",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001239941&office_id=215&code=033780&page=1&sm="
+        },
+        {
+          "title": "[특징주 & 리포트] 'KT&G, 5% 올라 역대 최고가' 등",
+          "source": "한국경제",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005244835&office_id=015&code=033780&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "080220",
+      "stock_name": "제주반도체",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-31",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "중국 엔비디아 H200 수입 승인으로 인한 AI 인프라 수혜 기대감과 LPDDR5 매출 비중 확대 및 제품 믹스 개선으로 3분기 실적 개선이 긍정적으로 작용.",
+        "total": 8
+      },
+      "themes": [
+        "온디바이스 AI",
+        "5G/IoT",
+        "AI반도체"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 43300,
+      "stop_price": 42001,
+      "target_price": 45465,
+      "quantity": 96,
+      "position_size": 4156800,
+      "r_value": 250000.0,
+      "trading_value": 713520488100,
+      "change_pct": 17.5,
+      "foreign_5d": -270984,
+      "inst_5d": 1617378,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "삼성전자·SK하이닉스 연일 강세에…장비주도 화색",
+          "source": "머니투데이",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005311844&office_id=008&code=080220&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
+          "source": "서울신문",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613173&office_id=081&code=080220&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 덕양에너젠 거래대금 1조 422...",
+          "source": "서울신문",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613104&office_id=081&code=080220&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "036540",
+      "stock_name": "SFA반도체",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-31",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "후공정 반도체 수요 증가 및 실적 개선 기대감, 외국인 순매수 우위",
+        "total": 8
+      },
+      "themes": [
+        "반도체 후공정",
+        "HBM",
+        "AI반도체"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 7840,
+      "stop_price": 7604,
+      "target_price": 8232,
+      "quantity": 531,
+      "position_size": 4163040,
+      "r_value": 250000.0,
+      "trading_value": 208494579645,
+      "change_pct": 14.29,
+      "foreign_5d": 2247630,
+      "inst_5d": 3833530,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "삼성전자·SK하이닉스 연일 강세에…장비주도 화색",
+          "source": "머니투데이",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005311844&office_id=008&code=036540&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 덕양에너젠 거래대금 1조 422...",
+          "source": "서울신문",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613104&office_id=081&code=036540&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "489790",
+      "stock_name": "한화비전",
+      "market": "KOSPI",
+      "signal_date": "2026-01-31",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "미국 알트로닉스와의 협력 및 반도체 소부장 전략적 중요성 부각으로 긍정적 모멘텀 형성",
+        "total": 7
+      },
+      "themes": [
+        "반도체",
+        "M&A",
+        "출입통제"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 61800,
+      "stop_price": 59946,
+      "target_price": 64890,
+      "quantity": 67,
+      "position_size": 4140600,
+      "r_value": 250000.0,
+      "trading_value": 269449608450,
+      "change_pct": 11.55,
+      "foreign_5d": 563597,
+      "inst_5d": 475597,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "\"삼성·하닉 핵심 공급 업체 부상\"…한화비전, 10%대 급등세",
+          "source": "한국경제",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005244634&office_id=015&code=489790&page=1&sm="
+        },
+        {
+          "title": "[마켓PRO] Today's Pick : 하이브리드 본딩 대장주…삼전·...",
+          "source": "한국경제",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005244411&office_id=015&code=489790&page=1&sm="
+        },
+        {
+          "title": "대기업·PEF도 반도체 FOMO… 매물 탐색 분주",
+          "source": "조선비즈",
+          "published_at": "2026-01-31T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001139625&office_id=366&code=489790&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "038500",
+      "stock_name": "삼표시멘트",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-31",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 0,
+        "llm_reason": "정부의 도심 주택 공급 정책 발표로 시멘트 수요 증가 기대감이 높아지면서 주가가 급등했으나, 외국인 투자자는 순매도 포지션을 취하고 있음",
+        "total": 7
+      },
+      "themes": [
+        "건설",
+        "건자재",
+        "정부정책"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": false
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 8400,
+      "stop_price": 8148,
+      "target_price": 8820,
+      "quantity": 496,
+      "position_size": 4166400,
+      "r_value": 250000.0,
+      "trading_value": 508370159750,
+      "change_pct": 27.27,
+      "foreign_5d": -279847,
+      "inst_5d": -6736,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]덕양에너젠 248.50% 폭등…금일 증시 상승률 1위로 ...",
+          "source": "서울신문",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613174&office_id=081&code=038500&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
+          "source": "서울신문",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613173&office_id=081&code=038500&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 덕양에너젠 거래대금 1조 422...",
+          "source": "서울신문",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613104&office_id=081&code=038500&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "290650",
+      "stock_name": "엘앤씨바이오",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-31",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "엘앤씨바이오, 생산능력 증설 및 해외 진출 업데이트로 주가 급등, 의료기기 업종 성장 기대감.",
+        "total": 7
+      },
+      "themes": [
+        "의료기기",
+        "해외진출",
+        "CAPA증설"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 92200,
+      "stop_price": 89434,
+      "target_price": 96810,
+      "quantity": 45,
+      "position_size": 4149000,
+      "r_value": 250000.0,
+      "trading_value": 160784664850,
+      "change_pct": 18.21,
+      "foreign_5d": 1574750,
+      "inst_5d": 807817,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]덕양에너젠 248.50% 폭등…금일 증시 상승률 1위로 ...",
+          "source": "서울신문",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613174&office_id=081&code=290650&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "125490",
+      "stock_name": "한라캐스트",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-31",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 0,
+        "llm_reason": "로봇·자율주행 테마 주도주 부각 및 2026년 실적 개선 기대감",
+        "total": 6
+      },
+      "themes": [
+        "로봇",
+        "자율주행",
+        "경량화"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": false
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 24000,
+      "stop_price": 23280,
+      "target_price": 25200,
+      "quantity": 173,
+      "position_size": 4152000,
+      "r_value": 250000.0,
+      "trading_value": 385815562200,
+      "change_pct": 24.8,
+      "foreign_5d": 0,
+      "inst_5d": 0,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "예결원, 2월중 52개사 3억2356만주 의무보유등록 해제 예정",
+          "source": "머니투데이",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005311890&office_id=008&code=125490&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]덕양에너젠 248.50% 폭등…금일 증시 상승률 1위로 ...",
+          "source": "서울신문",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613174&office_id=081&code=125490&page=1&sm="
+        },
+        {
+          "title": "예탁원, 2월 중 52개사 3억2356만주 의무보유등록 해제 예정",
+          "source": "동행미디어 시대",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001127430&office_id=417&code=125490&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "005290",
+      "stock_name": "동진쎄미켐",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-31",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "SK하이닉스 호실적 및 반도체 후공정/HBM 테마 강세로 인한 주가 상승 모멘텀, 2026년 실적 전망 긍정적",
+        "total": 6
+      },
+      "themes": [
+        "반도체 후공정",
+        "HBM"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 56000,
+      "stop_price": 54320,
+      "target_price": 58800,
+      "quantity": 74,
+      "position_size": 4144000,
+      "r_value": 250000.0,
+      "trading_value": 170064476450,
+      "change_pct": 8.95,
+      "foreign_5d": 398027,
+      "inst_5d": 1656422,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "개미 1.7조 폭풍매수 … 사상 첫 90만닉스",
+          "source": "매일경제",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005630062&office_id=009&code=005290&page=1&sm="
+        },
+        {
+          "title": "[단독] SK하이닉스, 엔비디아 '루빈' 탑재 '9부 능선' 넘었다",
+          "source": "한국경제",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005244676&office_id=015&code=005290&page=1&sm="
+        },
+        {
+          "title": "'국장 사랑' 개미였구나…'주식만 10억' 재산킹 금감원장 뭐 샀나 보...",
+          "source": "머니투데이",
+          "published_at": "2026-01-30T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005312014&office_id=008&code=005290&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 8,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 2,
+    "KOSDAQ": 6
+  },
+  "processing_time_ms": 216704.16045188904,
+  "updated_at": "2026-01-31T16:13:25.923689"
+}

@@ -1,0 +1,503 @@
+{
+  "date": "2026-02-10",
+  "total_candidates": 7,
+  "filtered_count": 7,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "018880",
+      "stock_name": "한온시스템",
+      "market": "KOSPI",
+      "signal_date": "2026-02-10",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "2025년 실적 대폭 개선(영업이익 184.6% 증가) 및 2026년 목표 상향, 기관 매수세 지속으로 긍정적 모멘텀 형성",
+        "total": 8
+      },
+      "themes": [
+        "실적개선",
+        "열관리",
+        "데이터센터냉각"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 4570,
+      "stop_price": 4432,
+      "target_price": 4798,
+      "quantity": 911,
+      "position_size": 4163270,
+      "r_value": 250000.0,
+      "trading_value": 557491859544,
+      "change_pct": 17.94,
+      "foreign_5d": 141916,
+      "inst_5d": -2936751,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "NH투자증권, 한화에어로·삼성SDI 유상증자 흥행 이끌어",
+          "source": "한국경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005249011&office_id=015&code=018880&page=1&sm="
+        },
+        {
+          "title": "[한국 IB대상] 'ECM 명가' NH투자증권, 한화에어로 유증 흥행...",
+          "source": "한국경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005248820&office_id=015&code=018880&page=1&sm="
+        },
+        {
+          "title": "[한국 IB대상] 두나무 합병 등 초대형 거래 주도한 김앤장, 압도적 ...",
+          "source": "한국경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005248819&office_id=015&code=018880&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "056080",
+      "stock_name": "유진로봇",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-10",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "유진로봇은 자율주행 테마 강세, 대기업 협업 가능성, 외국인 순매수 유입 등 긍정적 모멘텀이 다수 존재함",
+        "total": 7
+      },
+      "themes": [
+        "자율주행",
+        "로봇",
+        "휴머노이드"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 45700,
+      "stop_price": 44329,
+      "target_price": 47985,
+      "quantity": 91,
+      "position_size": 4158700,
+      "r_value": 250000.0,
+      "trading_value": 373504573625,
+      "change_pct": 21.7,
+      "foreign_5d": 311674,
+      "inst_5d": 112548,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "넥스트레이드, 12일부터 거래종목 650개로 줄인다…LGD 등 제외",
+          "source": "한국경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005248785&office_id=015&code=056080&page=1&sm="
+        },
+        {
+          "title": "넥스트레이드, 에코프로머티·LG디스플레이 등 50개 종목 거래 중지…...",
+          "source": "이데일리",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006215880&office_id=018&code=056080&page=1&sm="
+        },
+        {
+          "title": "거래량 급등에…넥스트레이드, 거래종목 650개로 줄인다",
+          "source": "서울경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004588337&office_id=011&code=056080&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "047040",
+      "stock_name": "대우건설",
+      "market": "KOSPI",
+      "signal_date": "2026-02-10",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "대규모 빅배스 이후 실적 불확실성 해소 및 턴어라운드 기대감, 2026년 수주 목표 상향 등 긍정적 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "건설",
+        "원전",
+        "해외플랜트"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 7060,
+      "stop_price": 6848,
+      "target_price": 7413,
+      "quantity": 590,
+      "position_size": 4165400,
+      "r_value": 250000.0,
+      "trading_value": 361657001645,
+      "change_pct": 22.36,
+      "foreign_5d": -1324154,
+      "inst_5d": 4544430,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "성수4지구, 대우건설 서류 미비로 재입찰 공고…마감일 4월 6일(종합...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015897404&office_id=001&code=047040&page=1&sm="
+        },
+        {
+          "title": "성수4지구, 대우건설 서류 미비로 재입찰 공고…마감일 4월 6일",
+          "source": "연합뉴스",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015897204&office_id=001&code=047040&page=1&sm="
+        },
+        {
+          "title": "[특징주] 대우건설, 원전 사업 수주 기대감에 52주 신고가(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015897862&office_id=001&code=047040&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "139480",
+      "stock_name": "이마트",
+      "market": "KOSPI",
+      "signal_date": "2026-02-10",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 0,
+        "llm_reason": "대형마트 새벽배송 규제 완화로 인한 주가 급등 및 유통주 전반의 강세, 오프라인 경쟁력 회복 기대감이 긍정적으로 작용.",
+        "total": 6
+      },
+      "themes": [
+        "대형마트 새벽배송 허용",
+        "유통",
+        "물류"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": false
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 117600,
+      "stop_price": 114072,
+      "target_price": 123480,
+      "quantity": 35,
+      "position_size": 4116000,
+      "r_value": 250000.0,
+      "trading_value": 202026677000,
+      "change_pct": 9.5,
+      "foreign_5d": -164264,
+      "inst_5d": -61064,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "대형마트 새벽배송 허용 가능성에… 유통株 '들썩'",
+          "source": "한국경제",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005249356&office_id=015&code=139480&page=1&sm="
+        },
+        {
+          "title": "“올해만 세번째 현장경영”…정용진 회장, 트레이더스 인천 구월점 .....",
+          "source": "매일경제",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005634965&office_id=009&code=139480&page=1&sm="
+        },
+        {
+          "title": "정용진, 설 앞두고 트레이더스 구월점 방문…\"혁신 멈추면 밀린다\"",
+          "source": "이데일리",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006216404&office_id=018&code=139480&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "267270",
+      "stock_name": "HD건설기계",
+      "market": "KOSPI",
+      "signal_date": "2026-02-10",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "2025년 실적 호조 및 러시아 재건 특수 기대감, 키움증권의 긍정적 전망으로 긍정적 모멘텀 발생.",
+        "total": 6
+      },
+      "themes": [
+        "건설기계",
+        "러시아 재건",
+        "AI 인프라"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 130200,
+      "stop_price": 126294,
+      "target_price": 136710,
+      "quantity": 32,
+      "position_size": 4166400,
+      "r_value": 250000.0,
+      "trading_value": 131340392600,
+      "change_pct": 5.43,
+      "foreign_5d": -56463,
+      "inst_5d": 459500,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "All Star 30대 기업, 전 구간 순위 변화 … 존경받는 기업 패...",
+          "source": "매일경제",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005634911&office_id=009&code=267270&page=1&sm="
+        },
+        {
+          "title": "광물 수요에 날개 달았다…‘AI 굴착기’ 타고 신흥시장 접수 [그 회사...",
+          "source": "헤럴드경제",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0002598723&office_id=016&code=267270&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "008830",
+      "stock_name": "대동기어",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-10",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "글로벌 농기계 기업과 대규모 미션 공급 계약 임박 및 로보틱스 신사업 투자 확대로 인한 성장 기대감",
+        "total": 6
+      },
+      "themes": [
+        "농기계 부품",
+        "로보틱스"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 26100,
+      "stop_price": 25317,
+      "target_price": 27405,
+      "quantity": 159,
+      "position_size": 4149900,
+      "r_value": 250000.0,
+      "trading_value": 278630724300,
+      "change_pct": 16.0,
+      "foreign_5d": 59859,
+      "inst_5d": 4550,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "대동기어, 전기차·로봇 미래사업 전환 ‘가속페달’",
+          "source": "헤럴드경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0002598088&office_id=016&code=008830&page=1&sm="
+        },
+        {
+          "title": "농기계 제조사, 전기차 모듈 · 로봇 부품업체로 ‘변신’[K-히든챔피...",
+          "source": "문화일보",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0002769782&office_id=021&code=008830&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "065170",
+      "stock_name": "비엘팜텍",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-10",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "분자접착제 기술이전 조 단위 협상 진행 중이며, 바이오 섹터 전반의 상승세와 맞물려 주가가 급등하고 있음",
+        "total": 6
+      },
+      "themes": [
+        "바이오",
+        "분자접착제 플랫폼",
+        "마리화나(대마초)"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 6850,
+      "stop_price": 6644,
+      "target_price": 7192,
+      "quantity": 608,
+      "position_size": 4164800,
+      "r_value": 250000.0,
+      "trading_value": 256922932400,
+      "change_pct": 8.73,
+      "foreign_5d": -309280,
+      "inst_5d": 1000,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "‘검은 월요일’도 뉴로핏·비엘팜텍 등 바이오 상승세 못 꺾었다↑ ...",
+          "source": "이데일리",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006216287&office_id=018&code=065170&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
+          "source": "서울신문",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003616595&office_id=081&code=065170&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 오가닉티코스메틱 거래대금 1.....",
+          "source": "서울신문",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003616539&office_id=081&code=065170&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 7,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 4,
+    "KOSDAQ": 3
+  },
+  "processing_time_ms": 319783.5428714752,
+  "updated_at": "2026-02-10T16:15:07.604141"
+}

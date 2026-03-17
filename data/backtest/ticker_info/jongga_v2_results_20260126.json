@@ -1,0 +1,770 @@
+{
+  "date": "2026-01-26",
+  "total_candidates": 11,
+  "filtered_count": 11,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "140410",
+      "stock_name": "메지온",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "메지온 주가가 급등하고 외국인/기관의 순매수가 활발하며 희귀질환 치료제 테마로 긍정적 모멘텀이 발생.",
+        "total": 8
+      },
+      "themes": [
+        "희귀질환 치료제",
+        "바이오"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 153000,
+      "stop_price": 148410,
+      "target_price": 160650,
+      "quantity": 27,
+      "position_size": 4131000,
+      "r_value": 250000.0,
+      "trading_value": 130327989950,
+      "change_pct": 29.55,
+      "foreign_5d": 152595,
+      "inst_5d": 132726,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'천스닥' 돌파한 코스닥 장중 6%대 급등…코스피는 하락전환",
+          "source": "연합뉴스",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015866649&office_id=001&code=140410&page=1&sm="
+        },
+        {
+          "title": "외인·기관 순매수세에 '천스닥' 시대 '활짝'",
+          "source": "머니투데이",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005309498&office_id=008&code=140410&page=1&sm="
+        },
+        {
+          "title": "도파민 폭발한 코스닥…하루 만에 7.09% 올라 천스닥 안착 [이런국장...",
+          "source": "서울경제",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004583072&office_id=011&code=140410&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "032820",
+      "stock_name": "우리기술",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-26",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "정부의 원전 확대 정책과 함께 원전 사업 수주 급증 및 외국인/기관의 동반 매수세로 주가가 급등하고 있어 호재 강도가 높음",
+        "total": 8
+      },
+      "themes": [
+        "원자력(원전)",
+        "수소차 인프라"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 8470,
+      "stop_price": 8215,
+      "target_price": 8893,
+      "quantity": 491,
+      "position_size": 4158770,
+      "r_value": 250000.0,
+      "trading_value": 464640599430,
+      "change_pct": 19.46,
+      "foreign_5d": 1079037,
+      "inst_5d": 1465315,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'AI경량화' 스타트업 스퀴즈비츠 \"2년 연속 영업흑자 성공\"",
+          "source": "머니투데이",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005309028&office_id=008&code=032820&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]삼성전자, 현대차, 휴림로봇…마감 직후 인기 검색 종.....",
+          "source": "서울신문",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003611740&office_id=081&code=032820&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 휴림로봇 거래대금 1772억 돌...",
+          "source": "서울신문",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003611673&office_id=081&code=032820&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "003670",
+      "stock_name": "포스코퓨처엠",
+      "market": "KOSPI",
+      "signal_date": "2026-01-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "2차전지 및 로봇 테마 상승세, 리튬 자원 희소성 기대감으로 긍정적 모멘텀 형성. 다만, 2025년 실적 부진 전망 존재.",
+        "total": 7
+      },
+      "themes": [
+        "2차전지",
+        "로봇",
+        "리튬"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 228500,
+      "stop_price": 221645,
+      "target_price": 239925,
+      "quantity": 18,
+      "position_size": 4113000,
+      "r_value": 250000.0,
+      "trading_value": 229205550250,
+      "change_pct": 6.78,
+      "foreign_5d": 147493,
+      "inst_5d": 292140,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'오천피'→'천스닥' 대이동…코스닥, 닷컴 버블 이후 최고치 등극",
+          "source": "한국경제",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005242181&office_id=015&code=003670&page=1&sm="
+        },
+        {
+          "title": "로봇 테마 올라탄 2차전지株 '엇갈린 시선'",
+          "source": "한국경제",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005242129&office_id=015&code=003670&page=1&sm="
+        },
+        {
+          "title": "\"포스코퓨처엠, ESS용 수주가 실적 회복 속도 좌우…목표가↓\"-KB",
+          "source": "한국경제",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005241855&office_id=015&code=003670&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "234340",
+      "stock_name": "헥토파이낸셜",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-26",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "스테이블코인 사업 계획 발표 기대감으로 상한가를 기록하고, 2025년 역대급 실적 달성 전망 및 기관/외국인 수급이 긍정적이다.",
+        "total": 7
+      },
+      "themes": [
+        "스테이블코인",
+        "디지털자산",
+        "핀테크"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 24000,
+      "stop_price": 23280,
+      "target_price": 25200,
+      "quantity": 173,
+      "position_size": 4152000,
+      "r_value": 250000.0,
+      "trading_value": 246190326750,
+      "change_pct": 23.08,
+      "foreign_5d": 337100,
+      "inst_5d": 209422,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "헥토이노베이션, 디지털자산 지갑으로 스테이블코인 생태계 연결",
+          "source": "이데일리",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006206924&office_id=018&code=234340&page=1&sm="
+        },
+        {
+          "title": "헥토그룹, 스테이블코인 사업 본격화…헥토이노베이션·파이낸셜·월...",
+          "source": "뉴스1",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0008734935&office_id=421&code=234340&page=1&sm="
+        },
+        {
+          "title": "헥토이노베이션, 디지털자산 지갑으로 스테이블코인 생태계 연결한다",
+          "source": "파이낸셜뉴스",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005468133&office_id=014&code=234340&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "298380",
+      "stock_name": "에이비엘바이오",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "에이비엘바이오, 그랩바디-B 플랫폼 가치 상향 및 코스닥 활성화 정책 수혜 기대감으로 52주 신고가 경신. 외국인 순매수 지속.",
+        "total": 7
+      },
+      "themes": [
+        "바이오",
+        "이중항체"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 241000,
+      "stop_price": 233770,
+      "target_price": 253050,
+      "quantity": 17,
+      "position_size": 4097000,
+      "r_value": 250000.0,
+      "trading_value": 878273255750,
+      "change_pct": 21.72,
+      "foreign_5d": 241075,
+      "inst_5d": -220717,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "4년여만에 '천스닥' 시대 맞이한 코스닥, 훈풍 이어질까(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015867561&office_id=001&code=298380&page=1&sm="
+        },
+        {
+          "title": "4년여만에 '천스닥' 시대 맞이한 코스닥, 훈풍 이어질까",
+          "source": "연합뉴스",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015866312&office_id=001&code=298380&page=1&sm="
+        },
+        {
+          "title": "“닷컴버블 이후 최고치”…코스닥 7% 급등, 4년 만에 ‘천스닥’ 회....",
+          "source": "매일경제",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005627407&office_id=009&code=298380&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "028050",
+      "stock_name": "삼성E&A",
+      "market": "KOSPI",
+      "signal_date": "2026-01-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "4분기 실적 호조와 New Energy 사업 확대 기대감으로 긍정적인 투자 환경 조성",
+        "total": 6
+      },
+      "themes": [
+        "에너지 전환",
+        "청정에너지",
+        "그룹재편"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 28850,
+      "stop_price": 27984,
+      "target_price": 30292,
+      "quantity": 144,
+      "position_size": 4154400,
+      "r_value": 250000.0,
+      "trading_value": 112853581200,
+      "change_pct": 6.85,
+      "foreign_5d": 355909,
+      "inst_5d": 145395,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "한투증권, 삼성E&A 목표가↑…\"사업부 재편으로 외형 성장 전망\"",
+          "source": "연합뉴스",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015866051&office_id=001&code=028050&page=1&sm="
+        },
+        {
+          "title": "아크릴 \"'GPU베이스' 중심으로 피지컬 AI 시장 선도할 것\"[코스닥...",
+          "source": "이데일리",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006207293&office_id=018&code=028050&page=1&sm="
+        },
+        {
+          "title": "[특징주] “수주 가시화 임박”… 증권사 호평에 삼성E&A 10%대 ‘...",
+          "source": "조선비즈",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001138328&office_id=366&code=028050&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "011500",
+      "stock_name": "한농화성",
+      "market": "KOSPI",
+      "signal_date": "2026-01-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "52주 신고가 및 전고체 배터리 테마 강세로 긍정적 모멘텀 형성",
+        "total": 6
+      },
+      "themes": [
+        "전고체 배터리",
+        "2차전지"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 24850,
+      "stop_price": 24104,
+      "target_price": 26092,
+      "quantity": 167,
+      "position_size": 4149950,
+      "r_value": 250000.0,
+      "trading_value": 122001517850,
+      "change_pct": 6.2,
+      "foreign_5d": 16770,
+      "inst_5d": 1964,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]금일 코스피 거래량 1위 삼성전자 거래대금 무려 18조 ...",
+          "source": "서울신문",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003611671&office_id=081&code=011500&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]‘윌비스’ +29.96% 상한가…실시간 상승률 1위",
+          "source": "서울신문",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003611610&office_id=081&code=011500&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "454910",
+      "stock_name": "두산로보틱스",
+      "market": "KOSPI",
+      "signal_date": "2026-01-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "두산로보틱스는 코스닥 로봇주 급등 및 외국인/기관 수급 개선, 52주 신고가 경신 등 긍정적 모멘텀이 발생하고 있다.",
+        "total": 6
+      },
+      "themes": [
+        "로봇",
+        "스마트팩토리",
+        "휴머노이드"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 119900,
+      "stop_price": 116303,
+      "target_price": 125895,
+      "quantity": 34,
+      "position_size": 4076600,
+      "r_value": 250000.0,
+      "trading_value": 392991471350,
+      "change_pct": 5.08,
+      "foreign_5d": 119154,
+      "inst_5d": 390680,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'오천피'→'천스닥' 대이동…코스닥, 닷컴 버블 이후 최고치 등극",
+          "source": "한국경제",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005242181&office_id=015&code=454910&page=1&sm="
+        },
+        {
+          "title": "\"다음은 '삼천스닥'\"…코스닥 로봇주 '급반등' [종목+]",
+          "source": "한국경제",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005242028&office_id=015&code=454910&page=1&sm="
+        },
+        {
+          "title": "로봇 때문에 '벌떡'…일주일 새 29% 올라 '불기둥' 뿜었다",
+          "source": "한국경제",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005241732&office_id=015&code=454910&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "491000",
+      "stock_name": "리브스메드",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 0,
+        "llm_reason": "증권사의 긍정적 전망과 수술 로봇 테마 강세가 긍정적이나, 보호예수 해제로 인한 오버행 부담이 존재함",
+        "total": 6
+      },
+      "themes": [
+        "수술용 로봇",
+        "의료기기"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": false
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 80800,
+      "stop_price": 78376,
+      "target_price": 84840,
+      "quantity": 51,
+      "position_size": 4120800,
+      "r_value": 250000.0,
+      "trading_value": 458789058810,
+      "change_pct": 29.9,
+      "foreign_5d": 0,
+      "inst_5d": 0,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "‘K의료기기’ 리브스메드, 보호예수 풀리자 집중 매수 [주식 초고수.....",
+          "source": "서울경제",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004582971&office_id=011&code=491000&page=1&sm="
+        },
+        {
+          "title": "'텐배거' 초기 들어선 K의료기기 삼총사...올해 임계점 돌파 예고",
+          "source": "이데일리",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006206854&office_id=018&code=491000&page=1&sm="
+        },
+        {
+          "title": "보호예수 풀리는 리브스메드…‘10% 오버행’, 실적이 관건 [Why 바...",
+          "source": "서울경제",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004582822&office_id=011&code=491000&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "281740",
+      "stock_name": "레이크머티리얼즈",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "전고체 배터리 테마 강세 및 기관 수급이 긍정적이며, 삼성SDI의 빠른 양산 로드맵에 따른 수혜 기대감이 있음",
+        "total": 6
+      },
+      "themes": [
+        "2차전지",
+        "전고체 배터리"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 24650,
+      "stop_price": 23910,
+      "target_price": 25882,
+      "quantity": 169,
+      "position_size": 4165850,
+      "r_value": 250000.0,
+      "trading_value": 234466766425,
+      "change_pct": 21.43,
+      "foreign_5d": 549614,
+      "inst_5d": 323367,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "잠자던 2차전지, 로봇이 깨웠다…전고체·2차전지 ETF 상위권 장악[펀...",
+          "source": "이데일리",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006206537&office_id=018&code=281740&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]비엘팜텍 29.97% 상한가…실시간 상승률 1위",
+          "source": "서울신문",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003611612&office_id=081&code=281740&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "058610",
+      "stock_name": "에스피지",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "로봇 테마 강세 및 유튜브 언급으로 인한 테마 수급 유입, 외국인 순매도에도 기관 순매수세가 강하게 나타나 긍정적 모멘텀 형성",
+        "total": 6
+      },
+      "themes": [
+        "로봇",
+        "스마트팩토리",
+        "로봇 부품"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 120000,
+      "stop_price": 116400,
+      "target_price": 126000,
+      "quantity": 34,
+      "position_size": 4080000,
+      "r_value": 250000.0,
+      "trading_value": 417096030300,
+      "change_pct": 15.5,
+      "foreign_5d": -120028,
+      "inst_5d": 529827,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "에스피지, 성장동력 '로보틱스' 점유율 확대 전략은",
+          "source": "블로터",
+          "published_at": "2026-01-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000078392&office_id=293&code=058610&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 11,
+    "C": 0
+  },
+  "by_market": {
+    "KOSDAQ": 7,
+    "KOSPI": 4
+  },
+  "processing_time_ms": 219661.700963974,
+  "updated_at": "2026-01-26T16:11:41.834814"
+}

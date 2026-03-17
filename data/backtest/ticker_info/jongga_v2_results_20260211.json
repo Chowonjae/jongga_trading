@@ -1,0 +1,574 @@
+{
+  "date": "2026-02-11",
+  "total_candidates": 8,
+  "filtered_count": 8,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "066570",
+      "stock_name": "LG전자",
+      "market": "KOSPI",
+      "signal_date": "2026-02-11",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 3,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "LG전자, 피지컬 AI 사업 확대 및 1분기 호실적 기대감, 외국인 순매수세 지속으로 52주 신고가 경신, 목표주가 상향 등 긍정적 모멘텀 집중",
+        "total": 10
+      },
+      "themes": [
+        "피지컬 AI",
+        "로보틱스",
+        "B2B 전환"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 127900,
+      "stop_price": 124063,
+      "target_price": 134295,
+      "quantity": 32,
+      "position_size": 4092800,
+      "r_value": 250000.0,
+      "trading_value": 1584726130200,
+      "change_pct": 22.98,
+      "foreign_5d": 1080242,
+      "inst_5d": -226855,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "작년 500대 기업 일자리 감소…CJ올리브영·SK하이닉스 고용 늘어",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000833010&office_id=422&code=066570&page=1&sm="
+        },
+        {
+          "title": "갤럭시아에스엠, 러닝 커뮤니티 기반 행사 확대…2026년 'RUN X™...",
+          "source": "한국경제",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005250044&office_id=015&code=066570&page=1&sm="
+        },
+        {
+          "title": "코스피, 연휴 앞두고 다시 사상 최고가 근접…LG전자 22%↑",
+          "source": "한국경제",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005250026&office_id=015&code=066570&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "316140",
+      "stock_name": "우리금융지주",
+      "market": "KOSPI",
+      "signal_date": "2026-02-11",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "국민성장펀드 2천억원 투자 및 외국인 순매도에도 기관 순매수와 주가 상승세 유지",
+        "total": 7
+      },
+      "themes": [
+        "국민성장펀드",
+        "증권사",
+        "생산적 금융"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 37850,
+      "stop_price": 36714,
+      "target_price": 39742,
+      "quantity": 110,
+      "position_size": 4163500,
+      "r_value": 250000.0,
+      "trading_value": 145288973000,
+      "change_pct": 6.32,
+      "foreign_5d": -930107,
+      "inst_5d": 1317195,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "우리투자증권, 금융소비자 의견 직접 듣는다…1기 고객패널 모집",
+          "source": "연합뉴스",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015899334&office_id=001&code=316140&page=1&sm="
+        },
+        {
+          "title": "우리금융, 금융권 최초 국민성장펀드에 2천억원 투자",
+          "source": "연합뉴스",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015899374&office_id=001&code=316140&page=1&sm="
+        },
+        {
+          "title": "우리금융, 국민성장펀드에 2천억 원 투자…금융권 최초",
+          "source": "한국경제TV",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001241517&office_id=215&code=316140&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "105560",
+      "stock_name": "KB금융",
+      "market": "KOSPI",
+      "signal_date": "2026-02-11",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "KB금융은 2025년 순이익 1위를 기록하며 시가총액 60조원을 돌파, 밸류업 기대감과 특별배당 가능성 부각으로 금융주 랠리를 주도하고 있음",
+        "total": 7
+      },
+      "themes": [
+        "금융",
+        "저PBR",
+        "배당"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 164500,
+      "stop_price": 159565,
+      "target_price": 172725,
+      "quantity": 25,
+      "position_size": 4112500,
+      "r_value": 250000.0,
+      "trading_value": 354177985599,
+      "change_pct": 5.79,
+      "foreign_5d": -333492,
+      "inst_5d": 748020,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피, 美 고용지표 앞두고 1% 올라 5,350대 마감…코스닥 하락(...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015900936&office_id=001&code=105560&page=1&sm="
+        },
+        {
+          "title": "하락 출발한 코스피 상승 폭 키우며 ‘5300선’ 마감…현대차 5%대 ...",
+          "source": "매일경제",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005635973&office_id=009&code=105560&page=1&sm="
+        },
+        {
+          "title": "코스피, 1%대 올라 5350선 회복…코스닥은 하락[마감]",
+          "source": "이데일리",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006217642&office_id=018&code=105560&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "068270",
+      "stock_name": "셀트리온",
+      "market": "KOSPI",
+      "signal_date": "2026-02-11",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "CT-P55 임상 3상 간소화 승인 및 2025년 역대 최대 실적 전망, 램시마 글로벌 매출 1조 돌파 등 호재가 겹치면서 긍정적 투자 분위기 형성.",
+        "total": 7
+      },
+      "themes": [
+        "바이오시밀러",
+        "실적개선",
+        "글로벌시장확대"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 239500,
+      "stop_price": 232315,
+      "target_price": 251475,
+      "quantity": 17,
+      "position_size": 4071500,
+      "r_value": 250000.0,
+      "trading_value": 411413314000,
+      "change_pct": 5.27,
+      "foreign_5d": 641102,
+      "inst_5d": 631627,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피, 美 고용지표 앞두고 1% 올라 5,350대 마감…코스닥 하락(...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015900936&office_id=001&code=068270&page=1&sm="
+        },
+        {
+          "title": "셀트리온, ‘CT-P55’ 임상 3상 간소화 계획 유럽서 승인",
+          "source": "연합뉴스",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015899192&office_id=001&code=068270&page=1&sm="
+        },
+        {
+          "title": "코스피, 장중 상승 전환해 5,340대…코스닥도 올라",
+          "source": "연합뉴스",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015899880&office_id=001&code=068270&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "139480",
+      "stock_name": "이마트",
+      "market": "KOSPI",
+      "signal_date": "2026-02-11",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "2025년 영업이익이 전년대비 584.8% 증가하며 어닝 서프라이즈를 기록, 본업인 할인점과 트레이더스 모두 흑자 전환에 성공하여 확실한 호재로 판단됨.",
+        "total": 6
+      },
+      "themes": [
+        "실적개선",
+        "턴어라운드",
+        "유통"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 127600,
+      "stop_price": 123772,
+      "target_price": 133980,
+      "quantity": 32,
+      "position_size": 4083200,
+      "r_value": 250000.0,
+      "trading_value": 286591586450,
+      "change_pct": 8.5,
+      "foreign_5d": -273164,
+      "inst_5d": 86083,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "KT알파, 작년 영업이익 442억원으로 최대…주당 280원 '첫 배당...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015900916&office_id=001&code=139480&page=1&sm="
+        },
+        {
+          "title": "래미안 엘라비네, 포레나더샵 인천시청역…교통 등 입지 우수",
+          "source": "한국경제",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005250057&office_id=015&code=139480&page=1&sm="
+        },
+        {
+          "title": "“풀어만 주면 쿠팡쯤이야”…새벽배송 기대감에 이마트·롯데쇼핑 ‘...",
+          "source": "매일경제",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005635990&office_id=009&code=139480&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "047040",
+      "stock_name": "대우건설",
+      "market": "KOSPI",
+      "signal_date": "2026-02-11",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "원전 수출 기대감과 기관 매수세 유입으로 주가가 급등했지만, 실적 악화와 성수4지구 조합과의 갈등이 리스크로 작용.",
+        "total": 6
+      },
+      "themes": [
+        "원전",
+        "건설",
+        "해외수주"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 7480,
+      "stop_price": 7255,
+      "target_price": 7854,
+      "quantity": 557,
+      "position_size": 4166360,
+      "r_value": 250000.0,
+      "trading_value": 167349722920,
+      "change_pct": 5.95,
+      "foreign_5d": -897112,
+      "inst_5d": 7399833,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "성수4지구 갈등 지속…조합 \"대우건설, 홍보 제한규정 위반\"(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015900729&office_id=001&code=047040&page=1&sm="
+        },
+        {
+          "title": "성수4지구 갈등 지속…조합 \"대우건설, 홍보 제한규정 위반\"",
+          "source": "연합뉴스",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015899977&office_id=001&code=047040&page=1&sm="
+        },
+        {
+          "title": "반도체보다 뜨거운 건설...'AI 인프라'로 재평가",
+          "source": "한국경제TV",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001241503&office_id=215&code=047040&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "006910",
+      "stock_name": "보성파워텍",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-11",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "원자력발전 테마 상승 및 AI 인프라 확대에 따른 전력 수요 증가 기대감으로 긍정적 모멘텀 형성",
+        "total": 6
+      },
+      "themes": [
+        "원자력발전",
+        "전력설비",
+        "AI"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 9170,
+      "stop_price": 8894,
+      "target_price": 9628,
+      "quantity": 454,
+      "position_size": 4163180,
+      "r_value": 250000.0,
+      "trading_value": 529021250805,
+      "change_pct": 12.38,
+      "foreign_5d": -199283,
+      "inst_5d": 2581,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[이 시각 시황] 하나증권 \"고배당 매력, 은행주 상승 랠리 계속될 것...",
+          "source": "SBS Biz",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000492002&office_id=374&code=006910&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "189300",
+      "stock_name": "인텔리안테크",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-11",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "인텔리안테크는 흑자 전환 및 주주환원 정책, 기관/외국인 수급 개선, 우주항공 산업 성장 모멘텀 등으로 긍정적인 투자 환경이 조성됨",
+        "total": 6
+      },
+      "themes": [
+        "우주항공",
+        "저PBR"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 133400,
+      "stop_price": 129398,
+      "target_price": 140070,
+      "quantity": 31,
+      "position_size": 4135400,
+      "r_value": 250000.0,
+      "trading_value": 104414050550,
+      "change_pct": 11.26,
+      "foreign_5d": 27922,
+      "inst_5d": 76883,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "한화운용 PLUS 우주항공&UAM ETF, 순자산 3천억 돌파…수익률...",
+          "source": "한국경제TV",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001241257&office_id=215&code=189300&page=1&sm="
+        },
+        {
+          "title": "중기부, 창업열풍 확산 위한 창업벤처 분야 민·관 전문가 회의 개최",
+          "source": "머니투데이",
+          "published_at": "2026-02-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005317114&office_id=008&code=189300&page=1&sm="
+        },
+        {
+          "title": "한화운용 ‘우주항공ETF’ 순자산 3000억원 돌파",
+          "source": "헤럴드경제",
+          "published_at": "2026-02-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0002598687&office_id=016&code=189300&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 8,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 6,
+    "KOSDAQ": 2
+  },
+  "processing_time_ms": 307946.4440345764,
+  "updated_at": "2026-02-11T16:15:12.801887"
+}

@@ -1,0 +1,644 @@
+{
+  "date": "2026-02-19",
+  "total_candidates": 9,
+  "filtered_count": 9,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "003530",
+      "stock_name": "한화투자증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "코스피 상승 랠리에 증권주가 급등하며 신고가를 경신, 실적 개선 기대감 형성",
+        "total": 9
+      },
+      "themes": [
+        "증권주",
+        "코스피 랠리",
+        "실적개선"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 9560,
+      "stop_price": 9273,
+      "target_price": 10038,
+      "quantity": 435,
+      "position_size": 4158600,
+      "r_value": 250000.0,
+      "trading_value": 514266199445,
+      "change_pct": 29.89,
+      "foreign_5d": 1728602,
+      "inst_5d": 360022,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "연휴 끝나자마자 코스피 신기록…\"내달까지 반도체 주도 상승장\"(종합.....",
+          "source": "연합뉴스",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015912365&office_id=001&code=003530&page=1&sm="
+        },
+        {
+          "title": "연휴 끝나자마자 코스피 불기둥…\"내달까지 반도체 주도 상승장\"",
+          "source": "연합뉴스",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015911497&office_id=001&code=003530&page=1&sm="
+        },
+        {
+          "title": "[특징주] 코스피 사상 최고치 랠리에 증권주 급등…줄신고가(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015912352&office_id=001&code=003530&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "009830",
+      "stock_name": "한화솔루션",
+      "market": "KOSPI",
+      "signal_date": "2026-02-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "일론 머스크 관련 우주 AI센터 수혜 기대감 및 신소재 상승 모멘텀 존재",
+        "total": 9
+      },
+      "themes": [
+        "우주항공",
+        "신소재"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 58500,
+      "stop_price": 56745,
+      "target_price": 61425,
+      "quantity": 71,
+      "position_size": 4153500,
+      "r_value": 250000.0,
+      "trading_value": 996421336150,
+      "change_pct": 27.45,
+      "foreign_5d": 4172528,
+      "inst_5d": 1305164,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "신소재·머스크 ‘상승 재료’ 산적…한화솔루션 신고가 경신 [줍줍리...",
+          "source": "서울경제",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004591347&office_id=011&code=009830&page=1&sm="
+        },
+        {
+          "title": "한화솔루션, 일론 머스크발 '우주 AI센터' 수혜 기대감에 9%↑[특...",
+          "source": "이데일리",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006220610&office_id=018&code=009830&page=1&sm="
+        },
+        {
+          "title": "실적 나쁜데 대외 업무까지 하기엔… 석화업계, 차기 협회장 인선 ‘.....",
+          "source": "조선비즈",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001143143&office_id=366&code=009830&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "009150",
+      "stock_name": "삼성전기",
+      "market": "KOSPI",
+      "signal_date": "2026-02-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "MLCC 가격 인상 가능성과 배당 확대 기대감이 주가에 긍정적인 영향을 줄 수 있음",
+        "total": 9
+      },
+      "themes": [
+        "MLCC",
+        "배당"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 358000,
+      "stop_price": 347260,
+      "target_price": 375900,
+      "quantity": 11,
+      "position_size": 3938000,
+      "r_value": 250000.0,
+      "trading_value": 516265932500,
+      "change_pct": 15.67,
+      "foreign_5d": 378955,
+      "inst_5d": 49459,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "삼성전기, MLCC 가격 인상 가능성에 역대 최고가",
+          "source": "한국경제",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005252236&office_id=015&code=009150&page=1&sm="
+        },
+        {
+          "title": "삼전 1.3조 특별배당·HD현대중 171% 확대…기업들 곳간 열린 사연",
+          "source": "매일경제",
+          "published_at": "2026-02-18T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005638453&office_id=009&code=009150&page=1&sm="
+        },
+        {
+          "title": "삼전 1.3조 풀고, HD현대重 171% 늘려 … 배당확대 깃발 들었...",
+          "source": "매일경제",
+          "published_at": "2026-02-18T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005638430&office_id=009&code=009150&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "001500",
+      "stock_name": "현대차증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "증권주 강세 및 코스피 상승에 따른 투자심리 개선 기대",
+        "total": 8
+      },
+      "themes": [
+        "증권주",
+        "코스피 상승",
+        "사회공헌"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 13800,
+      "stop_price": 13386,
+      "target_price": 14490,
+      "quantity": 301,
+      "position_size": 4153800,
+      "r_value": 250000.0,
+      "trading_value": 161932961120,
+      "change_pct": 29.21,
+      "foreign_5d": 300257,
+      "inst_5d": 66232,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피, 화려한 '복귀'…\"증권주 줄줄이 날았다\"",
+          "source": "한국경제TV",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001242287&office_id=215&code=001500&page=1&sm="
+        },
+        {
+          "title": "야구 꿈나무 육성부터 환아 지원까지…현대차증권의 함께 나누는 사회...",
+          "source": "매일경제",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005638747&office_id=009&code=001500&page=1&sm="
+        },
+        {
+          "title": "코스피 5600선 돌파에 증권株도 날았다…상한가 속출 [줍줍리포트]",
+          "source": "서울경제",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004591331&office_id=011&code=001500&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "001200",
+      "stock_name": "유진투자증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "증권주가 코스피 사상 최고치 랠리에 힘입어 급등하고 있으며, 이는 유진투자증권에 긍정적인 모멘텀으로 작용할 수 있습니다.",
+        "total": 8
+      },
+      "themes": [
+        "증권주",
+        "코스피 랠리"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 5990,
+      "stop_price": 5810,
+      "target_price": 6289,
+      "quantity": 695,
+      "position_size": 4163050,
+      "r_value": 250000.0,
+      "trading_value": 135157083885,
+      "change_pct": 25.31,
+      "foreign_5d": 534020,
+      "inst_5d": 129492,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "연휴 끝나자마자 코스피 신기록…\"내달까지 반도체 주도 상승장\"(종합.....",
+          "source": "연합뉴스",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015912365&office_id=001&code=001200&page=1&sm="
+        },
+        {
+          "title": "연휴 끝나자마자 코스피 불기둥…\"내달까지 반도체 주도 상승장\"",
+          "source": "연합뉴스",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015911497&office_id=001&code=001200&page=1&sm="
+        },
+        {
+          "title": "[특징주] 코스피 사상 최고치 랠리에 증권주 급등…줄신고가(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015912352&office_id=001&code=001200&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "006800",
+      "stock_name": "미래에셋증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "코스피 최고치 랠리에 증권주가 급등하면서 미래에셋증권에 긍정적인 영향을 줄 수 있으며, 반도체 주도 상승장의 수혜를 기대할 수 있음",
+        "total": 7
+      },
+      "themes": [
+        "증권주",
+        "반도체"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 70500,
+      "stop_price": 68385,
+      "target_price": 74025,
+      "quantity": 59,
+      "position_size": 4159500,
+      "r_value": 250000.0,
+      "trading_value": 684154067800,
+      "change_pct": 14.45,
+      "foreign_5d": 337040,
+      "inst_5d": -264909,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "연휴 끝나자마자 코스피 신기록…\"내달까지 반도체 주도 상승장\"(종합.....",
+          "source": "연합뉴스",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015912365&office_id=001&code=006800&page=1&sm="
+        },
+        {
+          "title": "연휴 끝나자마자 코스피 불기둥…\"내달까지 반도체 주도 상승장\"",
+          "source": "연합뉴스",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015911497&office_id=001&code=006800&page=1&sm="
+        },
+        {
+          "title": "[특징주] 코스피 사상 최고치 랠리에 증권주 급등…줄신고가(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015912352&office_id=001&code=006800&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "005940",
+      "stock_name": "NH투자증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "코스피 상승과 함께 증권주가 강세를 보이고 있어 긍정적 투자 분위기가 형성되고 있음",
+        "total": 6
+      },
+      "themes": [
+        "증권주",
+        "코스피 상승"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 36750,
+      "stop_price": 35647,
+      "target_price": 38587,
+      "quantity": 113,
+      "position_size": 4152750,
+      "r_value": 250000.0,
+      "trading_value": 111829662650,
+      "change_pct": 18.93,
+      "foreign_5d": -493603,
+      "inst_5d": 973534,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피, 화려한 '복귀'…\"증권주 줄줄이 날았다\"",
+          "source": "한국경제TV",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001242287&office_id=215&code=005940&page=1&sm="
+        },
+        {
+          "title": "코스피 5600선 돌파에 증권株도 날았다…상한가 속출 [줍줍리포트]",
+          "source": "서울경제",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004591331&office_id=011&code=005940&page=1&sm="
+        },
+        {
+          "title": "연휴 마친 코스피 '불기둥'…파죽지세로 5600선 넘어 마감",
+          "source": "뉴시스",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013776220&office_id=003&code=005940&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "016360",
+      "stock_name": "삼성증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "코스피 상승에 따른 증권주 동반 상승세로 긍정적 투자 심리 작용",
+        "total": 6
+      },
+      "themes": [
+        "증권주",
+        "코스피 상승"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 111500,
+      "stop_price": 108155,
+      "target_price": 117075,
+      "quantity": 37,
+      "position_size": 4125500,
+      "r_value": 250000.0,
+      "trading_value": 145277932800,
+      "change_pct": 10.4,
+      "foreign_5d": -301225,
+      "inst_5d": 496853,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "“거칠 것이 없다” 코스피, 5600선도 돌파…증권주도 동반 상승세",
+          "source": "매일경제",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005638614&office_id=009&code=016360&page=1&sm="
+        },
+        {
+          "title": "코스피 사상 첫 5600 돌파에…주가 급등한 종목",
+          "source": "한국경제",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005252275&office_id=015&code=016360&page=1&sm="
+        },
+        {
+          "title": "[마켓뷰] ‘5700 고지’ 22포인트 남았다… 코스피 또 최고치 경신...",
+          "source": "조선비즈",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001143191&office_id=366&code=016360&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "322000",
+      "stock_name": "HD현대에너지솔루션",
+      "market": "KOSPI",
+      "signal_date": "2026-02-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "페로브스카이트 합성 신기술 개발 및 우주태양광 핵심 소재 신기술 개발 소식으로 태양광 관련주에 대한 투자 심리가 개선되고 있음",
+        "total": 6
+      },
+      "themes": [
+        "태양광",
+        "우주항공"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 89600,
+      "stop_price": 86912,
+      "target_price": 94080,
+      "quantity": 46,
+      "position_size": 4121600,
+      "r_value": 250000.0,
+      "trading_value": 157007472500,
+      "change_pct": 10.07,
+      "foreign_5d": 89438,
+      "inst_5d": -20992,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "韓, 페로브스카이트 합성 신기술 개발…태양광 관련주 급등",
+          "source": "한국경제",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005252254&office_id=015&code=322000&page=1&sm="
+        },
+        {
+          "title": "우주태양광 핵심 소재 신기술 개발 소식에…관련주 강세",
+          "source": "머니투데이",
+          "published_at": "2026-02-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005319388&office_id=008&code=322000&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 9,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 9
+  },
+  "processing_time_ms": 100252.11691856384,
+  "updated_at": "2026-02-19T16:11:14.910105"
+}

@@ -1,0 +1,899 @@
+{
+  "date": "2026-02-09",
+  "total_candidates": 13,
+  "filtered_count": 13,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "009830",
+      "stock_name": "한화솔루션",
+      "market": "KOSPI",
+      "signal_date": "2026-02-09",
+      "grade": "S",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "태양광 테마 상승 모멘텀과 외국인/기관 수급 개선으로 인한 주가 급등 및 52주 신고가 경신",
+        "total": 10
+      },
+      "themes": [
+        "태양광",
+        "외국인/기관 수급",
+        "신재생에너지"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 47700,
+      "stop_price": 46269,
+      "target_price": 50085,
+      "quantity": 262,
+      "position_size": 12497400,
+      "r_value": 250000.0,
+      "trading_value": 1688923532000,
+      "change_pct": 13.57,
+      "foreign_5d": 2718615,
+      "inst_5d": 2626971,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "동반위, 플라스틱 재활용 상생협약 연장…탄소중립 공동 대응",
+          "source": "연합뉴스",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015893722&office_id=001&code=009830&page=1&sm="
+        },
+        {
+          "title": "KB금융·아모레퍼시픽…외국인 지분율 높아진 종목보니",
+          "source": "한국경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005248727&office_id=015&code=009830&page=1&sm="
+        },
+        {
+          "title": "머스크가 다시 달구는 태양광...한화솔루션 52주 신고가[코주부]",
+          "source": "서울경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004588351&office_id=011&code=009830&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "090430",
+      "stock_name": "아모레퍼시픽",
+      "market": "KOSPI",
+      "signal_date": "2026-02-09",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "2025년 최대 실적 달성 및 증권가 목표 주가 상향 등 긍정적 실적 개선 모멘텀이 발생.",
+        "total": 8
+      },
+      "themes": [
+        "실적개선",
+        "스킨케어",
+        "해외성장"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 165100,
+      "stop_price": 160147,
+      "target_price": 173355,
+      "quantity": 25,
+      "position_size": 4127500,
+      "r_value": 250000.0,
+      "trading_value": 393973999150,
+      "change_pct": 20.25,
+      "foreign_5d": 280707,
+      "inst_5d": 50316,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[특징주] 아모레퍼시픽, 작년 호실적에 20% 급등 마감(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015895230&office_id=001&code=090430&page=1&sm="
+        },
+        {
+          "title": "[특징주] 아모레퍼시픽, 작년 실적 호평에 장중 17% 급등",
+          "source": "연합뉴스",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015894051&office_id=001&code=090430&page=1&sm="
+        },
+        {
+          "title": "아모레퍼시픽, 증권가 눈높이 줄상향에 14%대 급등",
+          "source": "매일경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005634341&office_id=009&code=090430&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "006800",
+      "stock_name": "미래에셋증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-09",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 2,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 0,
+        "llm_reason": "미래에셋증권이 2025년 사상 최대 실적을 발표하며 세전이익 2조800억원을 기록, 주가가 급등하고 해외법인 실적 호조와 PI 투자 부문 흑자 등으로 투자심리가 개선됨.",
+        "total": 7
+      },
+      "themes": [
+        "실적 개선",
+        "해외투자",
+        "기업가치 제고"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": false
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 53400,
+      "stop_price": 51798,
+      "target_price": 56070,
+      "quantity": 78,
+      "position_size": 4165200,
+      "r_value": 250000.0,
+      "trading_value": 682339348625,
+      "change_pct": 11.25,
+      "foreign_5d": -748350,
+      "inst_5d": -1334770,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[특징주] 아모레퍼시픽, 작년 호실적에 20% 급등 마감(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015895230&office_id=001&code=006800&page=1&sm="
+        },
+        {
+          "title": "[특징주] 아모레퍼시픽, 작년 실적 호평에 장중 17% 급등",
+          "source": "연합뉴스",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015894051&office_id=001&code=006800&page=1&sm="
+        },
+        {
+          "title": "사상 첫 세전이익 2조 돌파…미래에셋證 주가 '불기둥'",
+          "source": "한국경제TV",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001241174&office_id=215&code=006800&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "011930",
+      "stock_name": "신성이엔지",
+      "market": "KOSPI",
+      "signal_date": "2026-02-09",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "4분기 호실적 발표 및 외국인/기관의 강력한 매수세, 52주 신고가 경신으로 투자심리 개선",
+        "total": 7
+      },
+      "themes": [
+        "반도체 클린룸",
+        "태양광",
+        "스마트팩토리"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 2420,
+      "stop_price": 2347,
+      "target_price": 2541,
+      "quantity": 1721,
+      "position_size": 4164820,
+      "r_value": 250000.0,
+      "trading_value": 144865998096,
+      "change_pct": 9.75,
+      "foreign_5d": 3719279,
+      "inst_5d": 2306061,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "신성이엔지, 호실적에 52주 신고가…영업익 1400%↑[특징주]",
+          "source": "이데일리",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006215597&office_id=018&code=011930&page=1&sm="
+        },
+        {
+          "title": "젠슨 황 구원 등판에 반도체주 반등…삼전·SK닉스 6%대 강세",
+          "source": "머니투데이",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005315765&office_id=008&code=011930&page=1&sm="
+        },
+        {
+          "title": "[특징주]신성이엔지, 호실적에 1년 중 최고가 경신",
+          "source": "아시아경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005718876&office_id=277&code=011930&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "034020",
+      "stock_name": "두산에너빌리티",
+      "market": "KOSPI",
+      "signal_date": "2026-02-09",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "두산에너빌리티는 목표가 상향 및 실적 성장 기대감, 신재생에너지 사업 성과, 원전/해상풍력 테마 부각, 외국인 대량 매집 등 복합적인 호재 요인으로 긍정적 투자 환경 조성",
+        "total": 7
+      },
+      "themes": [
+        "원자력발전",
+        "해상풍력",
+        "신재생에너지"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 95400,
+      "stop_price": 92538,
+      "target_price": 100170,
+      "quantity": 43,
+      "position_size": 4102200,
+      "r_value": 250000.0,
+      "trading_value": 940449605200,
+      "change_pct": 7.19,
+      "foreign_5d": 821664,
+      "inst_5d": -790381,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피, 미국발 훈풍에 4% 급등 5,300선 목전 마감…코스닥 상승(...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015895254&office_id=001&code=034020&page=1&sm="
+        },
+        {
+          "title": "코스피 ‘5200선’ 회복 마감…시가총액 상위 10개 종목 모두 올라",
+          "source": "매일경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005634613&office_id=009&code=034020&page=1&sm="
+        },
+        {
+          "title": "개미 4조가량 팔아치웠다…코스피, 5300선 문턱 마감",
+          "source": "이데일리",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006215969&office_id=018&code=034020&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "062040",
+      "stock_name": "산일전기",
+      "market": "KOSPI",
+      "signal_date": "2026-02-09",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "전력기기 테마 부각 및 호실적 기대감에 따른 주가 급등",
+        "total": 6
+      },
+      "themes": [
+        "전력기기",
+        "전력설비"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 159500,
+      "stop_price": 154715,
+      "target_price": 167475,
+      "quantity": 26,
+      "position_size": 4147000,
+      "r_value": 250000.0,
+      "trading_value": 120753172450,
+      "change_pct": 11.93,
+      "foreign_5d": 160967,
+      "inst_5d": -142452,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[속보] 코스피, 3거래일 만에 반등…5300선 턱밑 마감",
+          "source": "한국경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005248822&office_id=015&code=062040&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]‘삼화페인트’ 29.96% 상한가 금일 증시 상승률 1위...",
+          "source": "서울신문",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003616088&office_id=081&code=062040&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "028260",
+      "stock_name": "삼성물산",
+      "market": "KOSPI",
+      "signal_date": "2026-02-09",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "하나증권 Buy 의견 및 목표주가 상향, 사업가치 성장, 주주환원 강화 기대감으로 주가 상승 중",
+        "total": 6
+      },
+      "themes": [
+        "원전",
+        "도시정비",
+        "삼성전자"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 312500,
+      "stop_price": 303125,
+      "target_price": 328125,
+      "quantity": 13,
+      "position_size": 4062500,
+      "r_value": 250000.0,
+      "trading_value": 177885582389,
+      "change_pct": 7.94,
+      "foreign_5d": 129822,
+      "inst_5d": -108831,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "삼성, 설 앞두고 협력사 물품대금 7천300억원 앞당겨 지급",
+          "source": "연합뉴스",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015894683&office_id=001&code=028260&page=1&sm="
+        },
+        {
+          "title": "삼성·LG, 설 앞두고 협력사 납품대금 조기 지급",
+          "source": "매일경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005634564&office_id=009&code=028260&page=1&sm="
+        },
+        {
+          "title": "[속보] 코스피, 3거래일 만에 반등…5300선 턱밑 마감",
+          "source": "한국경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005248822&office_id=015&code=028260&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "000720",
+      "stock_name": "현대건설",
+      "market": "KOSPI",
+      "signal_date": "2026-02-09",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "도시정비사업 수주 호조 및 압구정 재건축 기대감, 고급 주택 브랜드 선호도 유지로 긍정적 모멘텀 형성",
+        "total": 6
+      },
+      "themes": [
+        "도시정비사업",
+        "건설",
+        "재건축"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 114200,
+      "stop_price": 110774,
+      "target_price": 119910,
+      "quantity": 36,
+      "position_size": 4111200,
+      "r_value": 250000.0,
+      "trading_value": 254972103650,
+      "change_pct": 7.13,
+      "foreign_5d": 156525,
+      "inst_5d": 15926,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "현대리바트, 1,178억원 규모 이라크 해수처리시설 가설공사 수주",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000832109&office_id=422&code=000720&page=1&sm="
+        },
+        {
+          "title": "현대리바트, '1천178억원' 이라크 해수처리시설 가설공사 맡는다",
+          "source": "연합뉴스",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015894963&office_id=001&code=000720&page=1&sm="
+        },
+        {
+          "title": "현대건설, 글로벌 설계사와 압구정3구역 설계 협업",
+          "source": "연합뉴스",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015894926&office_id=001&code=000720&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "078600",
+      "stock_name": "대주전자재료",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-09",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "키움증권의 긍정적 전망과 목표가 유지, 외국인 순매수, 2026년 실적 전망 개선 등 긍정적 요인이 있으나, 2025년 4분기 실적 부진과 기관 순매도도 존재함",
+        "total": 6
+      },
+      "themes": [
+        "MLCC",
+        "2차전지 소재",
+        "반도체 소부장"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 91100,
+      "stop_price": 88367,
+      "target_price": 95655,
+      "quantity": 45,
+      "position_size": 4099500,
+      "r_value": 250000.0,
+      "trading_value": 201367140400,
+      "change_pct": 27.41,
+      "foreign_5d": 68129,
+      "inst_5d": -18207,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "“시장 높낮이 읽어야 수익”…반도체·바이오 핵심주 공개[홍.신.소]",
+          "source": "한국경제TV",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001241156&office_id=215&code=078600&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "086390",
+      "stock_name": "유니테스트",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-09",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "페로브스카이트 태양전지 상용화 추진으로 주가 급등 및 52주 신고가 경신. 기관 순매수에도 불구, 외국인 순매도 지속 중.",
+        "total": 6
+      },
+      "themes": [
+        "태양광",
+        "시스템반도체"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 21400,
+      "stop_price": 20758,
+      "target_price": 22470,
+      "quantity": 194,
+      "position_size": 4151600,
+      "r_value": 250000.0,
+      "trading_value": 135533445885,
+      "change_pct": 22.71,
+      "foreign_5d": -836032,
+      "inst_5d": 582599,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[이 시각 시황] 美 기술주, 살아난 투심…HBM 관련주 반등세",
+          "source": "SBS Biz",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000491490&office_id=374&code=086390&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "234340",
+      "stock_name": "헥토파이낸셜",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-09",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 0,
+        "llm_reason": "스테이블코인 기반 결제·정산 인프라 선점 기대감으로 상한가 기록 및 52주 신고가 경신",
+        "total": 6
+      },
+      "themes": [
+        "결제서비스",
+        "STO",
+        "스테이블코인"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": false
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 28800,
+      "stop_price": 27936,
+      "target_price": 30240,
+      "quantity": 144,
+      "position_size": 4147200,
+      "r_value": 250000.0,
+      "trading_value": 240166554725,
+      "change_pct": 22.29,
+      "foreign_5d": -109798,
+      "inst_5d": -117277,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "헥토파이낸셜, 스테이블코인 결제·정산 인프라 선점 호평에 26%↑[특...",
+          "source": "이데일리",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006215630&office_id=018&code=234340&page=1&sm="
+        },
+        {
+          "title": "\"헥토파이낸셜, 스테이블코인 정산의 핵으로 부상\"-미래",
+          "source": "머니투데이",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005315747&office_id=008&code=234340&page=1&sm="
+        },
+        {
+          "title": "헥토파이낸셜, 스테이블코인 인프라 선점 평가에…장중 23% 급등",
+          "source": "뉴시스",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013757685&office_id=003&code=234340&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "080220",
+      "stock_name": "제주반도체",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-09",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "52주 신고가 경신 및 자동차용 반도체 장기 공급 확보, 실적 개선 기대감 등으로 긍정적 모멘텀 형성",
+        "total": 6
+      },
+      "themes": [
+        "AI반도체",
+        "HBM",
+        "자동차반도체"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 47300,
+      "stop_price": 45881,
+      "target_price": 49665,
+      "quantity": 88,
+      "position_size": 4162400,
+      "r_value": 250000.0,
+      "trading_value": 267348716350,
+      "change_pct": 12.09,
+      "foreign_5d": -834424,
+      "inst_5d": 156037,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "넥스트레이드, 12일부터 거래종목 650개로 줄인다…LGD 등 제외",
+          "source": "한국경제",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005248785&office_id=015&code=080220&page=1&sm="
+        },
+        {
+          "title": "넥스트레이드, 에코프로머티·LG디스플레이 등 50개 종목 거래 중지…...",
+          "source": "이데일리",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006215880&office_id=018&code=080220&page=1&sm="
+        },
+        {
+          "title": "넥스트레이드, 거래대상종목 700→650개로 축소… “거래 한도 관리...",
+          "source": "조선비즈",
+          "published_at": "2026-02-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001141449&office_id=366&code=080220&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "440110",
+      "stock_name": "파두",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-09",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 0,
+        "llm_reason": "글로벌 항공우주 업체와 대규모 SSD 공급계약 체결로 52주 신고가 경신 및 상한가 기록, 매출액의 70%에 달하는 규모.",
+        "total": 6
+      },
+      "themes": [
+        "반도체",
+        "SSD",
+        "항공우주",
+        "첨단부품"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": false
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 49100,
+      "stop_price": 47627,
+      "target_price": 51555,
+      "quantity": 84,
+      "position_size": 4124400,
+      "r_value": 250000.0,
+      "trading_value": 111601286325,
+      "change_pct": 8.75,
+      "foreign_5d": 0,
+      "inst_5d": 0,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "파두 거래재개 풀리자…경영진 스톡옵션 행사",
+          "source": "한국경제",
+          "published_at": "2026-02-08T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005248409&office_id=015&code=440110&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 1,
+    "A": 0,
+    "B": 12,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 8,
+    "KOSDAQ": 5
+  },
+  "processing_time_ms": 313083.5556983948,
+  "updated_at": "2026-02-09T16:15:05.696824"
+}

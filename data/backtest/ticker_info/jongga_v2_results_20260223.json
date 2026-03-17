@@ -1,0 +1,426 @@
+{
+  "date": "2026-02-23",
+  "total_candidates": 6,
+  "filtered_count": 6,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "009150",
+      "stock_name": "삼성전기",
+      "market": "KOSPI",
+      "signal_date": "2026-02-23",
+      "grade": "A",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "MLCC 가격 상승 및 AI 슈퍼사이클 관련 부품사 수혜 기대감, 전기전자주 상승세",
+        "total": 8
+      },
+      "themes": [
+        "MLCC",
+        "AI반도체",
+        "전기전자"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 426500,
+      "stop_price": 413705,
+      "target_price": 447825,
+      "quantity": 19,
+      "position_size": 8103500,
+      "r_value": 250000.0,
+      "trading_value": 692692459750,
+      "change_pct": 13.13,
+      "foreign_5d": 528925,
+      "inst_5d": -10254,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "메모리 이어 MLCC 가격 '들썩'…AI 슈퍼사이클, 부품사로 확산",
+          "source": "연합뉴스",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015917397&office_id=001&code=009150&page=1&sm="
+        },
+        {
+          "title": "'삼전닉스 말고 우리도 있다'…상승세 키우는 전기·전자株",
+          "source": "연합뉴스",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015919043&office_id=001&code=009150&page=1&sm="
+        },
+        {
+          "title": "삼전·닉스보다 크게 웃었다…7% '껑충' 신고가",
+          "source": "한국경제TV",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001242693&office_id=215&code=009150&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "066570",
+      "stock_name": "LG전자",
+      "market": "KOSPI",
+      "signal_date": "2026-02-23",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 2,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "KBIS 2026에서 LG전자 제품이 유력 매체 선정 최고 제품에 선정되었으나, 실시간 검색 결과가 없고, 전기전자주 상승세에 대한 일반적인 언급 외에 LG전자만의 뚜렷한 호재는 부재합니다.",
+        "total": 7
+      },
+      "themes": [
+        "전기전자"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 132600,
+      "stop_price": 128622,
+      "target_price": 139230,
+      "quantity": 31,
+      "position_size": 4110600,
+      "r_value": 250000.0,
+      "trading_value": 741086904850,
+      "change_pct": 7.28,
+      "foreign_5d": 115402,
+      "inst_5d": 707577,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "LG전자, 'KBIS 2026'서 미 유력 매체가 꼽은 최고 제품 등...",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000836688&office_id=422&code=066570&page=1&sm="
+        },
+        {
+          "title": "LG전자, 'KBIS 2026'서 유력 매체 선정 최고 제품에 이름 ...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015919188&office_id=001&code=066570&page=1&sm="
+        },
+        {
+          "title": "'삼전닉스 말고 우리도 있다'…상승세 키우는 전기·전자株",
+          "source": "연합뉴스",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015919043&office_id=001&code=066570&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "024060",
+      "stock_name": "흥구석유",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-23",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "미국-이란 전쟁 가능성에 따른 유가 급등으로 정유주 전반에 긍정적 모멘텀이 발생하고 있음",
+        "total": 7
+      },
+      "themes": [
+        "정유",
+        "유가상승",
+        "전쟁 수혜"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 21850,
+      "stop_price": 21194,
+      "target_price": 22942,
+      "quantity": 190,
+      "position_size": 4151500,
+      "r_value": 250000.0,
+      "trading_value": 898807288110,
+      "change_pct": 14.76,
+      "foreign_5d": 254726,
+      "inst_5d": -10751,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "유가 뛰자 정유주 동반 랠리",
+          "source": "서울경제",
+          "published_at": "2026-02-22T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004592162&office_id=011&code=024060&page=1&sm="
+        },
+        {
+          "title": "美·이란 전쟁 가능성에 유가 급등…국내 정유株 주가 상승 [마켓시그....",
+          "source": "서울경제",
+          "published_at": "2026-02-22T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004592058&office_id=011&code=024060&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
+          "source": "서울신문",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003619991&office_id=081&code=024060&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "012510",
+      "stock_name": "더존비즈온",
+      "market": "KOSPI",
+      "signal_date": "2026-02-23",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "EQT의 대규모 공개매수 소식으로 주가가 급등하여 확실한 호재로 판단됨",
+        "total": 6
+      },
+      "themes": [
+        "M&A"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 118600,
+      "stop_price": 115042,
+      "target_price": 124530,
+      "quantity": 35,
+      "position_size": 4151000,
+      "r_value": 250000.0,
+      "trading_value": 311862206700,
+      "change_pct": 23.54,
+      "foreign_5d": 144295,
+      "inst_5d": -197365,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "더존비즈온, EQT 공개매수 소식에 23%대 '급등'",
+          "source": "한국경제",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005253602&office_id=015&code=012510&page=1&sm="
+        },
+        {
+          "title": "EQT, 더존비즈온 공개매수 2조 투입",
+          "source": "한국경제",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005253540&office_id=015&code=012510&page=1&sm="
+        },
+        {
+          "title": "‘공개매수’ 더존비즈온 주가 급등…배당기준일은 27일 [이런국장 저....",
+          "source": "서울경제",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004592361&office_id=011&code=012510&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "103590",
+      "stock_name": "일진전기",
+      "market": "KOSPI",
+      "signal_date": "2026-02-23",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "신고가 경신 및 미국 전력 수요 증가, AI 모멘텀으로 전기주 상승세",
+        "total": 6
+      },
+      "themes": [
+        "전력",
+        "AI"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 82300,
+      "stop_price": 79831,
+      "target_price": 86415,
+      "quantity": 50,
+      "position_size": 4115000,
+      "r_value": 250000.0,
+      "trading_value": 189718151900,
+      "change_pct": 14.15,
+      "foreign_5d": 110792,
+      "inst_5d": -154207,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "삼전·닉스보다 크게 웃었다…7% '껑충' 신고가",
+          "source": "한국경제TV",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001242693&office_id=215&code=103590&page=1&sm="
+        },
+        {
+          "title": "美 전력수요에 AI 모멘텀까지…슈퍼사이클 올라탄 전기株 '덩실'",
+          "source": "머니투데이",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005320868&office_id=008&code=103590&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]대원전선우 30.00% 상한가…금일 증시 상승률 1위로 ...",
+          "source": "서울신문",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003619992&office_id=081&code=103590&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "010170",
+      "stock_name": "대한광통신",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-23",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "코스닥 거래량 1위 기록 외 실질적인 투자 판단에 영향을 줄 만한 추가 정보는 부족합니다.",
+        "total": 6
+      },
+      "themes": [
+        "광통신"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 4760,
+      "stop_price": 4617,
+      "target_price": 4998,
+      "quantity": 875,
+      "position_size": 4165000,
+      "r_value": 250000.0,
+      "trading_value": 266144735723,
+      "change_pct": 15.82,
+      "foreign_5d": 2757857,
+      "inst_5d": 445624,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 대한광통신 거래대금 2272억 ...",
+          "source": "서울신문",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003619911&office_id=081&code=010170&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 1,
+    "B": 5,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 4,
+    "KOSDAQ": 2
+  },
+  "processing_time_ms": 97406.41260147095,
+  "updated_at": "2026-02-23T16:11:13.879855"
+}

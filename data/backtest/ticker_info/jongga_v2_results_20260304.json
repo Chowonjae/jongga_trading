@@ -1,0 +1,228 @@
+{
+  "date": "2026-03-04",
+  "total_candidates": 3,
+  "filtered_count": 3,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "004090",
+      "stock_name": "한국석유",
+      "market": "KOSPI",
+      "signal_date": "2026-03-04",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "미국-이란 전쟁 가능성 및 이란전 장기화 우려로 국제유가가 급등하며 정유주가 상한가를 기록하는 등 강한 상승 모멘텀이 발생.",
+        "total": 8
+      },
+      "themes": [
+        "정유",
+        "전쟁/안보"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 27450,
+      "stop_price": 26626,
+      "target_price": 28822,
+      "quantity": 151,
+      "position_size": 4144950,
+      "r_value": 250000.0,
+      "trading_value": 208300372200,
+      "change_pct": 29.79,
+      "foreign_5d": 25199,
+      "inst_5d": 143,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "이란전 장기화 우려에…정유株 동반 급등",
+          "source": "한국경제",
+          "published_at": "2026-03-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005257878&office_id=015&code=004090&page=1&sm="
+        },
+        {
+          "title": "美·이란전쟁에 방산·정유株 급등…한화에어로 역사적 신고가 터치 ...",
+          "source": "매일경제",
+          "published_at": "2026-03-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005644278&office_id=009&code=004090&page=1&sm="
+        },
+        {
+          "title": "중동 쇼크에 국제유가 급등…정유주 줄줄이 상한가",
+          "source": "한국경제",
+          "published_at": "2026-03-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005257282&office_id=015&code=004090&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "003280",
+      "stock_name": "흥아해운",
+      "market": "KOSPI",
+      "signal_date": "2026-03-04",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "이란-미국 포격 사태로 인한 해운주 상승 모멘텀 발생, 에너지주와 함께 급등하며 투자 심리 자극.",
+        "total": 7
+      },
+      "themes": [
+        "해운",
+        "중동리스크"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 2905,
+      "stop_price": 2817,
+      "target_price": 3050,
+      "quantity": 1434,
+      "position_size": 4165770,
+      "r_value": 250000.0,
+      "trading_value": 653516207750,
+      "change_pct": 24.68,
+      "foreign_5d": 1030949,
+      "inst_5d": -15779,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "같은 해운주인데 왜…현대글로비스 8%대 급락 이유는[특징주]",
+          "source": "이데일리",
+          "published_at": "2026-03-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006227571&office_id=018&code=003280&page=1&sm="
+        },
+        {
+          "title": "방산주 약세, 에너지·해운주 급등…이란發 충격에 갈린 장세(종합)",
+          "source": "뉴시스",
+          "published_at": "2026-03-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013801563&office_id=003&code=003280&page=1&sm="
+        },
+        {
+          "title": "美-이란 포격 대피처 어디?…방산·해운·정유주 급등",
+          "source": "뉴시스",
+          "published_at": "2026-03-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013800153&office_id=003&code=003280&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "014530",
+      "stock_name": "극동유화",
+      "market": "KOSPI",
+      "signal_date": "2026-03-04",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "중동 리스크로 인한 정유주 상승 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "정유",
+        "중동리스크"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 5990,
+      "stop_price": 5810,
+      "target_price": 6289,
+      "quantity": 695,
+      "position_size": 4163050,
+      "r_value": 250000.0,
+      "trading_value": 109050393920,
+      "change_pct": 29.79,
+      "foreign_5d": 213253,
+      "inst_5d": -6928,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[특징주] 정유주, 美 유조선 보호 방침에 장중 하락 전환",
+          "source": "연합뉴스",
+          "published_at": "2026-03-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015936266&office_id=001&code=014530&page=1&sm="
+        },
+        {
+          "title": "이란전 장기화 우려에…정유株 동반 급등",
+          "source": "한국경제",
+          "published_at": "2026-03-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005257878&office_id=015&code=014530&page=1&sm="
+        },
+        {
+          "title": "[특징주] 중동 리스크 확산 우려…정유주 이틀 연속 강세",
+          "source": "조선비즈",
+          "published_at": "2026-03-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001145677&office_id=366&code=014530&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 3,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 3
+  },
+  "processing_time_ms": 39460.75749397278,
+  "updated_at": "2026-03-04T16:10:51.220193"
+}

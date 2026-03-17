@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+secret.json
+virtual_secret.json
+data/state/*.json
+data/state/*.jsonl
+logs/

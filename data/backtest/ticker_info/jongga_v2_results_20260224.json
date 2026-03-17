@@ -1,0 +1,575 @@
+{
+  "date": "2026-02-24",
+  "total_candidates": 8,
+  "filtered_count": 8,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "006400",
+      "stock_name": "삼성SDI",
+      "market": "KOSPI",
+      "signal_date": "2026-02-24",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "미국 중국산 ESS 수입 규제 법안 발의 및 유럽 산업가속화법 발표 예정으로 2차전지 관련주에 긍정적 모멘텀이 예상됨.",
+        "total": 10
+      },
+      "themes": [
+        "2차전지"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 421500,
+      "stop_price": 408855,
+      "target_price": 442575,
+      "quantity": 9,
+      "position_size": 3793500,
+      "r_value": 250000.0,
+      "trading_value": 1080460352750,
+      "change_pct": 7.66,
+      "foreign_5d": 196303,
+      "inst_5d": 77539,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[특징주] 이차전지株, 美 중국산 ESS 수입 규제 법안 발의에 상승",
+          "source": "연합뉴스",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015921800&office_id=001&code=006400&page=1&sm="
+        },
+        {
+          "title": "'6000피'까지 단 31포인트…'20만전자·100만닉스' 고지 밟았다",
+          "source": "한국경제",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005254513&office_id=015&code=006400&page=1&sm="
+        },
+        {
+          "title": "유럽 산업가속화법 내주 발표…'K배터리' 반등 계기 될까",
+          "source": "머니투데이",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005321570&office_id=008&code=006400&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "006340",
+      "stock_name": "대원전선",
+      "market": "KOSPI",
+      "signal_date": "2026-02-24",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "미국 전력 수요 증가 및 AI 모멘텀으로 인한 전선 슈퍼사이클 진입 기대감, 수주 증가 가능성",
+        "total": 9
+      },
+      "themes": [
+        "전력",
+        "AI"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 6510,
+      "stop_price": 6314,
+      "target_price": 6835,
+      "quantity": 640,
+      "position_size": 4166400,
+      "r_value": 250000.0,
+      "trading_value": 791307001700,
+      "change_pct": 19.67,
+      "foreign_5d": 3326973,
+      "inst_5d": 395820,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[퇴근길머니] 관세 변수에도 상승한 코스피…이번 주 6,000선 넘을까",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000836749&office_id=422&code=006340&page=1&sm="
+        },
+        {
+          "title": "슈퍼사이클 업은 전기株, 폭발적인 수주에 '불기둥'",
+          "source": "머니투데이",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005321081&office_id=008&code=006340&page=1&sm="
+        },
+        {
+          "title": "美 전력수요에 AI 모멘텀까지…슈퍼사이클 올라탄 전기株 '덩실'",
+          "source": "머니투데이",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005320868&office_id=008&code=006340&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "489790",
+      "stock_name": "한화비전",
+      "market": "KOSPI",
+      "signal_date": "2026-02-24",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "HBM 관련 수혜 기대감으로 주가가 급등하며 투자 심리 개선, 추가 상승 여력 존재",
+        "total": 7
+      },
+      "themes": [
+        "HBM"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 80400,
+      "stop_price": 77988,
+      "target_price": 84420,
+      "quantity": 51,
+      "position_size": 4100400,
+      "r_value": 250000.0,
+      "trading_value": 496247917050,
+      "change_pct": 29.89,
+      "foreign_5d": 87343,
+      "inst_5d": -149624,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "HBM 훈풍에 주가도 날개…한화비전, 장중 ‘上’ 달성 [줍줍리포트]",
+          "source": "서울경제",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004592894&office_id=011&code=489790&page=1&sm="
+        },
+        {
+          "title": "[재계 키맨] ‘한화家 삼형제의 멘토’가 된 샐러리맨 신화… 여승주.....",
+          "source": "조선비즈",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001143656&office_id=366&code=489790&page=1&sm="
+        },
+        {
+          "title": "한화비전, HBM 수혜 기대감에 24% 급등…사상최고가",
+          "source": "뉴시스",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013784399&office_id=003&code=489790&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "096770",
+      "stock_name": "SK이노베이션",
+      "market": "KOSPI",
+      "signal_date": "2026-02-24",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "SK울산콤플렉스의 취약계층 지원은 사회공헌 활동으로 긍정적이나 주가에 미치는 영향은 미미하며, 이차전지 관련 상승은 미국 규제 법안 발의에 따른 간접적인 영향으로 제한적임. SK이노E&S의 호주 가스전 LNG 도입은 장기적인 관점에서 긍정적이나 즉각적인 주가 부양 효과는 낮다고 판단됨.",
+        "total": 7
+      },
+      "themes": [
+        "2차전지",
+        "LNG"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 137700,
+      "stop_price": 133569,
+      "target_price": 144585,
+      "quantity": 30,
+      "position_size": 4131000,
+      "r_value": 250000.0,
+      "trading_value": 197333208050,
+      "change_pct": 7.24,
+      "foreign_5d": 540913,
+      "inst_5d": 383844,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "SK울산콤플렉스, 취약계층 독거 어르신에 '영양식' 지원",
+          "source": "연합뉴스",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015921837&office_id=001&code=096770&page=1&sm="
+        },
+        {
+          "title": "[특징주] 이차전지株, 美 중국산 ESS 수입 규제 법안 발의에 상승",
+          "source": "연합뉴스",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015921800&office_id=001&code=096770&page=1&sm="
+        },
+        {
+          "title": "SK이노E&S, 호주 가스전 LNG 첫 도입…20년간 2천600만t ...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015920463&office_id=001&code=096770&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "452260",
+      "stock_name": "한화갤러리아",
+      "market": "KOSPI",
+      "signal_date": "2026-02-24",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "벤슨 매장 확장으로 인한 소폭의 긍정적 영향 예상",
+        "total": 6
+      },
+      "themes": [
+        "소비재",
+        "유통"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 3085,
+      "stop_price": 2992,
+      "target_price": 3239,
+      "quantity": 1350,
+      "position_size": 4164750,
+      "r_value": 250000.0,
+      "trading_value": 130377902644,
+      "change_pct": 8.82,
+      "foreign_5d": 2560860,
+      "inst_5d": 110456,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "벤슨, 강남역·잠실새내 등 신규 매장 연달아 선보여",
+          "source": "연합뉴스",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015917555&office_id=001&code=452260&page=1&sm="
+        },
+        {
+          "title": "벤슨, 강남·잠실 등 서울 주요 상권에 연달아 매장 개점",
+          "source": "한국경제",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005253649&office_id=015&code=452260&page=1&sm="
+        },
+        {
+          "title": "벤슨, 3월 강남·잠실새내·둔촌 등 신규 매장 개장… 서울 주요 상권...",
+          "source": "조선비즈",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001143684&office_id=366&code=452260&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "047040",
+      "stock_name": "대우건설",
+      "market": "KOSPI",
+      "signal_date": "2026-02-24",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "신규 수주 기대감으로 주가 급등 및 신고가 경신, 긍정적 모멘텀 지속 전망",
+        "total": 6
+      },
+      "themes": [
+        "건설",
+        "수주"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 8110,
+      "stop_price": 7866,
+      "target_price": 8515,
+      "quantity": 513,
+      "position_size": 4160430,
+      "r_value": 250000.0,
+      "trading_value": 213875591210,
+      "change_pct": 8.13,
+      "foreign_5d": -2856124,
+      "inst_5d": 1573013,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[특징주] 대우건설, 신규수주 기대감속 8% 급등…신고가도 경신(종합....",
+          "source": "연합뉴스",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015921771&office_id=001&code=047040&page=1&sm="
+        },
+        {
+          "title": "[특징주] 대우건설, 신규수주 기대감 지속에 장초반 3% 상승",
+          "source": "연합뉴스",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015920418&office_id=001&code=047040&page=1&sm="
+        },
+        {
+          "title": "성수4지구, '홍보 요원 철수' 문제로 조합·대우 갈등 재점화",
+          "source": "연합뉴스",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015921351&office_id=001&code=047040&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "048410",
+      "stock_name": "현대바이오",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-24",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "현대바이오가 상한가를 기록하며 증시 상승률 1위를 기록. 테마 상승 모멘텀 발생.",
+        "total": 6
+      },
+      "themes": [
+        "바이오"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 20000,
+      "stop_price": 19400,
+      "target_price": 21000,
+      "quantity": 208,
+      "position_size": 4160000,
+      "r_value": 250000.0,
+      "trading_value": 447441808670,
+      "change_pct": 12.55,
+      "foreign_5d": 1433434,
+      "inst_5d": 427574,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 우리기술 거래대금 무려 4935...",
+          "source": "서울신문",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003620342&office_id=081&code=048410&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]현대바이오 +29.99% 상한가 금일 증시 상승률 1위로...",
+          "source": "서울신문",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003619997&office_id=081&code=048410&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
+          "source": "서울신문",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003619991&office_id=081&code=048410&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "035810",
+      "stock_name": "이지홀딩스",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-24",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "이지홀딩스가 폭탄 배당 소식에 상한가를 기록하며 강한 호재로 작용.",
+        "total": 6
+      },
+      "themes": [
+        "배당"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 8530,
+      "stop_price": 8274,
+      "target_price": 8956,
+      "quantity": 488,
+      "position_size": 4162640,
+      "r_value": 250000.0,
+      "trading_value": 125740457095,
+      "change_pct": 10.49,
+      "foreign_5d": 80195,
+      "inst_5d": -192641,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[특징주 & 리포트] '미래에셋생명, 2거래일째 상한가' 등",
+          "source": "한국경제",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005253989&office_id=015&code=035810&page=1&sm="
+        },
+        {
+          "title": "이지홀딩스, 폭탄 배당 소식에 상한가 직행",
+          "source": "한국경제",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005253658&office_id=015&code=035810&page=1&sm="
+        },
+        {
+          "title": "[특징주] 이지홀딩스, ‘폭탄 배당’ 소식에 29% 급등",
+          "source": "조선비즈",
+          "published_at": "2026-02-23T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001143717&office_id=366&code=035810&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 8,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 6,
+    "KOSDAQ": 2
+  },
+  "processing_time_ms": 106389.57238197327,
+  "updated_at": "2026-02-24T16:11:49.186982"
+}

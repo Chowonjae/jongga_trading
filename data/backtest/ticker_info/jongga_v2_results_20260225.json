@@ -1,0 +1,371 @@
+{
+  "date": "2026-02-25",
+  "total_candidates": 5,
+  "filtered_count": 5,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "000270",
+      "stock_name": "기아",
+      "market": "KOSPI",
+      "signal_date": "2026-02-25",
+      "grade": "A",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "코스피 6000 시대 개막에 자동차주가 상승세를 이끌면서 기아 주가에 긍정적인 영향을 미칠 수 있음",
+        "total": 9
+      },
+      "themes": [
+        "자동차",
+        "저PBR"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 196100,
+      "stop_price": 190217,
+      "target_price": 205905,
+      "quantity": 42,
+      "position_size": 8236200,
+      "r_value": 250000.0,
+      "trading_value": 754631374600,
+      "change_pct": 12.7,
+      "foreign_5d": 356131,
+      "inst_5d": 295445,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피 6000 시대 개막…반도체, 자동차株가 이끌었다 [매경 자이앤트...",
+          "source": "매일경제",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005641890&office_id=009&code=000270&page=1&sm="
+        },
+        {
+          "title": "코스피, 사상 첫 6000 시대 [마켓시그널]",
+          "source": "서울경제",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004593365&office_id=011&code=000270&page=1&sm="
+        },
+        {
+          "title": "코스피, 종가 6000선 첫 돌파…5000피 이후 18거래일만 '새 역...",
+          "source": "이데일리",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006224523&office_id=018&code=000270&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "000720",
+      "stock_name": "현대건설",
+      "market": "KOSPI",
+      "signal_date": "2026-02-25",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "가덕도 신공항 수의계약 추진 및 현대건설 흑자 전환으로 긍정적 흐름",
+        "total": 8
+      },
+      "themes": [
+        "건설",
+        "SOC",
+        "가덕도신공항"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 155200,
+      "stop_price": 150544,
+      "target_price": 162960,
+      "quantity": 26,
+      "position_size": 4035200,
+      "r_value": 250000.0,
+      "trading_value": 446878836600,
+      "change_pct": 12.06,
+      "foreign_5d": 416105,
+      "inst_5d": 481999,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피 6000 시대 개막…반도체, 자동차株가 이끌었다 [매경 자이앤트...",
+          "source": "매일경제",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005641890&office_id=009&code=000720&page=1&sm="
+        },
+        {
+          "title": "가덕도신공항 부지공사, 대우건설 컨소시엄과 수의계약 추진",
+          "source": "조선비즈",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001144238&office_id=366&code=000720&page=1&sm="
+        },
+        {
+          "title": "건설사 ‘손실 반영’에 실적 희비… 현대·현대ENG 흑자 전환, 대우 ...",
+          "source": "조선비즈",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001144328&office_id=366&code=000720&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "003490",
+      "stock_name": "대한항공",
+      "market": "KOSPI",
+      "signal_date": "2026-02-25",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "드론 관련 전시회 참가 및 무인기 전시로 인해 드론 테마 상승 모멘텀이 예상됨",
+        "total": 8
+      },
+      "themes": [
+        "드론",
+        "우주항공"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 28950,
+      "stop_price": 28081,
+      "target_price": 30397,
+      "quantity": 143,
+      "position_size": 4139850,
+      "r_value": 250000.0,
+      "trading_value": 295752347550,
+      "change_pct": 9.25,
+      "foreign_5d": 1993718,
+      "inst_5d": 1202802,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "대한항공, 교육기부봉사단 창단…아시아나와 첫 청소년 진로특강",
+          "source": "연합뉴스",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015923886&office_id=001&code=003490&page=1&sm="
+        },
+        {
+          "title": "역대 최대 규모 드론 전시회 'DSK 2026' 개막",
+          "source": "연합뉴스",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015923627&office_id=001&code=003490&page=1&sm="
+        },
+        {
+          "title": "대한항공, 드론쇼 코리아 참가...피지컬 AI 무인기 전시",
+          "source": "한국경제TV",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001243014&office_id=215&code=003490&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "226950",
+      "stock_name": "올릭스",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-25",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "올릭스, 차세대 비만약 및 CNS 전임상 가속화로 조기 기술 이전 가능성 존재. 긍정적 모멘텀 기대.",
+        "total": 7
+      },
+      "themes": [
+        "바이오",
+        "신약개발",
+        "비만 치료제"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 163500,
+      "stop_price": 158595,
+      "target_price": 171675,
+      "quantity": 25,
+      "position_size": 4087500,
+      "r_value": 250000.0,
+      "trading_value": 172683296500,
+      "change_pct": 13.7,
+      "foreign_5d": 138129,
+      "inst_5d": 239139,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "상위 1% 주식고수, ‘상승세’ 현대차 사들였다 [주식 초고수는 지금....",
+          "source": "서울경제",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004593279&office_id=011&code=226950&page=1&sm="
+        },
+        {
+          "title": "올릭스 \"차세대 비만약·CNS 전임상 가속…조기 기술이전도 가능\"",
+          "source": "머니투데이",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005321592&office_id=008&code=226950&page=1&sm="
+        },
+        {
+          "title": "‘주주환원’ 진심 통했나…SKT, 순매수 1위 [주식 초고수는 지금]",
+          "source": "서울경제",
+          "published_at": "2026-02-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004592863&office_id=011&code=226950&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "051910",
+      "stock_name": "LG화학",
+      "market": "KOSPI",
+      "signal_date": "2026-02-25",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "정부가 LG화학의 핵심 사업인 배터리 분야의 대미 투자 기업의 애로사항을 점검하는 간담회를 개최하는 것은 긍정적이지만, 직접적인 수주나 실적 개선 등의 확실한 호재로 보기 어려움.",
+        "total": 6
+      },
+      "themes": [
+        "2차전지",
+        "대미투자"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 387500,
+      "stop_price": 375875,
+      "target_price": 406875,
+      "quantity": 10,
+      "position_size": 3875000,
+      "r_value": 250000.0,
+      "trading_value": 422499343500,
+      "change_pct": 10.56,
+      "foreign_5d": 242468,
+      "inst_5d": 60542,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "정부, 배터리·반도체 분야 대미 투자기업 입국·체류 애로 점검",
+          "source": "연합뉴스",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015924053&office_id=001&code=051910&page=1&sm="
+        },
+        {
+          "title": "정부, 대미 투자기업 입국·체류 애로점검 간담회 개최",
+          "source": "조선비즈",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001144348&office_id=366&code=051910&page=1&sm="
+        },
+        {
+          "title": "정부, 대미투자기업 애로 점검 릴레이 간담회 추진… “배터리·반도.....",
+          "source": "조선비즈",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001144349&office_id=366&code=051910&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 1,
+    "B": 4,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 4,
+    "KOSDAQ": 1
+  },
+  "processing_time_ms": 112037.36305236816,
+  "updated_at": "2026-02-25T16:11:57.086487"
+}

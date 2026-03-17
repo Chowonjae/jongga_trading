@@ -1,0 +1,271 @@
+{
+  "date": "2026-02-01",
+  "total_candidates": 4,
+  "filtered_count": 4,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "036540",
+      "stock_name": "SFA반도체",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-01",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "SFA반도체, 삼성전자/SK하이닉스 호실적 및 기관/외국인 매수세에 힘입어 상한가 기록, AI Device 수요 확대로 추가 성장 기대",
+        "total": 9
+      },
+      "themes": [
+        "반도체",
+        "AI반도체",
+        "기관/외국인 수급"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 7840,
+      "stop_price": 7604,
+      "target_price": 8232,
+      "quantity": 531,
+      "position_size": 4163040,
+      "r_value": 250000.0,
+      "trading_value": 208494579645,
+      "change_pct": 14.29,
+      "foreign_5d": 2247630,
+      "inst_5d": 3833530,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "먼저 움직일 종목은?[불 붙은 코스닥③]",
+          "source": "뉴시스",
+          "published_at": "2026-02-01T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013741967&office_id=003&code=036540&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "489790",
+      "stock_name": "한화비전",
+      "market": "KOSPI",
+      "signal_date": "2026-02-01",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "TC본더 대량 공급 기대감 및 반도체 업황 호조로 2026년 최대 실적 기대감이 높아지고 있으며, 주가가 상한가를 기록하는 등 긍정적인 모멘텀이 발생하고 있음",
+        "total": 7
+      },
+      "themes": [
+        "반도체 소부장",
+        "HBM",
+        "M&A"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 61800,
+      "stop_price": 59946,
+      "target_price": 64890,
+      "quantity": 67,
+      "position_size": 4140600,
+      "r_value": 250000.0,
+      "trading_value": 269449608450,
+      "change_pct": 11.55,
+      "foreign_5d": 563597,
+      "inst_5d": 475597,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "2월 회사채 시장 기지개…연초효과 재개 기대 속 '13곳' 출격",
+          "source": "이데일리",
+          "published_at": "2026-02-01T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006210824&office_id=018&code=489790&page=1&sm="
+        },
+        {
+          "title": "대기업·PEF도 반도체 FOMO… 매물 탐색 분주",
+          "source": "조선비즈",
+          "published_at": "2026-01-31T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001139625&office_id=366&code=489790&page=1&sm="
+        },
+        {
+          "title": "‘형제의 난’ 없었다…한화·신세계, ‘모범 승계’ 답 될까 [요즘 대....",
+          "source": "이코노미스트",
+          "published_at": "2026-02-01T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000092293&office_id=243&code=489790&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "033780",
+      "stock_name": "KT&G",
+      "market": "KOSPI",
+      "signal_date": "2026-02-01",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "KT&G의 NGP(차세대 제품) 사업 확장과 미국 블랙록의 대주주 등극은 긍정적이지만, 추가적인 실적 정보와 투자자 동향 분석이 필요함.",
+        "total": 7
+      },
+      "themes": [
+        "NGP",
+        "외국인투자"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 153900,
+      "stop_price": 149283,
+      "target_price": 161595,
+      "quantity": 27,
+      "position_size": 4155300,
+      "r_value": 250000.0,
+      "trading_value": 140964411550,
+      "change_pct": 5.7,
+      "foreign_5d": 400647,
+      "inst_5d": -267100,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "K담배 잘 나가더니 결국…美블랙록 KT&G 대주주됐다 [코주부]",
+          "source": "서울경제",
+          "published_at": "2026-01-31T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004585086&office_id=011&code=033780&page=1&sm="
+        },
+        {
+          "title": "KT&G, '릴' 앞세워 'NGP' 영토 급속 확장… 5년 누적 매출 ...",
+          "source": "전자신문",
+          "published_at": "2026-02-01T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003395238&office_id=030&code=033780&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "290650",
+      "stock_name": "엘앤씨바이오",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-01",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "52주 신고가 경신 및 외국인 대량 순매수로 긍정적 모멘텀 확보",
+        "total": 7
+      },
+      "themes": [
+        "바이오",
+        "헬스케어"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 92200,
+      "stop_price": 89434,
+      "target_price": 96810,
+      "quantity": 45,
+      "position_size": 4149000,
+      "r_value": 250000.0,
+      "trading_value": 160784664850,
+      "change_pct": 18.21,
+      "foreign_5d": 1574750,
+      "inst_5d": 807817,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "먼저 움직일 종목은?[불 붙은 코스닥③]",
+          "source": "뉴시스",
+          "published_at": "2026-02-01T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013741967&office_id=003&code=290650&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 4,
+    "C": 0
+  },
+  "by_market": {
+    "KOSDAQ": 2,
+    "KOSPI": 2
+  },
+  "processing_time_ms": 128662.87565231323,
+  "updated_at": "2026-02-01T16:11:42.722369"
+}

@@ -1,0 +1,629 @@
+{
+  "date": "2026-02-04",
+  "total_candidates": 9,
+  "filtered_count": 9,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "009070",
+      "stock_name": "KCTC",
+      "market": "KOSPI",
+      "signal_date": "2026-02-04",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "미국 투자자의 쿠팡 투자 소식에 KCTC가 쿠팡 관련주로 부각되어 상승 모멘텀을 얻고 있으며, 부동산 자산 보유 테마에도 연관되어 긍정적 영향을 받고 있음",
+        "total": 8
+      },
+      "themes": [
+        "쿠팡 관련주",
+        "부동산 자산 보유"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 7990,
+      "stop_price": 7750,
+      "target_price": 8389,
+      "quantity": 521,
+      "position_size": 4162790,
+      "r_value": 250000.0,
+      "trading_value": 138808861435,
+      "change_pct": 16.13,
+      "foreign_5d": 503047,
+      "inst_5d": 304,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]코스피 거래량 1위 SK증권 953원으로 9.54% 상승",
+          "source": "서울신문",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003614005&office_id=081&code=009070&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "001440",
+      "stock_name": "대한전선",
+      "market": "KOSPI",
+      "signal_date": "2026-02-04",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "미국 데이터센터 HVDC 케이블 공급 계약 임박 및 AI 인프라 수요 급증으로 인한 수주 기대감, 2025년 4분기 실적 호조, 목표주가 상향 등 긍정적 요소가 다수 존재함",
+        "total": 8
+      },
+      "themes": [
+        "AI 데이터센터",
+        "해저케이블",
+        "초고압(HVDC) 전력망"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 33500,
+      "stop_price": 32495,
+      "target_price": 35175,
+      "quantity": 124,
+      "position_size": 4154000,
+      "r_value": 250000.0,
+      "trading_value": 434478623100,
+      "change_pct": 8.77,
+      "foreign_5d": 3071260,
+      "inst_5d": 688859,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "대한전선, '일렉스 코리아'서 HVDC 턴키 설루션 선봬",
+          "source": "연합뉴스",
+          "published_at": "2026-02-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015883769&office_id=001&code=001440&page=1&sm="
+        },
+        {
+          "title": "‘몸값 3000억’ 서울전선 매각 본격화… 전선업계 지각변동 예고",
+          "source": "조선비즈",
+          "published_at": "2026-02-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001140522&office_id=366&code=001440&page=1&sm="
+        },
+        {
+          "title": "대한전선, 일렉스코리아 참가…HVDC 턴키 솔루션 선보여",
+          "source": "이데일리",
+          "published_at": "2026-02-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006212804&office_id=018&code=001440&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "033100",
+      "stock_name": "제룡전기",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-04",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "AI 데이터센터 및 ESS 테마 수혜 기대감, 한국전력 변압기 공급 계약 체결 등 긍정적 요인이 있으나, 시장 약세 및 원자재 가격 상승 리스크 존재.",
+        "total": 8
+      },
+      "themes": [
+        "전력설비",
+        "AI 데이터센터",
+        "ESS"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 60400,
+      "stop_price": 58588,
+      "target_price": 63420,
+      "quantity": 68,
+      "position_size": 4107200,
+      "r_value": 250000.0,
+      "trading_value": 142574940550,
+      "change_pct": 26.76,
+      "foreign_5d": 130935,
+      "inst_5d": 306569,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피 반등했지만…하락베팅에 '공매도 대기자금' 사상최대",
+          "source": "연합뉴스",
+          "published_at": "2026-02-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015885078&office_id=001&code=033100&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "010060",
+      "stock_name": "OCI홀딩스",
+      "market": "KOSPI",
+      "signal_date": "2026-02-04",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "태양광 테마 강세 및 외국인 수급 개선, 중국 태양광 공급과잉 해소 기대감에 따른 주가 급등 모멘텀이 긍정적",
+        "total": 7
+      },
+      "themes": [
+        "태양광"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 151100,
+      "stop_price": 146567,
+      "target_price": 158655,
+      "quantity": 27,
+      "position_size": 4079700,
+      "r_value": 250000.0,
+      "trading_value": 182311899600,
+      "change_pct": 28.05,
+      "foreign_5d": 87640,
+      "inst_5d": -99114,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "유니드, 주당 2천원 현금배당…전년 대비 11% 확대",
+          "source": "연합뉴스",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015882087&office_id=001&code=010060&page=1&sm="
+        },
+        {
+          "title": "\"태양광 가격 30% 오른다\"…HD현대엔솔, 중국 대안 급부상",
+          "source": "한국경제TV",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001240362&office_id=215&code=010060&page=1&sm="
+        },
+        {
+          "title": "우주 태양광, 재조명…관련 ETF 반등 조건은[산업별 ESG 리포트⑧]",
+          "source": "한국경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005245936&office_id=015&code=010060&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "020150",
+      "stock_name": "롯데에너지머티리얼즈",
+      "market": "KOSPI",
+      "signal_date": "2026-02-04",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "AI 회로박 사업 성장과 ESS 전지박의 하이엔드 제품 단독 채택으로 2026년 흑자 전환 기대감이 높아지고 있음.",
+        "total": 7
+      },
+      "themes": [
+        "AI반도체",
+        "2차전지",
+        "ESS"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 47750,
+      "stop_price": 46317,
+      "target_price": 50137,
+      "quantity": 87,
+      "position_size": 4154250,
+      "r_value": 250000.0,
+      "trading_value": 102395520550,
+      "change_pct": 13.83,
+      "foreign_5d": 4706,
+      "inst_5d": -34212,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "롯데케미칼 작년 4분기 영업손실 4천339억원…\"고기능성 소재 비중 ...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015885345&office_id=001&code=020150&page=1&sm="
+        },
+        {
+          "title": "[특징주] 롯데에너지머티리얼즈, 흑자전환 기대에 14%↑ 마감(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-02-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015885267&office_id=001&code=020150&page=1&sm="
+        },
+        {
+          "title": "[특징주] 롯데에너지머티리얼즈, 흑자 전환 기대에 14% 급등",
+          "source": "연합뉴스",
+          "published_at": "2026-02-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015884105&office_id=001&code=020150&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "077360",
+      "stock_name": "덕산하이메탈",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-04",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "반도체 업황 호조 및 SK하이닉스와의 대규모 공급 계약으로 긍정적 모멘텀이 존재하나, 시장 약세 및 외국인 매도세로 인한 변동성 주의 필요.",
+        "total": 7
+      },
+      "themes": [
+        "반도체 소재",
+        "HBM"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 11640,
+      "stop_price": 11290,
+      "target_price": 12222,
+      "quantity": 357,
+      "position_size": 4155480,
+      "r_value": 250000.0,
+      "trading_value": 158643439015,
+      "change_pct": 26.8,
+      "foreign_5d": -726917,
+      "inst_5d": 448534,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "쇼크 털어낸 코스피, 급락→'급등'…삼전·닉스 '불기둥'",
+          "source": "한국경제TV",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001240256&office_id=215&code=077360&page=1&sm="
+        },
+        {
+          "title": "개장 전 쏟아진 우주 모멘텀에…관련주 장 초반 강세",
+          "source": "머니투데이",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005313122&office_id=008&code=077360&page=1&sm="
+        },
+        {
+          "title": "코스피 주춤했지만…15만전자·88만닉스 '건재' 상승세 계속 [코스피 ...",
+          "source": "이코노미스트",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000092432&office_id=243&code=077360&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "225190",
+      "stock_name": "LK삼양",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-04",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "스페이스X 테마 상한가 및 우주항공 산업 호황, 외국인 순매수 급증으로 투자심리 개선.",
+        "total": 6
+      },
+      "themes": [
+        "스페이스X",
+        "우주항공"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 2185,
+      "stop_price": 2119,
+      "target_price": 2294,
+      "quantity": 1906,
+      "position_size": 4164610,
+      "r_value": 250000.0,
+      "trading_value": 147341271870,
+      "change_pct": 17.66,
+      "foreign_5d": 948112,
+      "inst_5d": 0,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "LK삼양 상한가…우주관련주 들썩",
+          "source": "한국경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005246275&office_id=015&code=225190&page=1&sm="
+        },
+        {
+          "title": "\"방산 다음은 여기\" 우르르…李 대통령이 밀자 '주가 불기둥' [종목+...",
+          "source": "한국경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005246026&office_id=015&code=225190&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 아주IB투자 거래대금 188억 ...",
+          "source": "서울신문",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003614003&office_id=081&code=225190&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "491000",
+      "stock_name": "리브스메드",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-04",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 0,
+        "llm_reason": "미국 FDA 인증 후 첫 대규모 수주 계약 및 유럽 CE-MDR 재인증 완료로 추가 수주 기대감이 존재하며, 수면·호흡기 의료기기 시장 성장 및 경쟁사 리콜 사태로 인한 반사이익 기대.",
+        "total": 6
+      },
+      "themes": [
+        "수면 건강",
+        "홈케어 의료기기",
+        "바이오"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": false
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 87400,
+      "stop_price": 84778,
+      "target_price": 91770,
+      "quantity": 47,
+      "position_size": 4107800,
+      "r_value": 250000.0,
+      "trading_value": 233660031250,
+      "change_pct": 17.16,
+      "foreign_5d": 0,
+      "inst_5d": 0,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "오버행 해소 리브스메드 상한가…'상폐' 파멥신 115원에 퇴장[바이오....",
+          "source": "이데일리",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006211949&office_id=018&code=491000&page=1&sm="
+        },
+        {
+          "title": "지난해 스타트업 투자 '5.9조'…회복 국면 진입",
+          "source": "블로터",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000078872&office_id=293&code=491000&page=1&sm="
+        },
+        {
+          "title": "2025년 스타트업 투자 5.9조원…“V자형 회복 국면 진입했다”",
+          "source": "전자신문",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003395761&office_id=030&code=491000&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "100790",
+      "stock_name": "미래에셋벤처투자",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-04",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "스페이스X와 xAI 합병 소식으로 미래에셋벤처투자 주가가 급등하고 있으며, 미래에셋 그룹의 스페이스X 투자 수혜 기대감에 투자 심리가 긍정적으로 작용하고 있음",
+        "total": 6
+      },
+      "themes": [
+        "우주항공",
+        "AI",
+        "벤처캐피탈"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 25000,
+      "stop_price": 24250,
+      "target_price": 26250,
+      "quantity": 166,
+      "position_size": 4150000,
+      "r_value": 250000.0,
+      "trading_value": 210512789375,
+      "change_pct": 13.12,
+      "foreign_5d": -428433,
+      "inst_5d": 140375,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[특징주] 미래에셋벤처투자 장초반 16%↑…이틀 연속 급등",
+          "source": "연합뉴스",
+          "published_at": "2026-02-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015883980&office_id=001&code=100790&page=1&sm="
+        },
+        {
+          "title": "“어제 못버틴 개미님들 다 털고 갑니다”…코스피 338포인트 폭등",
+          "source": "매일경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005631846&office_id=009&code=100790&page=1&sm="
+        },
+        {
+          "title": "\"반도체 의심말라\"… 코스피 338P 폭등",
+          "source": "매일경제",
+          "published_at": "2026-02-03T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005631768&office_id=009&code=100790&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 9,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 4,
+    "KOSDAQ": 5
+  },
+  "processing_time_ms": 324516.64185523987,
+  "updated_at": "2026-02-04T16:15:11.496846"
+}

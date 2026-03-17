@@ -1,0 +1,29 @@
+{
+  "signal_dir": "data/backtest/ticker_info",
+  "state_path": "data/state/live_state.json",
+  "audit_log_path": "data/state/order_audit_log.jsonl",
+  "secret_path": "secret.json",
+  "virtual_secret_path": null,
+  "market": "KRX",
+  "timezone": "Asia/Seoul",
+  "dry_run": true,
+  "schedule": {
+    "buy_start_time": "16:00",
+    "sell_start_time": "08:00",
+    "sell_target_end_time": "09:00",
+    "force_liquidate_end_time": "09:01"
+  },
+  "policy": {
+    "buy_order_type": "market",
+    "sell_order_type": "market",
+    "buy_quantity_per_signal": 1,
+    "buy_condition": null,
+    "sell_condition": null,
+    "retry_count": 2,
+    "retry_delay_seconds": 1.0,
+    "timeout_seconds": 4.0,
+    "cancel_on_timeout": true,
+    "max_slippage_ratio": 0.02,
+    "nxt_preferred": true
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "date": "2026-02-18",
+  "total_candidates": 2,
+  "filtered_count": 2,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "006800",
+      "stock_name": "미래에셋증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-18",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 3,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "미래에셋증권 관련 직접적인 호재는 없으나, 증시 랠리 기대감과 SK하이닉스 투자에 따른 채권 시장 안정 기대감이 간접적인 긍정 요인으로 작용할 수 있음.",
+        "total": 7
+      },
+      "themes": [
+        "증시 랠리",
+        "채권 시장 안정"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 61600,
+      "stop_price": 59752,
+      "target_price": 64680,
+      "quantity": 67,
+      "position_size": 4127200,
+      "r_value": 250000.0,
+      "trading_value": 1365693214350,
+      "change_pct": 15.36,
+      "foreign_5d": 337040,
+      "inst_5d": -264909,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "랠리 지속 vs 속도 조절…연휴 후 증시 향방은?",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-18T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000834924&office_id=422&code=006800&page=1&sm="
+        },
+        {
+          "title": "SK하이닉스 1조원 투자…채권 시장 '단비'",
+          "source": "한국경제",
+          "published_at": "2026-02-18T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005251943&office_id=015&code=006800&page=1&sm="
+        },
+        {
+          "title": "\"불장이잖아\" 예금만 하던 아빠 달라졌다...고령층도 레버리지 베팅↑",
+          "source": "머니투데이",
+          "published_at": "2026-02-18T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005319182&office_id=008&code=006800&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "017670",
+      "stock_name": "SK텔레콤",
+      "market": "KOSPI",
+      "signal_date": "2026-02-18",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "SK그룹 협력사 상생기금 전달 및 AI 비서 관련 이슈 존재. 보조금 관련 내용은 중립적.",
+        "total": 7
+      },
+      "themes": [
+        "AI",
+        "그룹재편"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 86500,
+      "stop_price": 83905,
+      "target_price": 90825,
+      "quantity": 48,
+      "position_size": 4152000,
+      "r_value": 250000.0,
+      "trading_value": 354701925550,
+      "change_pct": 10.9,
+      "foreign_5d": 648940,
+      "inst_5d": 928539,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "SK그룹, 협력사 상생기금 전달…1% 행복나눔도",
+          "source": "매일경제",
+          "published_at": "2026-02-18T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005638303&office_id=009&code=017670&page=1&sm="
+        },
+        {
+          "title": "아무한테나 문자 보내고 내 뒷담화까지…'AI 비서' 편리함의 대가",
+          "source": "머니투데이",
+          "published_at": "2026-02-18T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005319113&office_id=008&code=017670&page=1&sm="
+        },
+        {
+          "title": "삼성·애플 신작 출시 앞두고…보조금 대란 또 터질까",
+          "source": "뉴시스",
+          "published_at": "2026-02-18T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013773598&office_id=003&code=017670&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 2,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 2
+  },
+  "processing_time_ms": 55209.17248725891,
+  "updated_at": "2026-02-18T16:10:39.220207"
+}

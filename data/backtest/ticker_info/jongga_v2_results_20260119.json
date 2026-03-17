@@ -1,0 +1,721 @@
+{
+  "date": "2026-01-19",
+  "total_candidates": 11,
+  "filtered_count": 11,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "000270",
+      "stock_name": "기아",
+      "market": "KOSPI",
+      "signal_date": "2026-01-19",
+      "grade": "A",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "현대차 그룹 전체에 대한 긍정적인 전망이 기아 주가에도 긍정적인 영향을 줄 수 있으며, 코스피 상승세 또한 투자 심리에 긍정적으로 작용할 수 있습니다. 다만 개별 종목에 대한 직접적인 호재는 아니므로 2점으로 평가합니다.",
+        "total": 9
+      },
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 169500,
+      "stop_price": 164415,
+      "target_price": 177975,
+      "quantity": 49,
+      "position_size": 8305500,
+      "r_value": 250000.0,
+      "trading_value": 660978476900,
+      "change_pct": 12.18,
+      "foreign_5d": 445731,
+      "inst_5d": 303919,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피, 트럼프발 불확실성에도 사상 첫 4,900대…'오천피' 코앞(...",
+          "source": "연합뉴스",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015855088&office_id=001&code=000270&page=1&sm="
+        },
+        {
+          "title": "'피지컬 AI' 업고 달리는 현대차, 시가총액 100조 돌파 코앞(종합...",
+          "source": "연합뉴스",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015855161&office_id=001&code=000270&page=1&sm="
+        },
+        {
+          "title": "'피지컬 AI' 업고 달리는 현대차, 장중 시가총액 90조원 돌파",
+          "source": "연합뉴스",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015854083&office_id=001&code=000270&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "454910",
+      "stock_name": "두산로보틱스",
+      "market": "KOSPI",
+      "signal_date": "2026-01-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "두산로보틱스 관련 뉴스들이 협동로봇 수요 기대감으로 인한 신고가 경신 등 긍정적인 내용이 주를 이루고 있으며, 이는 주가 상승에 긍정적인 영향을 미칠 수 있습니다. 코스피 상승 역시 투자 심리에 긍정적인 영향을 줄 수 있습니다.",
+        "total": 9
+      },
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 107700,
+      "stop_price": 104469,
+      "target_price": 113085,
+      "quantity": 38,
+      "position_size": 4092600,
+      "r_value": 250000.0,
+      "trading_value": 602664615950,
+      "change_pct": 19.14,
+      "foreign_5d": 318939,
+      "inst_5d": 376083,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피 4,900선 돌파...'오천피' 눈앞",
+          "source": "연합뉴스TV",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000824324&office_id=422&code=454910&page=1&sm="
+        },
+        {
+          "title": "[특징주] 두산로봇틱스, 협동로봇 수요 기대감에 신고가(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015855096&office_id=001&code=454910&page=1&sm="
+        },
+        {
+          "title": "[특징주] 두산로봇틱스, 협동로봇 수요 기대감에 신고가",
+          "source": "연합뉴스",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015853862&office_id=001&code=454910&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "005380",
+      "stock_name": "현대차",
+      "market": "KOSPI",
+      "signal_date": "2026-01-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "현대차의 시가총액 100조 돌파 기대감과 코스피 상승에 따른 주가 상승이 긍정적인 요인으로 작용하고 있습니다. 전반적으로 현대차에 대한 투자 심리가 개선되고 있는 것으로 판단됩니다.",
+        "total": 9
+      },
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 480000,
+      "stop_price": 465600,
+      "target_price": 504000,
+      "quantity": 8,
+      "position_size": 3840000,
+      "r_value": 250000.0,
+      "trading_value": 2768643471750,
+      "change_pct": 16.22,
+      "foreign_5d": -2519284,
+      "inst_5d": 269345,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "현대차 시총 100조 돌파 목전에…3위로 껑충",
+          "source": "연합뉴스TV",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000824337&office_id=422&code=005380&page=1&sm="
+        },
+        {
+          "title": "'피지컬 AI' 업고 달리는 현대차, 시가총액 100조 돌파 코앞(종...",
+          "source": "연합뉴스",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015855161&office_id=001&code=005380&page=1&sm="
+        },
+        {
+          "title": "코스피, 첫 4900선 돌파…'삼전·닉스·현대차' 상승 마감 [HK영상...",
+          "source": "한국경제",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005239163&office_id=015&code=005380&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "056080",
+      "stock_name": "유진로봇",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "두산로보틱스 급등 및 산업용 로봇주 동반 강세로 유진로봇에도 긍정적인 영향을 줄 수 있다는 기대감이 반영되어 테마 상승으로 판단됨",
+        "total": 8
+      },
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 32850,
+      "stop_price": 31864,
+      "target_price": 34492,
+      "quantity": 126,
+      "position_size": 4139100,
+      "r_value": 250000.0,
+      "trading_value": 204355838075,
+      "change_pct": 28.57,
+      "foreign_5d": 1342443,
+      "inst_5d": 522551,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "반도체 다음은 로봇 랠리?…두산로보틱스, 20%대 급등 [줍줍 리포트...",
+          "source": "서울경제",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004580304&office_id=011&code=056080&page=1&sm="
+        },
+        {
+          "title": "[특징주] 두산로보틱스 1년 중 최고가… 산업용 로봇株 동반 강세",
+          "source": "조선비즈",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001136958&office_id=366&code=056080&page=1&sm="
+        },
+        {
+          "title": "\"로봇주는 오늘도 상승\"…두산로보틱스, 17%대↑[핫종목]",
+          "source": "뉴스1",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0008721051&office_id=421&code=056080&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "058610",
+      "stock_name": "에스피지",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-19",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "뉴스들이 에스피지에 직접적인 영향을 주는 호재로 보기 어렵습니다. 인기 검색 종목에 포함되었으나, 긍정적인 재료로 보기 어렵습니다. 투자자 순매수 상위 종목에 포함되지 않았고, 현대차 관련 기사가 있지만 에스피지에 미치는 영향이 미미하다고 판단됩니다.",
+        "total": 8
+      },
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 112600,
+      "stop_price": 109222,
+      "target_price": 118230,
+      "quantity": 37,
+      "position_size": 4166200,
+      "r_value": 250000.0,
+      "trading_value": 508330648450,
+      "change_pct": 21.86,
+      "foreign_5d": 85043,
+      "inst_5d": 402340,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
+          "source": "서울신문",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003609881&office_id=081&code=058610&page=1&sm="
+        },
+        {
+          "title": "[투자자 순매수 TOP5] 기관, 로봇주 매수 상위 바이오 대형주 차익...",
+          "source": "SBS Biz",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000487141&office_id=374&code=058610&page=1&sm="
+        },
+        {
+          "title": "“형님, 저도 따라갈게요”...현대차 훈풍에 주목받는 기아",
+          "source": "매경이코노미",
+          "published_at": "2026-01-18T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000102850&office_id=024&code=058610&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "457190",
+      "stock_name": "이수스페셜티케미컬",
+      "market": "KOSPI",
+      "signal_date": "2026-01-19",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "제공된 뉴스들은 특정 종목에 대한 직접적인 호재성 정보보다는 시장 전반의 동향이나 개별 종목의 단기적인 주가 변동에 대한 내용이 주를 이루고 있습니다. 이수스페셜티케미컬에 직접적인 영향을 미치는 정보가 부족하므로 중립적인 소식으로 판단합니다.",
+        "total": 7
+      },
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 78200,
+      "stop_price": 75854,
+      "target_price": 82110,
+      "quantity": 53,
+      "position_size": 4144600,
+      "r_value": 250000.0,
+      "trading_value": 231033612350,
+      "change_pct": 29.9,
+      "foreign_5d": 33308,
+      "inst_5d": 11930,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]한화갤러리아우 29.99% 상한가 금일 증시 상승률 1위...",
+          "source": "서울신문",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003609884&office_id=081&code=457190&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]1월 19일 코스피 주요 종목 마감시황",
+          "source": "서울신문",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003609882&office_id=081&code=457190&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]‘참엔지니어링’ 29.92% 상한가…실시간 상승률 1위",
+          "source": "서울신문",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003609748&office_id=081&code=457190&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "047050",
+      "stock_name": "포스코인터내셔널",
+      "market": "KOSPI",
+      "signal_date": "2026-01-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "포스코인터내셔널의 알래스카 LNG 강관 공급 부각 뉴스가 긍정적인 실적 개선 기대감을 주고 있으며, 다른 뉴스들은 직접적인 연관성이 없어 제한적인 영향을 미치므로 긍정적 호재로 판단됩니다.",
+        "total": 7
+      },
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 62500,
+      "stop_price": 60625,
+      "target_price": 65625,
+      "quantity": 66,
+      "position_size": 4125000,
+      "r_value": 250000.0,
+      "trading_value": 174069233050,
+      "change_pct": 9.08,
+      "foreign_5d": 1364218,
+      "inst_5d": 392770,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[마켓PRO] Today's Pick : \"드디어 나온 BTS 복귀계획...",
+          "source": "한국경제",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005238871&office_id=015&code=047050&page=1&sm="
+        },
+        {
+          "title": "“넷플릭스 고점 대비 많이 떨어졌던데”…이번주 실적발표 ‘슈퍼위...",
+          "source": "매일경제",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005623581&office_id=009&code=047050&page=1&sm="
+        },
+        {
+          "title": "포스코인터내셔널, 알래스카 LNG ‘강관 공급 실익’ 부각에 4%대 강...",
+          "source": "이데일리",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006202883&office_id=018&code=047050&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "389500",
+      "stock_name": "에스비비테크",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "두산로보틱스의 급등은 로봇 테마 전반에 대한 투자 심리를 자극하며, 에스비비테크에도 긍정적인 영향을 줄 수 있습니다. 따라서 긍정적 호재로 판단됩니다.",
+        "total": 7
+      },
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 68100,
+      "stop_price": 66057,
+      "target_price": 71505,
+      "quantity": 61,
+      "position_size": 4154100,
+      "r_value": 250000.0,
+      "trading_value": 156974386300,
+      "change_pct": 24.27,
+      "foreign_5d": -202691,
+      "inst_5d": 37858,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "로봇株 열풍 계속…두산로보틱스 20% 급등",
+          "source": "한국경제",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005238925&office_id=015&code=389500&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "459510",
+      "stock_name": "나우로보틱스",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-19",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "로봇주 열풍은 나우로보틱스에 긍정적 영향을 줄 수 있으나, 자금조달 시장의 어려움과 신규 주식 부자 관련 뉴스는 직접적인 호재로 보기 어렵습니다. 따라서 중립적인 관점에서 1점으로 평가합니다.",
+        "total": 7
+      },
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 34600,
+      "stop_price": 33562,
+      "target_price": 36330,
+      "quantity": 120,
+      "position_size": 4152000,
+      "r_value": 250000.0,
+      "trading_value": 107586778375,
+      "change_pct": 20.14,
+      "foreign_5d": 497927,
+      "inst_5d": 19340,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "로봇株 열풍 계속…두산로보틱스 20% 급등",
+          "source": "한국경제",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005238925&office_id=015&code=459510&page=1&sm="
+        },
+        {
+          "title": "찬바람 이어지는 자금조달 시장…메자닌 발행 석달째 감소",
+          "source": "서울경제",
+          "published_at": "2026-01-18T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004580079&office_id=011&code=459510&page=1&sm="
+        },
+        {
+          "title": "작년 신규 상장 100억 이상 주식부자 119명…에임드바이오 남도현 ...",
+          "source": "뉴스1",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0008720667&office_id=421&code=459510&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "352820",
+      "stock_name": "하이브",
+      "market": "KOSPI",
+      "signal_date": "2026-01-19",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 0,
+        "llm_reason": "하이브에 대한 긍정적, 중립적 뉴스가 혼재되어 있습니다. BTS 월드투어 매출 기대감으로 주가가 강세를 보이고 있으며, 4분기 실적 부진에도 불구하고 BTS 활동 재개에 대한 기대감이 목표가 상향으로 이어지고 있습니다. 코스포 차기 의장 선거 관련 뉴스는 하이브 자체에는 직접적인 영향이 없다고 판단됩니다. 따라서 긍정적 요인이 있으나, 실적 부진을 상쇄할 정도는 아니라고 판단하여 2점으로 평가합니다.",
+        "total": 6
+      },
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": false
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 366500,
+      "stop_price": 355505,
+      "target_price": 384825,
+      "quantity": 11,
+      "position_size": 4031500,
+      "r_value": 250000.0,
+      "trading_value": 302549905000,
+      "change_pct": 8.92,
+      "foreign_5d": -49459,
+      "inst_5d": -161980,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[단독]코스포 차기 의장, 선거로 뽑는다…한상우-김재원 '2파전'",
+          "source": "머니투데이",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005306366&office_id=008&code=352820&page=1&sm="
+        },
+        {
+          "title": "하이브, ‘BTS 월드투어’ 매출 기대감 속 4%대 강세[특징주]",
+          "source": "이데일리",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006202910&office_id=018&code=352820&page=1&sm="
+        },
+        {
+          "title": "하이브, 4Q 실적 부진…BTS로 반등 기대 '목표가↑'-다올",
+          "source": "이데일리",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006202741&office_id=018&code=352820&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "466100",
+      "stock_name": "클로봇",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-19",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "클로봇이 인기 검색 종목에 포함된 것은 단순한 관심도를 나타내는 중립적인 신호로, 주가에 직접적인 영향을 미치는 호재로 보기 어렵습니다.",
+        "total": 6
+      },
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 75700,
+      "stop_price": 73429,
+      "target_price": 79485,
+      "quantity": 55,
+      "position_size": 4163500,
+      "r_value": 250000.0,
+      "trading_value": 374843596950,
+      "change_pct": 12.99,
+      "foreign_5d": 84707,
+      "inst_5d": 91203,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
+          "source": "서울신문",
+          "published_at": "2026-01-19T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003609881&office_id=081&code=466100&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 1,
+    "B": 10,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 6,
+    "KOSDAQ": 5
+  },
+  "processing_time_ms": 134120.0349330902,
+  "updated_at": "2026-01-19T16:55:00.900879"
+}

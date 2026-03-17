@@ -1,0 +1,157 @@
+{
+  "date": "2026-03-07",
+  "total_candidates": 2,
+  "filtered_count": 2,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "078600",
+      "stock_name": "대주전자재료",
+      "market": "KOSDAQ",
+      "signal_date": "2026-03-07",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "중동 지정학적 리스크로 인한 태양광 에너지 수요 증가 기대감이 반영되어 태양광 테마 상승 모멘텀 발생",
+        "total": 7
+      },
+      "themes": [
+        "태양광"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 118800,
+      "stop_price": 115236,
+      "target_price": 124740,
+      "quantity": 35,
+      "position_size": 4158000,
+      "r_value": 250000.0,
+      "trading_value": 239123966400,
+      "change_pct": 23.24,
+      "foreign_5d": 246605,
+      "inst_5d": 633248,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "중동발 지정학적 리스크에…태양광주 반사수혜 기대",
+          "source": "머니투데이",
+          "published_at": "2026-03-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005326234&office_id=008&code=078600&page=1&sm="
+        },
+        {
+          "title": "중동 리스크에 믿을 에너지원은 '이것'...태양광주 일제히 급등세[특....",
+          "source": "이데일리",
+          "published_at": "2026-03-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006229572&office_id=018&code=078600&page=1&sm="
+        },
+        {
+          "title": "“천궁 실전능력 확인” LIG넥스원, 롤러코스터 장세에도 52주 신고가",
+          "source": "주간동아",
+          "published_at": "2026-03-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000037786&office_id=037&code=078600&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "950160",
+      "stock_name": "코오롱티슈진",
+      "market": "KOSDAQ",
+      "signal_date": "2026-03-07",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "코오롱티슈진이 미국 정형외과학회에서 'TG-C' 임상 데이터를 공개하고 세계 최대 정형외과 학술대회에 참가하는 것은 긍정적인 신호로, 신약 개발 및 상용화에 대한 기대감을 높일 수 있습니다.",
+        "total": 7
+      },
+      "themes": [
+        "바이오",
+        "신약개발"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 113000,
+      "stop_price": 109610,
+      "target_price": 118650,
+      "quantity": 36,
+      "position_size": 4068000,
+      "r_value": 250000.0,
+      "trading_value": 107869913000,
+      "change_pct": 10.46,
+      "foreign_5d": 337722,
+      "inst_5d": 41450,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코오롱티슈진, 美 정형외과학회서 ‘TG-C’ 임상 데이터 공개",
+          "source": "매일경제",
+          "published_at": "2026-03-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005646349&office_id=009&code=950160&page=1&sm="
+        },
+        {
+          "title": "코오롱티슈진, 세계 최대 정형외과 학술대회 '2026 AAOS' 참가",
+          "source": "한국경제",
+          "published_at": "2026-03-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005258929&office_id=015&code=950160&page=1&sm="
+        },
+        {
+          "title": "코스피, 5580대 강보합 마감…코스닥은 3%대 상승",
+          "source": "매일경제",
+          "published_at": "2026-03-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005646310&office_id=009&code=950160&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 2,
+    "C": 0
+  },
+  "by_market": {
+    "KOSDAQ": 2
+  },
+  "processing_time_ms": 100698.81987571716,
+  "updated_at": "2026-03-07T16:11:17.818691"
+}

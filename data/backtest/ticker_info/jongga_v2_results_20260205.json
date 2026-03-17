@@ -1,0 +1,442 @@
+{
+  "date": "2026-02-05",
+  "total_candidates": 6,
+  "filtered_count": 6,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "323410",
+      "stock_name": "카카오뱅크",
+      "market": "KOSPI",
+      "signal_date": "2026-02-05",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "2025년 역대 최대 실적 달성 및 주주환원 정책 강화로 긍정적 투자 심리 형성",
+        "total": 7
+      },
+      "themes": [
+        "인터넷은행",
+        "핀테크",
+        "주주환원"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 26850,
+      "stop_price": 26044,
+      "target_price": 28192,
+      "quantity": 155,
+      "position_size": 4161750,
+      "r_value": 250000.0,
+      "trading_value": 571523319900,
+      "change_pct": 7.4,
+      "foreign_5d": 1453296,
+      "inst_5d": 106685,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[IPO챗] 케이뱅크 \"주주친화적 공모구조…금융혁신 선두주자될 것\"(...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015887095&office_id=001&code=323410&page=1&sm="
+        },
+        {
+          "title": "신보중앙회 \"카카오뱅크도 소상공인 전환보증 취급\"",
+          "source": "연합뉴스",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015886879&office_id=001&code=323410&page=1&sm="
+        },
+        {
+          "title": "[한경유레카 특징주] 카카오뱅크, 4분기 실적 발표",
+          "source": "한국경제",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005247204&office_id=015&code=323410&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "440110",
+      "stock_name": "파두",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-05",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 2,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 0,
+        "llm_reason": "파두는 거래 재개 후 상한가를 기록하고 있으며, 대규모 공급 계약 체결 및 흑자 전환 전망으로 투자 심리가 개선되고 있습니다.",
+        "total": 7
+      },
+      "themes": [
+        "AI반도체",
+        "데이터센터",
+        "SSD"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": false
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 44700,
+      "stop_price": 43359,
+      "target_price": 46935,
+      "quantity": 93,
+      "position_size": 4157100,
+      "r_value": 250000.0,
+      "trading_value": 708382534850,
+      "change_pct": 24.69,
+      "foreign_5d": 0,
+      "inst_5d": 0,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피 급락에도 초고수들은 이종목 줍줍 [주식 초고수는 지금]",
+          "source": "매일경제",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005632940&office_id=009&code=440110&page=1&sm="
+        },
+        {
+          "title": "반도체 대장 '삼전·SK하닉' 줄줄이 밀리는데…'신고가' 급등",
+          "source": "한국경제",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005247156&office_id=015&code=440110&page=1&sm="
+        },
+        {
+          "title": "[주간 소부장] 메모리 투자는 아직...주52시간 빠진 반도체특별법 통...",
+          "source": "한국경제",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005247038&office_id=015&code=440110&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "139480",
+      "stock_name": "이마트",
+      "market": "KOSPI",
+      "signal_date": "2026-02-05",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "대형마트 새벽배송 규제 완화 기대감 및 2026년 실적 개선 전망으로 긍정적 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "온·오프라인 상생",
+        "가성비 소비",
+        "규제 완화 수혜"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 103600,
+      "stop_price": 100492,
+      "target_price": 108780,
+      "quantity": 40,
+      "position_size": 4144000,
+      "r_value": 250000.0,
+      "trading_value": 150704259900,
+      "change_pct": 9.51,
+      "foreign_5d": 129817,
+      "inst_5d": 19673,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "이마트24, '두바이 스타일' 디저트 제품 10종 선보여",
+          "source": "연합뉴스",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015886363&office_id=001&code=139480&page=1&sm="
+        },
+        {
+          "title": "대형마트 '가성비' 선물세트 매출 호조…7일부터 본판매",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000830520&office_id=422&code=139480&page=1&sm="
+        },
+        {
+          "title": "[특징주] 이마트, 대형마트 새벽배송 허용 논의 소식에 8% 급등",
+          "source": "연합뉴스",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015886612&office_id=001&code=139480&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "130660",
+      "stock_name": "한전산업",
+      "market": "KOSPI",
+      "signal_date": "2026-02-05",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "한미 원전 협력 강화 소식에 따른 주가 급등 및 원전 테마 전반의 상승 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "원전"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 17520,
+      "stop_price": 16994,
+      "target_price": 18396,
+      "quantity": 237,
+      "position_size": 4152240,
+      "r_value": 250000.0,
+      "trading_value": 276143637435,
+      "change_pct": 8.82,
+      "foreign_5d": 42110,
+      "inst_5d": 35928,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피, 종가 기준 사상 첫 5300선…'천조전자' 시대 열렸다",
+          "source": "한국경제",
+          "published_at": "2026-02-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005246737&office_id=015&code=130660&page=1&sm="
+        },
+        {
+          "title": "한미 원전 협력 기대감에 한전산업 21%대 강세",
+          "source": "머니투데이",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005314323&office_id=008&code=130660&page=1&sm="
+        },
+        {
+          "title": "\"한미 협력 기대\" 원전주 단숨에 랠리",
+          "source": "머니투데이",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005314210&office_id=008&code=130660&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "008770",
+      "stock_name": "호텔신라",
+      "market": "KOSPI",
+      "signal_date": "2026-02-05",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "호텔/리조트 테마 상승 모멘텀과 2026년 실적 개선 기대감이 있지만, 부채비율과 면세 부문 적자가 지속 중.",
+        "total": 6
+      },
+      "themes": [
+        "호텔/리조트",
+        "면세",
+        "중국 소비 관련주"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 50100,
+      "stop_price": 48597,
+      "target_price": 52605,
+      "quantity": 83,
+      "position_size": 4158300,
+      "r_value": 250000.0,
+      "trading_value": 106370683950,
+      "change_pct": 5.03,
+      "foreign_5d": 146964,
+      "inst_5d": 34413,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "이재용, 이탈리아로 출국…올림픽 개최지서 '스포츠 외교'",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000830585&office_id=422&code=008770&page=1&sm="
+        },
+        {
+          "title": "이재용 동계올림픽 개최지 이탈리아行…2년 만의 스포츠 외교",
+          "source": "연합뉴스",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015886752&office_id=001&code=008770&page=1&sm="
+        },
+        {
+          "title": "코스피, 3%대 급락해 5200선 내줘…코스닥도 하락 마감",
+          "source": "매일경제",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005632967&office_id=009&code=008770&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "348340",
+      "stock_name": "뉴로메카",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-05",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 0,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "휴머노이드 테마 및 로봇 부품 테마 강세 속 피지컬 AI 경쟁 격화 기대감이 있으나, 부채비율 과다 및 실적 부진 우려 존재",
+        "total": 6
+      },
+      "themes": [
+        "로봇",
+        "피지컬 AI"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": false,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 98000,
+      "stop_price": 95060,
+      "target_price": 102900,
+      "quantity": 42,
+      "position_size": 4116000,
+      "r_value": 250000.0,
+      "trading_value": 123181171700,
+      "change_pct": 7.1,
+      "foreign_5d": 38871,
+      "inst_5d": 163559,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "뉴로메카, '피지컬AI' 중심으로 사업구조 전환…\"기술경쟁력 강화\"",
+          "source": "이데일리",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006213799&office_id=018&code=348340&page=1&sm="
+        },
+        {
+          "title": "\"피지컬 AI 인프라 투자하고 싶다면?” KB운용, 'RISE AI&...",
+          "source": "이데일리",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006213609&office_id=018&code=348340&page=1&sm="
+        },
+        {
+          "title": "\"일단 줍자\" 1200% 껑충…로봇주 앞에선 개미들 이성도 '삐거덕'",
+          "source": "머니투데이",
+          "published_at": "2026-02-04T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005313616&office_id=008&code=348340&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 6,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 4,
+    "KOSDAQ": 2
+  },
+  "processing_time_ms": 243353.13081741333,
+  "updated_at": "2026-02-05T16:13:49.750135"
+}

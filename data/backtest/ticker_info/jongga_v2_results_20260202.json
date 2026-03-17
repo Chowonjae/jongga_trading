@@ -1,0 +1,153 @@
+{
+  "date": "2026-02-02",
+  "total_candidates": 2,
+  "filtered_count": 2,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "006220",
+      "stock_name": "제주은행",
+      "market": "KOSPI",
+      "signal_date": "2026-02-02",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "디지털 자산 기본법 및 스테이블 코인 관련 이슈로 급등세를 보이며 긍정적 모멘텀이 발생, 은행권 전반의 실적 개선 기대감도 작용",
+        "total": 6
+      },
+      "themes": [
+        "스테이블 코인",
+        "디지털 자산",
+        "은행"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 17050,
+      "stop_price": 16538,
+      "target_price": 17902,
+      "quantity": 244,
+      "position_size": 4160200,
+      "r_value": 250000.0,
+      "trading_value": 275311499190,
+      "change_pct": 20.32,
+      "foreign_5d": -342689,
+      "inst_5d": 7355,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "“신고가 행진 끝?” 미국발 한파에 韓증시 프리마켓 약세 [투자360]",
+          "source": "헤럴드경제",
+          "published_at": "2026-02-02T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0002594262&office_id=016&code=006220&page=1&sm="
+        },
+        {
+          "title": "제주, 'K-패스 탑재' 지역화폐 탐나는전 체크카드 출시",
+          "source": "뉴스1",
+          "published_at": "2026-02-01T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0008746338&office_id=421&code=006220&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스피 거래량 1위 SK증권 거래대금 354억 돌파",
+          "source": "서울신문",
+          "published_at": "2026-02-02T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613625&office_id=081&code=006220&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "474170",
+      "stock_name": "루미르",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-02",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "항공·우주 테마 강세 속 52주 신고가 경신 및 외국인/기관 순매수 유입으로 긍정적 모멘텀이 지속되고 있음",
+        "total": 6
+      },
+      "themes": [
+        "우주항공"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 17560,
+      "stop_price": 17033,
+      "target_price": 18438,
+      "quantity": 237,
+      "position_size": 4161720,
+      "r_value": 250000.0,
+      "trading_value": 188686360980,
+      "change_pct": 11.14,
+      "foreign_5d": 405341,
+      "inst_5d": 58295,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 네오펙트 거래대금 무려 300억...",
+          "source": "서울신문",
+          "published_at": "2026-02-02T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613627&office_id=081&code=474170&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 네오펙트 거래대금 무려 300...",
+          "source": "서울신문",
+          "published_at": "2026-02-02T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003613629&office_id=081&code=474170&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 2,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 1,
+    "KOSDAQ": 1
+  },
+  "processing_time_ms": 137930.63068389893,
+  "updated_at": "2026-02-02T16:12:59.559280"
+}

@@ -1,0 +1,297 @@
+{
+  "date": "2026-02-13",
+  "total_candidates": 4,
+  "filtered_count": 4,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "006800",
+      "stock_name": "미래에셋증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-13",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "미래에셋증권, 스페이스X·xAI 투자자산 보유 및 증시 활황으로 인한 실적 급성장으로 긍정적 모멘텀 발생",
+        "total": 8
+      },
+      "themes": [
+        "우주항공",
+        "AI",
+        "디지털자산"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 61600,
+      "stop_price": 59752,
+      "target_price": 64680,
+      "quantity": 67,
+      "position_size": 4127200,
+      "r_value": 250000.0,
+      "trading_value": 1365693214350,
+      "change_pct": 15.36,
+      "foreign_5d": -282297,
+      "inst_5d": 135928,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피, 사상 최고치 찍고 5,500대 약보합 마감…코스닥 하락(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-02-13T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015906215&office_id=001&code=006800&page=1&sm="
+        },
+        {
+          "title": "미국發 AI공포에도 … 18만전자 돌파",
+          "source": "매일경제",
+          "published_at": "2026-02-13T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005637374&office_id=009&code=006800&page=1&sm="
+        },
+        {
+          "title": "SK에코엔지니어링, 4년만에 SK에코플랜트 100% 자회사로 재편",
+          "source": "매일경제",
+          "published_at": "2026-02-13T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005637261&office_id=009&code=006800&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "017670",
+      "stock_name": "SK텔레콤",
+      "market": "KOSPI",
+      "signal_date": "2026-02-13",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "SK텔레콤 주가가 52주 신고가를 경신하고 기관 순매수가 강력하게 나타나는 등 AI 성과 기대감과 통신주 밸류에이션 재평가가 맞물려 긍정적인 흐름을 보이고 있음",
+        "total": 7
+      },
+      "themes": [
+        "AI",
+        "클라우드 컴퓨팅",
+        "5G·6G"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 86500,
+      "stop_price": 83905,
+      "target_price": 90825,
+      "quantity": 48,
+      "position_size": 4152000,
+      "r_value": 250000.0,
+      "trading_value": 354701925550,
+      "change_pct": 10.9,
+      "foreign_5d": -650278,
+      "inst_5d": 1162172,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "최태원, 엔비디아·구글·MS 연쇄회동…‘메모리 세일즈’ 광폭행보",
+          "source": "서울경제",
+          "published_at": "2026-02-13T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004590264&office_id=011&code=017670&page=1&sm="
+        },
+        {
+          "title": "코스피 하락 마감했지만 5500선 사수…코스닥도 약세",
+          "source": "아시아경제",
+          "published_at": "2026-02-13T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005722024&office_id=277&code=017670&page=1&sm="
+        },
+        {
+          "title": "\"순금 1돈까지?\"…삼성 갤S26 공개 앞두고 이통3사 사전 마케팅 ...",
+          "source": "뉴시스",
+          "published_at": "2026-02-13T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013768932&office_id=003&code=017670&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "475150",
+      "stock_name": "SK이터닉스",
+      "market": "KOSPI",
+      "signal_date": "2026-02-13",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "KKR의 SK이터닉스 지분 인수 우선협상대상자 선정으로 주가 급등 및 투자 심리 개선",
+        "total": 6
+      },
+      "themes": [
+        "신재생에너지",
+        "ESS(에너지저장장치)",
+        "M&A"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 28650,
+      "stop_price": 27790,
+      "target_price": 30082,
+      "quantity": 145,
+      "position_size": 4154250,
+      "r_value": 250000.0,
+      "trading_value": 425849222550,
+      "change_pct": 23.76,
+      "foreign_5d": -304430,
+      "inst_5d": 312500,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "SK이터닉스, KKR로 매각 추진 소식에 '급등'",
+          "source": "한국경제",
+          "published_at": "2026-02-13T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005251102&office_id=015&code=475150&page=1&sm="
+        },
+        {
+          "title": "SK·KKR, 1.8조원 신재생에너지 합작사 설립",
+          "source": "한국경제",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005250927&office_id=015&code=475150&page=1&sm="
+        },
+        {
+          "title": "SK, 신재생에너지 분리매각 글로벌 PEF서 2조원에 인수",
+          "source": "매일경제",
+          "published_at": "2026-02-12T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005636894&office_id=009&code=475150&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "347700",
+      "stock_name": "스피어",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-13",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "스피어 엔터테인먼트(SPHR)의 4분기 실적 호조 및 매출 컨센서스 상회로 긍정적 모멘텀 발생, 스피어 3D(ANY)는 리버스 스플릿 및 비트코인 채굴 효율성 개선.",
+        "total": 6
+      },
+      "themes": [
+        "실적개선",
+        "미디어&엔터테인먼트",
+        "비트코인"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 44600,
+      "stop_price": 43262,
+      "target_price": 46830,
+      "quantity": 93,
+      "position_size": 4147800,
+      "r_value": 250000.0,
+      "trading_value": 265223573150,
+      "change_pct": 15.84,
+      "foreign_5d": 230037,
+      "inst_5d": 253335,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[서울데이터랩]‘유투바이오’ 29.94% 상한가 금일 증시 상승률 1위...",
+          "source": "서울신문",
+          "published_at": "2026-02-13T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003618100&office_id=081&code=347700&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
+          "source": "서울신문",
+          "published_at": "2026-02-13T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003618099&office_id=081&code=347700&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 4,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 3,
+    "KOSDAQ": 1
+  },
+  "processing_time_ms": 232829.19239997864,
+  "updated_at": "2026-02-13T16:13:51.521478"
+}

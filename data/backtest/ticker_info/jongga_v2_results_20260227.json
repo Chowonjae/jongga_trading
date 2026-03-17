@@ -1,0 +1,494 @@
+{
+  "date": "2026-02-27",
+  "total_candidates": 7,
+  "filtered_count": 7,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "042700",
+      "stock_name": "한미반도체",
+      "market": "KOSPI",
+      "signal_date": "2026-02-27",
+      "grade": "S",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "해외 장비 공급 소식으로 주가 상승 모멘텀 발생",
+        "total": 10
+      },
+      "themes": [
+        "반도체 장비",
+        "HBM"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 323500,
+      "stop_price": 313795,
+      "target_price": 339675,
+      "quantity": 38,
+      "position_size": 12293000,
+      "r_value": 250000.0,
+      "trading_value": 2082510853250,
+      "change_pct": 17.42,
+      "foreign_5d": 1363655,
+      "inst_5d": 170001,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[특징주] 한미반도체, 해외 장비공급 소식에 17%대 상승마감(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015929520&office_id=001&code=042700&page=1&sm="
+        },
+        {
+          "title": "[특징주] 한미반도체, 해외 고객사 장비공급 소식속 12%대 강세",
+          "source": "연합뉴스",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015928352&office_id=001&code=042700&page=1&sm="
+        },
+        {
+          "title": "한미반도체, 'BOC COB 본더' 출시…美 반도체 기업에 공급",
+          "source": "연합뉴스",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015928141&office_id=001&code=042700&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "051910",
+      "stock_name": "LG화학",
+      "market": "KOSPI",
+      "signal_date": "2026-02-27",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "OLED 발광재료 시장에서 중국 패널업체의 구매액이 처음으로 한국을 넘어섰지만, LG화학 자체에 대한 직접적인 정보는 부족하고, 노란봉투법 관련 뉴스는 투자에 직접적인 영향을 주지 않아 중립적인 소식으로 판단됨.",
+        "total": 7
+      },
+      "themes": [
+        "OLED",
+        "중국 경제",
+        "경영 환경"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 417500,
+      "stop_price": 404975,
+      "target_price": 438375,
+      "quantity": 9,
+      "position_size": 3757500,
+      "r_value": 250000.0,
+      "trading_value": 473828192500,
+      "change_pct": 7.05,
+      "foreign_5d": 527124,
+      "inst_5d": 234880,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "OLED 발광재료 시장서 中 패널업체 구매액 처음으로 韓 넘어서",
+          "source": "연합뉴스",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015928334&office_id=001&code=051910&page=1&sm="
+        },
+        {
+          "title": "손경식 경총회장 \"노란봉투법, 명확한 법 해석 필요\"",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000838155&office_id=422&code=051910&page=1&sm="
+        },
+        {
+          "title": "손경식 회장, 金총리 만나 \"노란봉투법, 명확한 법 해석 시급\"",
+          "source": "연합뉴스",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015927479&office_id=001&code=051910&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "226950",
+      "stock_name": "올릭스",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-27",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "올릭스 관련 실시간 검색 결과가 없고, 네이버 금융 뉴스에서 직접적인 올릭스 관련 호재는 없으나, 바이오 섹터 전반의 상승 모멘텀이 존재함",
+        "total": 7
+      },
+      "themes": [
+        "바이오"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 180000,
+      "stop_price": 174600,
+      "target_price": 189000,
+      "quantity": 23,
+      "position_size": 4140000,
+      "r_value": 250000.0,
+      "trading_value": 140679922850,
+      "change_pct": 12.92,
+      "foreign_5d": 482245,
+      "inst_5d": 193835,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "코스피 6000 시대…오늘은 반도체, 바이오, 원전이 이끈다 [매경 자...",
+          "source": "매일경제",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005642962&office_id=009&code=226950&page=1&sm="
+        },
+        {
+          "title": "수익률 상위 1%, ‘급등’ 레인보우로보틱스 집중 매수 [주식 초고수는...",
+          "source": "서울경제",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004593804&office_id=011&code=226950&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "004020",
+      "stock_name": "현대제철",
+      "market": "KOSPI",
+      "signal_date": "2026-02-27",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "탄소저감강판 양산 및 AI 특수 기대감, 새만금 투자 시동에 따른 현대차 수혜 기대감이 긍정적으로 작용",
+        "total": 6
+      },
+      "themes": [
+        "탄소저감",
+        "AI",
+        "수소에너지(새만금)"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 46500,
+      "stop_price": 45105,
+      "target_price": 48825,
+      "quantity": 89,
+      "position_size": 4138500,
+      "r_value": 250000.0,
+      "trading_value": 557624964300,
+      "change_pct": 19.85,
+      "foreign_5d": -955616,
+      "inst_5d": 829643,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "현대제철, 탄소저감강판 본격 양산 소식에 8%대 급등",
+          "source": "한국경제",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005256187&office_id=015&code=004020&page=1&sm="
+        },
+        {
+          "title": "'새만금 9조' 투자 시동 건 현대차…장중 66만6000원 신고가 질...",
+          "source": "머니투데이",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005323387&office_id=008&code=004020&page=1&sm="
+        },
+        {
+          "title": "철강도 AI 특수… 데이터센터 뼈대 만든다",
+          "source": "조선일보",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003961383&office_id=023&code=004020&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "004560",
+      "stock_name": "현대비앤지스틸",
+      "market": "KOSPI",
+      "signal_date": "2026-02-27",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "현대차 그룹의 새만금 투자 계획으로 인한 주가 상승 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "새만금",
+        "현대차그룹"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 22250,
+      "stop_price": 21582,
+      "target_price": 23362,
+      "quantity": 187,
+      "position_size": 4160750,
+      "r_value": 250000.0,
+      "trading_value": 134114220055,
+      "change_pct": 10.7,
+      "foreign_5d": 129935,
+      "inst_5d": 86423,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'새만금 9조' 투자 시동 건 현대차…장중 66만6000원 신고가 질...",
+          "source": "머니투데이",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005323387&office_id=008&code=004560&page=1&sm="
+        },
+        {
+          "title": "“이재명·정의선 새만금서 맞손”…현대차 10%·현대제철 20% ‘주가....",
+          "source": "헤럴드경제",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0002606384&office_id=016&code=004560&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "011210",
+      "stock_name": "현대위아",
+      "market": "KOSPI",
+      "signal_date": "2026-02-27",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "현대차 그룹의 새만금 투자 및 로봇/AI 사업 확장 기대감으로 긍정적 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "자동차",
+        "로봇",
+        "AI",
+        "새만금"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 101300,
+      "stop_price": 98261,
+      "target_price": 106365,
+      "quantity": 41,
+      "position_size": 4153300,
+      "r_value": 250000.0,
+      "trading_value": 158431042500,
+      "change_pct": 9.87,
+      "foreign_5d": 234002,
+      "inst_5d": 30036,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'새만금 9조' 투자 시동 건 현대차…장중 66만6000원 신고가 질...",
+          "source": "머니투데이",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005323387&office_id=008&code=011210&page=1&sm="
+        },
+        {
+          "title": "“이재명·정의선 새만금서 맞손”…현대차 10%·현대제철 20% ‘주가....",
+          "source": "헤럴드경제",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0002606384&office_id=016&code=011210&page=1&sm="
+        },
+        {
+          "title": "현대차그룹, 車 넘어 로봇·AI 정조준…‘피지컬 AI 기업’ 전환 시동",
+          "source": "헤럴드경제",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0002606250&office_id=016&code=011210&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "038500",
+      "stock_name": "삼표시멘트",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-27",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 2,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "레미콘 안전 문화 확산 노력 및 코스닥 거래량 1위 기록은 긍정적이지만, 주가에 직접적인 영향을 줄 만한 호재로 보기 어려움",
+        "total": 6
+      },
+      "themes": [
+        "건설",
+        "안전"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 17350,
+      "stop_price": 16829,
+      "target_price": 18217,
+      "quantity": 240,
+      "position_size": 4164000,
+      "r_value": 250000.0,
+      "trading_value": 802803554125,
+      "change_pct": 13.62,
+      "foreign_5d": 136696,
+      "inst_5d": 48661,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "삼표그룹, 레미콘 안전문화 확산 앞장…고용노동부·안전보건공단 협...",
+          "source": "뉴스1",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0008794278&office_id=421&code=038500&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]금일 코스닥 거래량 1위 삼표시멘트 거래대금 6533억 ...",
+          "source": "서울신문",
+          "published_at": "2026-02-27T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003621577&office_id=081&code=038500&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 1,
+    "A": 0,
+    "B": 6,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 5,
+    "KOSDAQ": 2
+  },
+  "processing_time_ms": 85004.31275367737,
+  "updated_at": "2026-02-27T16:11:27.331792"
+}

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jongga-trading"
+version = "0.1.0"
+description = "Signal-based close betting backtester and live trader"
+requires-python = ">=3.11"
+dependencies = [
+  "python-kis"
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]

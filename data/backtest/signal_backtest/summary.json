@@ -1,0 +1,21 @@
+{
+  "start_date": "2026-01-15",
+  "end_date": "2026-03-12",
+  "initial_capital": 500000.0,
+  "final_capital": 696180.0,
+  "total_profit": 196180.0,
+  "total_return": 0.39236,
+  "completed_trade_count": 90,
+  "win_count": 52,
+  "win_rate": 0.57777778,
+  "skipped_signal_count": 134,
+  "open_position_count": 0,
+  "open_position_buy_amount": 0.0,
+  "weekday_signal_day_count": 37,
+  "total_signal_day_count": 52,
+  "candle_fetch_issue_count": 0,
+  "ledger_path": "data/backtest/signal_backtest/ledger.csv",
+  "trades_path": "data/backtest/signal_backtest/trades.csv",
+  "skipped_signals_path": "data/backtest/signal_backtest/skipped_signals.csv",
+  "daily_win_rate_path": "data/backtest/signal_backtest/daily_win_rate.csv"
+}

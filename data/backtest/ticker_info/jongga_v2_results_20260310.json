@@ -1,0 +1,297 @@
+{
+  "date": "2026-03-10",
+  "total_candidates": 4,
+  "filtered_count": 4,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "010170",
+      "stock_name": "대한광통신",
+      "market": "KOSDAQ",
+      "signal_date": "2026-03-10",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "빅테크 데이터센터용 매출 본격화 기대감에 따른 주가 상승 모멘텀 형성",
+        "total": 6
+      },
+      "themes": [
+        "데이터센터",
+        "광통신"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 5510,
+      "stop_price": 5344,
+      "target_price": 5785,
+      "quantity": 756,
+      "position_size": 4165560,
+      "r_value": 250000.0,
+      "trading_value": 305523626340,
+      "change_pct": 29.8,
+      "foreign_5d": 397499,
+      "inst_5d": -184886,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "“빅테크 데이터센터용 매출 본격화”…대한광통신, 주가 29% 상승 [매...",
+          "source": "매일경제",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005647866&office_id=009&code=010170&page=1&sm="
+        },
+        {
+          "title": "증권가 \"빅테크향 데이터센터용 매출 본격화\"…대한광통신 14%↑[특징....",
+          "source": "이데일리",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006231549&office_id=018&code=010170&page=1&sm="
+        },
+        {
+          "title": "신영證 \"대한광통신, 빅테크향 데이터센터 매출 본격화…주가 재평가.....",
+          "source": "뉴시스",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013811588&office_id=003&code=010170&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "043260",
+      "stock_name": "성호전자",
+      "market": "KOSDAQ",
+      "signal_date": "2026-03-10",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "코스닥 액티브 ETF 상장 관련 편입 종목으로 언급. 직접적인 호재보다는 ETF 출시로 인한 수혜 기대감.",
+        "total": 6
+      },
+      "themes": [
+        "ETF 편입"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 49400,
+      "stop_price": 47918,
+      "target_price": 51870,
+      "quantity": 84,
+      "position_size": 4149600,
+      "r_value": 250000.0,
+      "trading_value": 320439472600,
+      "change_pct": 28.31,
+      "foreign_5d": 662002,
+      "inst_5d": 604336,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "첫 코스닥 액티브 ETF…타임폴리오·삼성액티브운용 동시 출격(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015950418&office_id=001&code=043260&page=1&sm="
+        },
+        {
+          "title": "[특징주] 코스닥 액티브 ETF 2종 상장 첫날, 편입 종목 급등(종...",
+          "source": "연합뉴스",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015950417&office_id=001&code=043260&page=1&sm="
+        },
+        {
+          "title": "첫 코스닥 액티브 ETF 상장…타임·삼성 동시 출격",
+          "source": "연합뉴스TV",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000842277&office_id=422&code=043260&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "115180",
+      "stock_name": "큐리언트",
+      "market": "KOSDAQ",
+      "signal_date": "2026-03-10",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "코스닥 액티브 ETF 편입 종목으로 거론되며 주가에 긍정적인 영향을 줄 수 있으나, 직접적인 호재 강도는 높지 않음",
+        "total": 6
+      },
+      "themes": [
+        "ETF편입",
+        "액티브ETF"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 50900,
+      "stop_price": 49373,
+      "target_price": 53445,
+      "quantity": 81,
+      "position_size": 4122900,
+      "r_value": 250000.0,
+      "trading_value": 126898331900,
+      "change_pct": 25.37,
+      "foreign_5d": 370549,
+      "inst_5d": 451686,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "첫 코스닥 액티브 ETF…타임폴리오·삼성액티브운용 동시 출격(종합)",
+          "source": "연합뉴스",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015950418&office_id=001&code=115180&page=1&sm="
+        },
+        {
+          "title": "[특징주] 코스닥 액티브 ETF 2종 상장 첫날, 편입 종목 급등(종...",
+          "source": "연합뉴스",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015950417&office_id=001&code=115180&page=1&sm="
+        },
+        {
+          "title": "첫 코스닥 액티브 ETF 상장…타임·삼성 동시 출격",
+          "source": "연합뉴스TV",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000842277&office_id=422&code=115180&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "218410",
+      "stock_name": "RFHIC",
+      "market": "KOSDAQ",
+      "signal_date": "2026-03-10",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "하나증권 목표가 상향 및 미 방산기업과의 계약으로 인한 주가 상승 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "방산",
+        "5G"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 74700,
+      "stop_price": 72459,
+      "target_price": 78435,
+      "quantity": 55,
+      "position_size": 4108500,
+      "r_value": 250000.0,
+      "trading_value": 125386340400,
+      "change_pct": 18.2,
+      "foreign_5d": 427968,
+      "inst_5d": 164264,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "하나증권 \"RFHIC 목표가 10만원으로 상향…어닝서프라이즈 지속\"",
+          "source": "연합뉴스",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015948814&office_id=001&code=218410&page=1&sm="
+        },
+        {
+          "title": "RFHIC, 미 방산기업과 500억 계약에 '불기둥'…\"목표가 10만원...",
+          "source": "머니투데이",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005327654&office_id=008&code=218410&page=1&sm="
+        },
+        {
+          "title": "[특징주] “‘텐베거’ 가능” 증권사 평가에…RFHIC ‘1년 중 최고...",
+          "source": "조선비즈",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001147057&office_id=366&code=218410&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 4,
+    "C": 0
+  },
+  "by_market": {
+    "KOSDAQ": 4
+  },
+  "processing_time_ms": 91744.08626556396,
+  "updated_at": "2026-03-10T16:11:27.312693"
+}

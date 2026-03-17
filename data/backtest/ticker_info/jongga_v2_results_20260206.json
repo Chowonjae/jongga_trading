@@ -1,0 +1,443 @@
+{
+  "date": "2026-02-06",
+  "total_candidates": 6,
+  "filtered_count": 6,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "009830",
+      "stock_name": "한화솔루션",
+      "market": "KOSPI",
+      "signal_date": "2026-02-06",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "흑자 전환 및 실적 턴어라운드 기대감, 태양광 모듈 정상화 및 우주 태양광 테마 부각",
+        "total": 8
+      },
+      "themes": [
+        "태양광",
+        "신재생에너지",
+        "우주항공"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 42000,
+      "stop_price": 40740,
+      "target_price": 44100,
+      "quantity": 99,
+      "position_size": 4158000,
+      "r_value": 250000.0,
+      "trading_value": 2169531631450,
+      "change_pct": 15.38,
+      "foreign_5d": 443585,
+      "inst_5d": 789783,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "신한은행, 한화솔루션 美 신재생에너지 개발에 금융 지원",
+          "source": "한국경제TV",
+          "published_at": "2026-02-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001240876&office_id=215&code=009830&page=1&sm="
+        },
+        {
+          "title": "이틀 연속 하락하자 반도체株 쇼핑…삼전·한미반도체 담았다 [주식 초.....",
+          "source": "매일경제",
+          "published_at": "2026-02-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005633600&office_id=009&code=009830&page=1&sm="
+        },
+        {
+          "title": "신한은행, 한화솔루션 해외진출 도우미 나선다",
+          "source": "한국경제",
+          "published_at": "2026-02-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005247876&office_id=015&code=009830&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "105560",
+      "stock_name": "KB금융",
+      "market": "KOSPI",
+      "signal_date": "2026-02-06",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 2,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "사상 최대 실적 달성 및 주주환원 정책 확대로 투자 매력도 증가",
+        "total": 8
+      },
+      "themes": [
+        "실적개선",
+        "주주환원",
+        "리딩뱅크"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 149300,
+      "stop_price": 144821,
+      "target_price": 156765,
+      "quantity": 27,
+      "position_size": 4031100,
+      "r_value": 250000.0,
+      "trading_value": 581930906600,
+      "change_pct": 7.03,
+      "foreign_5d": 555812,
+      "inst_5d": -589927,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[게시판] 작년 하반기 우수 국고채 전문딜러에 크레디아그리콜 등 6개...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015890403&office_id=001&code=105560&page=1&sm="
+        },
+        {
+          "title": "코스피, 낙폭 줄이며 5천선 방어…외국인 3.3조 ‘팔자’",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000831172&office_id=422&code=105560&page=1&sm="
+        },
+        {
+          "title": "코스피, 외국인 투매 속 5089.14 하락 마감…코스닥도 내려",
+          "source": "매일경제",
+          "published_at": "2026-02-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005633614&office_id=009&code=105560&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "010060",
+      "stock_name": "OCI홀딩스",
+      "market": "KOSPI",
+      "signal_date": "2026-02-06",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "반도체 및 태양광 테마 기대감에 52주 신고가 경신, 외국인 순매수 유입이 긍정적이나, 그룹주 하락세와 전일 하락 이력 존재",
+        "total": 7
+      },
+      "themes": [
+        "태양광",
+        "반도체",
+        "신재생에너지"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 151100,
+      "stop_price": 146567,
+      "target_price": 158655,
+      "quantity": 27,
+      "position_size": 4079700,
+      "r_value": 250000.0,
+      "trading_value": 146240962650,
+      "change_pct": 9.1,
+      "foreign_5d": 66228,
+      "inst_5d": -66233,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[게시판] OCI홀딩스, 성북동 주민센터에 쌀 125포대 기부",
+          "source": "연합뉴스",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015886429&office_id=001&code=010060&page=1&sm="
+        },
+        {
+          "title": "머스크 우주에 데이터센터 추진…우주 태양광주 '요동' [마켓딥다이브.....",
+          "source": "한국경제TV",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001240696&office_id=215&code=010060&page=1&sm="
+        },
+        {
+          "title": "OCI홀딩스, 설 맞이 취약계층 위한 쌀 기부 활동",
+          "source": "머니투데이",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005314327&office_id=008&code=010060&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "489790",
+      "stock_name": "한화비전",
+      "market": "KOSPI",
+      "signal_date": "2026-02-06",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "2025년 역대 최대 실적 달성 및 AI 카메라 중심의 글로벌 시장 확대가 긍정적이나, 4분기 영업이익 감소를 고려",
+        "total": 7
+      },
+      "themes": [
+        "AI 기반 영상보안",
+        "보안"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 66800,
+      "stop_price": 64796,
+      "target_price": 70140,
+      "quantity": 62,
+      "position_size": 4141600,
+      "r_value": 250000.0,
+      "trading_value": 192697688350,
+      "change_pct": 7.57,
+      "foreign_5d": 171037,
+      "inst_5d": 625176,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "한화비전, 작년 영업이익 1천623억원…시큐리티 부문 최대 실적",
+          "source": "연합뉴스",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015887119&office_id=001&code=489790&page=1&sm="
+        },
+        {
+          "title": "한화비전, 작년 영업익 1623억…시큐리티 부문 최대 실적",
+          "source": "매일경제",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005632808&office_id=009&code=489790&page=1&sm="
+        },
+        {
+          "title": "해킹사태 반사이익 … LG유플, 영업익 3.4% 늘어 8921억",
+          "source": "매일경제",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005633163&office_id=009&code=489790&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "038500",
+      "stock_name": "삼표시멘트",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-06",
+      "grade": "B",
+      "score": {
+        "news": 3,
+        "volume": 3,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 0,
+        "llm_reason": "성수동 부지 개발 기대감과 건설 섹터 강세로 주가 급등, 흑자 전환 기대감까지 더해짐",
+        "total": 7
+      },
+      "themes": [
+        "건설",
+        "부동산개발",
+        "자산재평가"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": false
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 19650,
+      "stop_price": 19060,
+      "target_price": 20632,
+      "quantity": 212,
+      "position_size": 4165800,
+      "r_value": 250000.0,
+      "trading_value": 1174800915615,
+      "change_pct": 6.56,
+      "foreign_5d": -242990,
+      "inst_5d": -16912,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "“실적보다 땅값”에 매수 쏠렸다…삼표시멘트 3연상, 하림지주 상한...",
+          "source": "조선일보",
+          "published_at": "2026-02-05T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003957277&office_id=023&code=038500&page=1&sm="
+        },
+        {
+          "title": "삼표시멘트, 성수동 부지 개발 기대에 19%↑",
+          "source": "뉴시스",
+          "published_at": "2026-02-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0013753364&office_id=003&code=038500&page=1&sm="
+        },
+        {
+          "title": "삼표시멘트, 개발 기대에 이번주에만 3배↑[핫종목]",
+          "source": "뉴스1",
+          "published_at": "2026-02-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0008757694&office_id=421&code=038500&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "033340",
+      "stock_name": "좋은사람들",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-06",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "외국인 순매수 및 남북경협 테마 기대감으로 상승세. 변동성은 크지만, 긍정적 모멘텀 존재.",
+        "total": 6
+      },
+      "themes": [
+        "남북경협",
+        "개성공단"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 1916,
+      "stop_price": 1858,
+      "target_price": 2011,
+      "quantity": 2174,
+      "position_size": 4165384,
+      "r_value": 250000.0,
+      "trading_value": 117253967733,
+      "change_pct": 16.12,
+      "foreign_5d": 702839,
+      "inst_5d": 0,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "美 대북 지원 허용 가능성에 경협株 동반 상승 [이런국장 저런주식]",
+          "source": "서울경제",
+          "published_at": "2026-02-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004587561&office_id=011&code=033340&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]코데즈컴바인 29.95% 상승…금일 증시 상승률 1위로 ...",
+          "source": "서울신문",
+          "published_at": "2026-02-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003615371&office_id=081&code=033340&page=1&sm="
+        },
+        {
+          "title": "미국 대북 인도지원 재개 가능성에…코데즈컴바인 22% 상승세 [특징주....",
+          "source": "데일리안",
+          "published_at": "2026-02-06T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003056959&office_id=119&code=033340&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 6,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 4,
+    "KOSDAQ": 2
+  },
+  "processing_time_ms": 199667.51861572266,
+  "updated_at": "2026-02-06T16:13:02.811751"
+}

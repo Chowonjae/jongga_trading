@@ -1,0 +1,372 @@
+{
+  "date": "2026-01-25",
+  "total_candidates": 5,
+  "filtered_count": 5,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "000250",
+      "stock_name": "삼천당제약",
+      "market": "KOSDAQ",
+      "signal_date": "2026-01-25",
+      "grade": "A",
+      "score": {
+        "news": 3,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "일본 다이이찌산쿄와 경구용 GLP-1 비만치료제 공동개발 계약 체결 및 FDA 승인 기대감 고조, 기관/외국인 수급 개선",
+        "total": 10
+      },
+      "themes": [
+        "경구용 GLP-1 비만치료제",
+        "제약바이오"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 360000,
+      "stop_price": 349200,
+      "target_price": 378000,
+      "quantity": 23,
+      "position_size": 8280000,
+      "r_value": 250000.0,
+      "trading_value": 572134827750,
+      "change_pct": 13.74,
+      "foreign_5d": 47988,
+      "inst_5d": 252893,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "“그 다이이찌산쿄 아닙니다” 삼천당제약 日파트너십에 ‘왈가왈부...",
+          "source": "서울경제",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004582497&office_id=011&code=000250&page=1&sm="
+        },
+        {
+          "title": "4년만에 ‘천스닥’ 눈앞… 與 “코스닥 3000 목표”에 기대감 커져",
+          "source": "동아일보",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003692030&office_id=020&code=000250&page=1&sm="
+        },
+        {
+          "title": "천스닥 ‘초읽기’… 與 “삼천스닥 목표”에 기대감 커져",
+          "source": "세계일보",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004100365&office_id=022&code=000250&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "035420",
+      "stock_name": "NAVER",
+      "market": "KOSPI",
+      "signal_date": "2026-01-25",
+      "grade": "A",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 0,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "네이버와 카카오가 매출 20조 시대를 열면서 긍정적인 전망이 보이고, AI 모델 경쟁 심화에 따른 성장 기대감이 있음.",
+        "total": 8
+      },
+      "themes": [
+        "AI",
+        "플랫폼"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": false,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 266000,
+      "stop_price": 258020,
+      "target_price": 279300,
+      "quantity": 31,
+      "position_size": 8246000,
+      "r_value": 250000.0,
+      "trading_value": 1324215574014,
+      "change_pct": 8.35,
+      "foreign_5d": 759231,
+      "inst_5d": 224731,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "독자 AI 모델 2차 평가, 멀티모달이 가른다",
+          "source": "연합뉴스",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015865096&office_id=001&code=035420&page=1&sm="
+        },
+        {
+          "title": "네이버·카카오, '매출 20조' 시대 연다…최수연·정신아 행보 주목",
+          "source": "연합뉴스TV",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000826429&office_id=422&code=035420&page=1&sm="
+        },
+        {
+          "title": "매출 20조 시대 여는 네카오…최수연·정신아 행보 주목",
+          "source": "연합뉴스",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015865080&office_id=001&code=035420&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "006800",
+      "stock_name": "미래에셋증권",
+      "market": "KOSPI",
+      "signal_date": "2026-01-25",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "주가 급등 및 기관/고액 자산가의 긍정적 수급, 미래 성장 동력에 대한 기대감이 반영됨",
+        "total": 8
+      },
+      "themes": [
+        "2차전지",
+        "AI반도체",
+        "원전"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 34800,
+      "stop_price": 33756,
+      "target_price": 36540,
+      "quantity": 119,
+      "position_size": 4141200,
+      "r_value": 250000.0,
+      "trading_value": 805617629000,
+      "change_pct": 16.58,
+      "foreign_5d": 900634,
+      "inst_5d": -646902,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "외인 보유주식 비중 5년 9개월여만 최대…이달 '조방원' 집중",
+          "source": "연합뉴스",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015865111&office_id=001&code=006800&page=1&sm="
+        },
+        {
+          "title": "“첨단로봇, 유선으로 쓸거 아니잖아요”…다시 주목받는 2차전지주",
+          "source": "매일경제",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005627040&office_id=009&code=006800&page=1&sm="
+        },
+        {
+          "title": "펀드매니저 10명 중 9명 “코스피 연내 10~20% 조정 가능성”",
+          "source": "매일경제",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005627010&office_id=009&code=006800&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "377300",
+      "stock_name": "카카오페이",
+      "market": "KOSPI",
+      "signal_date": "2026-01-25",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "모회사 카카오 그룹의 2026년 매출 20조 전망 및 AI 사업 성과 기대감이 긍정적이나, 카카오페이손보의 만성 적자 지속은 부담 요인으로 작용",
+        "total": 7
+      },
+      "themes": [
+        "AI",
+        "핀테크",
+        "스테이블코인"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 67800,
+      "stop_price": 65766,
+      "target_price": 71190,
+      "quantity": 61,
+      "position_size": 4135800,
+      "r_value": 250000.0,
+      "trading_value": 789183164500,
+      "change_pct": 29.89,
+      "foreign_5d": -405361,
+      "inst_5d": 849633,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'불장'에 목표주가 넘은 종목 속출…'방산주' 집중",
+          "source": "연합뉴스TV",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000826382&office_id=422&code=377300&page=1&sm="
+        },
+        {
+          "title": "'불장'에 증권가 목표주가 넘은 종목 속출…상승 여력 큰 종목은",
+          "source": "연합뉴스",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015865121&office_id=001&code=377300&page=1&sm="
+        },
+        {
+          "title": "네이버·카카오, '매출 20조' 시대 연다…최수연·정신아 행보 주목",
+          "source": "연합뉴스TV",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000826429&office_id=422&code=377300&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "090430",
+      "stock_name": "아모레퍼시픽",
+      "market": "KOSPI",
+      "signal_date": "2026-01-25",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "아모레퍼시픽 주가 상승 및 증권사 긍정적 전망, K-뷰티 글로벌 성장 테마 부각으로 긍정적 호재 기대",
+        "total": 7
+      },
+      "themes": [
+        "K-뷰티",
+        "글로벌 확장",
+        "실적개선"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 133300,
+      "stop_price": 129301,
+      "target_price": 139965,
+      "quantity": 31,
+      "position_size": 4132300,
+      "r_value": 250000.0,
+      "trading_value": 101699696200,
+      "change_pct": 5.21,
+      "foreign_5d": 474514,
+      "inst_5d": 538465,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[금주핫템] 가니·디즈니 캡슐컬렉션·에스트라 '아토베리어 클렌징 ...",
+          "source": "연합뉴스",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015864650&office_id=001&code=090430&page=1&sm="
+        },
+        {
+          "title": "미국 찍고 유럽으로…K뷰티 브랜드, 글로벌 영토 확장 가속",
+          "source": "머니투데이",
+          "published_at": "2026-01-24T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005308823&office_id=008&code=090430&page=1&sm="
+        },
+        {
+          "title": "올리브영 vs 실리콘투…K뷰티 산파, 글로벌 영토경쟁",
+          "source": "아시아경제",
+          "published_at": "2026-01-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005711405&office_id=277&code=090430&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 2,
+    "B": 3,
+    "C": 0
+  },
+  "by_market": {
+    "KOSDAQ": 1,
+    "KOSPI": 4
+  },
+  "processing_time_ms": 200588.6573791504,
+  "updated_at": "2026-01-25T16:12:58.799972"
+}

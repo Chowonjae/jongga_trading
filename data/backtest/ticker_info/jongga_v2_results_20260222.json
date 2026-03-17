@@ -1,0 +1,288 @@
+{
+  "date": "2026-02-22",
+  "total_candidates": 4,
+  "filtered_count": 4,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "000370",
+      "stock_name": "한화손해보험",
+      "market": "KOSPI",
+      "signal_date": "2026-02-22",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "자사주 소각 의무화 기대감이 있지만, 보험 상품 개발의 어려움도 존재함",
+        "total": 7
+      },
+      "themes": [
+        "자사주 소각",
+        "저PBR"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 9300,
+      "stop_price": 9021,
+      "target_price": 9765,
+      "quantity": 448,
+      "position_size": 4166400,
+      "r_value": 250000.0,
+      "trading_value": 198468259825,
+      "change_pct": 25.17,
+      "foreign_5d": 19702,
+      "inst_5d": 245386,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "새로울수록 팔기 어렵네…보험사 상품 개발 딜레마",
+          "source": "서울경제",
+          "published_at": "2026-02-22T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004592084&office_id=011&code=000370&page=1&sm="
+        },
+        {
+          "title": "자사주 소각 의무화 기대감...증권주 이어 보험주도 강세 [코주부]",
+          "source": "서울경제",
+          "published_at": "2026-02-21T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004591898&office_id=011&code=000370&page=1&sm="
+        },
+        {
+          "title": "어디든 온다는 車보험 '긴급출동'…사막으로 와주세요[영화in보험산책.....",
+          "source": "뉴스1",
+          "published_at": "2026-02-21T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0008784430&office_id=421&code=000370&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "004020",
+      "stock_name": "현대제철",
+      "market": "KOSPI",
+      "signal_date": "2026-02-22",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "철강 업황 불황 속 수익성 양극화, 관세 및 M&A 관련 혼란 존재. 긍정적 모멘텀 부재",
+        "total": 7
+      },
+      "themes": [
+        "철강",
+        "M&A"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 38950,
+      "stop_price": 37781,
+      "target_price": 40897,
+      "quantity": 106,
+      "position_size": 4128700,
+      "r_value": 250000.0,
+      "trading_value": 140008208250,
+      "change_pct": 11.76,
+      "foreign_5d": 337514,
+      "inst_5d": 1262524,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "철강 '빅4' 작년 매출 모두 감소…불황 속 '수익성 양극화'",
+          "source": "연합뉴스",
+          "published_at": "2026-02-22T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015916305&office_id=001&code=004020&page=1&sm="
+        },
+        {
+          "title": "관세 인하 기대했던 철강 ‘혼란’…조선은 마스가 변수 확대",
+          "source": "이데일리",
+          "published_at": "2026-02-22T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006222158&office_id=018&code=004020&page=1&sm="
+        },
+        {
+          "title": "디시인사이드에 애경산업까지... 고난도 M&A 연달아 성사시킨 삼정KP...",
+          "source": "조선비즈",
+          "published_at": "2026-02-22T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001143538&office_id=366&code=004020&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "001510",
+      "stock_name": "SK증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-22",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "거래대금 폭증 및 정책 모멘텀으로 증권주 랠리 지속, 다만 신고가 부담 존재",
+        "total": 6
+      },
+      "themes": [
+        "증권주",
+        "정책 모멘텀"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 1869,
+      "stop_price": 1812,
+      "target_price": 1962,
+      "quantity": 2229,
+      "position_size": 4166001,
+      "r_value": 250000.0,
+      "trading_value": 609472194195,
+      "change_pct": 18.37,
+      "foreign_5d": -1877522,
+      "inst_5d": 1092836,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "신고가 랠리 증권주 너무 올랐나",
+          "source": "매일경제",
+          "published_at": "2026-02-22T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005639986&office_id=009&code=001510&page=1&sm="
+        },
+        {
+          "title": "“뜨내기 외국인들 팔든말든”…19만전자, 글로벌 시총 14위 등극",
+          "source": "매일경제",
+          "published_at": "2026-02-22T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005639877&office_id=009&code=001510&page=1&sm="
+        },
+        {
+          "title": "거래대금 폭증에 정책 모멘텀까지…증권주 ‘랠리 가속’",
+          "source": "이데일리",
+          "published_at": "2026-02-22T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006222073&office_id=018&code=001510&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "024060",
+      "stock_name": "흥구석유",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-22",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 1,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "미국-이란 전쟁 가능성에 따른 유가 급등으로 국내 정유주 주가 상승 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "정유",
+        "유가상승",
+        "전쟁"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 19040,
+      "stop_price": 18468,
+      "target_price": 19992,
+      "quantity": 218,
+      "position_size": 4150720,
+      "r_value": 250000.0,
+      "trading_value": 447000047310,
+      "change_pct": 24.36,
+      "foreign_5d": 254726,
+      "inst_5d": -10751,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "美·이란 전쟁 가능성에 유가 급등…국내 정유株 주가 상승 [마켓시그.....",
+          "source": "서울경제",
+          "published_at": "2026-02-22T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004592058&office_id=011&code=024060&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 4,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 3,
+    "KOSDAQ": 1
+  },
+  "processing_time_ms": 53794.3696975708,
+  "updated_at": "2026-02-22T16:10:35.186984"
+}

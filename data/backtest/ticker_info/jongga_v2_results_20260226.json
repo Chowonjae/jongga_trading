@@ -1,0 +1,720 @@
+{
+  "date": "2026-02-26",
+  "total_candidates": 10,
+  "filtered_count": 10,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "066570",
+      "stock_name": "LG전자",
+      "market": "KOSPI",
+      "signal_date": "2026-02-26",
+      "grade": "A",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "LG전자가 엔비디아와의 협력 확대로 인해 로보틱스 분야에서 기대감이 높아져 주가가 급등하고 있다.",
+        "total": 8
+      },
+      "themes": [
+        "로봇",
+        "AI반도체"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 146700,
+      "stop_price": 142299,
+      "target_price": 154035,
+      "quantity": 56,
+      "position_size": 8215200,
+      "r_value": 250000.0,
+      "trading_value": 664623672600,
+      "change_pct": 10.05,
+      "foreign_5d": 962569,
+      "inst_5d": 655209,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[특징주] LG전자, 엔비디아 협력 확대 기대속 10%대 급등 마감(...",
+          "source": "연합뉴스",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015927212&office_id=001&code=066570&page=1&sm="
+        },
+        {
+          "title": "[특징주] LG전자, 엔비디아 협력 확대 기대에 장초반 8%대 급등",
+          "source": "연합뉴스",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015925469&office_id=001&code=066570&page=1&sm="
+        },
+        {
+          "title": "LG전자, 엔비디아와 로보틱스 협력 확대 기대감에 '급등'",
+          "source": "한국경제",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005255503&office_id=015&code=066570&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "042700",
+      "stock_name": "한미반도체",
+      "market": "KOSPI",
+      "signal_date": "2026-02-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "엔비디아 실적 호조 및 AI 반도체 수요 증가 기대감에 따른 주가 상승 모멘텀",
+        "total": 9
+      },
+      "themes": [
+        "AI반도체",
+        "HBM"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 275500,
+      "stop_price": 267235,
+      "target_price": 289275,
+      "quantity": 15,
+      "position_size": 4132500,
+      "r_value": 250000.0,
+      "trading_value": 1541625933250,
+      "change_pct": 28.44,
+      "foreign_5d": 492946,
+      "inst_5d": -145121,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "엔비디아 덕에 76% 대박 났네…개미들 '지금이라도 들어가?'",
+          "source": "한국경제",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005255698&office_id=015&code=042700&page=1&sm="
+        },
+        {
+          "title": "한미반도체, 10%대 강세…불뿜은 엔비디아 실적에 신고가 경신",
+          "source": "머니투데이",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005322574&office_id=008&code=042700&page=1&sm="
+        },
+        {
+          "title": "[특징주] 한미반도체, 엔비디아 훈풍에 1년 내 최고가",
+          "source": "조선비즈",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001144552&office_id=366&code=042700&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "011070",
+      "stock_name": "LG이노텍",
+      "market": "KOSPI",
+      "signal_date": "2026-02-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "LG이노텍, 로봇 사업 기대감에 급등 뉴스 발생. 긍정적 투자 심리 자극 가능",
+        "total": 8
+      },
+      "themes": [
+        "로봇"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 345000,
+      "stop_price": 334650,
+      "target_price": 362250,
+      "quantity": 12,
+      "position_size": 4140000,
+      "r_value": 250000.0,
+      "trading_value": 386418068500,
+      "change_pct": 20.0,
+      "foreign_5d": 387827,
+      "inst_5d": 97247,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "LG이노텍, 로봇 사업 기대감에 14%대 '급등'",
+          "source": "한국경제",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005255508&office_id=015&code=011070&page=1&sm="
+        },
+        {
+          "title": "한국남부발전, 차세대 창호형 태양광 기술포럼 개최...“창호형 태양....",
+          "source": "매일경제",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005642076&office_id=009&code=011070&page=1&sm="
+        },
+        {
+          "title": "코스피, 6거래일째 사상 최고 랠리…6천피 하루만에 6300선 돌파[마...",
+          "source": "이데일리",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006225438&office_id=018&code=011070&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "005930",
+      "stock_name": "삼성전자",
+      "market": "KOSPI",
+      "signal_date": "2026-02-26",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 3,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "신세계 센텀시티 갤럭시 S26 체험형 매장 운영 소식은 긍정적이지만, 주가에 미치는 영향은 미미할 수 있음.",
+        "total": 8
+      },
+      "themes": [
+        "IT"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 218000,
+      "stop_price": 211460,
+      "target_price": 228900,
+      "quantity": 19,
+      "position_size": 4142000,
+      "r_value": 250000.0,
+      "trading_value": 6411616868736,
+      "change_pct": 7.13,
+      "foreign_5d": -33508793,
+      "inst_5d": 11090014,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[비즈톡톡] 9년 전 보스턴다이나믹스 팔았던 구글… 이번엔 ‘로봇판.....",
+          "source": "조선비즈",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001144686&office_id=366&code=005930&page=1&sm="
+        },
+        {
+          "title": "경총, 김민석 국무총리 초청 간담회..손경식 \"실효성 있는 지원 필요...",
+          "source": "머니투데이",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005322904&office_id=008&code=005930&page=1&sm="
+        },
+        {
+          "title": "신세계 센텀시티, 갤럭시 S26 체험형 매장 운영",
+          "source": "뉴스1",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0008796142&office_id=421&code=005930&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "034220",
+      "stock_name": "LG디스플레이",
+      "market": "KOSPI",
+      "signal_date": "2026-02-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "LG디스플레이의 OLED 기술력이 개선되고 있으며, LG전자의 모니터 사업 호조에 따른 수혜 기대감이 있음",
+        "total": 8
+      },
+      "themes": [
+        "OLED",
+        "디스플레이",
+        "IT"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 15850,
+      "stop_price": 15374,
+      "target_price": 16642,
+      "quantity": 262,
+      "position_size": 4152700,
+      "r_value": 250000.0,
+      "trading_value": 253249711370,
+      "change_pct": 6.95,
+      "foreign_5d": 5841894,
+      "inst_5d": 1490383,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "LG디스플레이, OLED '휘도 유지율 100%' 검증",
+          "source": "한국경제TV",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001243122&office_id=215&code=034220&page=1&sm="
+        },
+        {
+          "title": "“LG전자 주주들 걱정없겠네”…잘 나가는 모니터에 힘 더 싣는다",
+          "source": "매일경제",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005642146&office_id=009&code=034220&page=1&sm="
+        },
+        {
+          "title": "LG디스플레이, OLED ‘밝기 유지율 100%’ 성능 입증",
+          "source": "서울경제",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004593819&office_id=011&code=034220&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "001510",
+      "stock_name": "SK증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "증권주 랠리 및 거래대금 증가로 인한 실적 개선 기대감, 1사1교 금융교육 관련 수상 등 긍정적 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "증권주",
+        "거래대금 증가",
+        "사회공헌"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 2150,
+      "stop_price": 2085,
+      "target_price": 2257,
+      "quantity": 1937,
+      "position_size": 4164550,
+      "r_value": 250000.0,
+      "trading_value": 763799893704,
+      "change_pct": 18.98,
+      "foreign_5d": -9009119,
+      "inst_5d": 742974,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "연일 불장·자사주 소각 겹호재에 증권주 랠리",
+          "source": "연합뉴스",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015927261&office_id=001&code=001510&page=1&sm="
+        },
+        {
+          "title": "코스피 6200 돌파에 거래대금 ‘쑥’…증권株도 상승 랠리 [매경 자이...",
+          "source": "매일경제",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005642410&office_id=009&code=001510&page=1&sm="
+        },
+        {
+          "title": "SK증권, 1사1교 금융교육 우수 금융회사 직원 부문 ‘금융감독원장상....",
+          "source": "파이낸셜뉴스",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005483403&office_id=014&code=001510&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "047040",
+      "stock_name": "대우건설",
+      "market": "KOSPI",
+      "signal_date": "2026-02-26",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 2,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "DK아시아 로열파크씨티 관련 하이엔드 주거 브랜드 기대감, GS건설 SMR 강화 노력, 3월 분양 예정 소식 등이 있으나, 대우건설에 대한 직접적인 대규모 수주나 실적 개선 등 뚜렷한 호재는 아님.",
+        "total": 6
+      },
+      "themes": [
+        "건설",
+        "SMR",
+        "부동산"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 10050,
+      "stop_price": 9748,
+      "target_price": 10552,
+      "quantity": 414,
+      "position_size": 4160700,
+      "r_value": 250000.0,
+      "trading_value": 762597000380,
+      "change_pct": 14.86,
+      "foreign_5d": 91474,
+      "inst_5d": 1483124,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "DK아시아 로열파크씨티, 국내 최초 5세대 하이엔드 주거 브랜드의 기...",
+          "source": "헤럴드경제",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0002605330&office_id=016&code=047040&page=1&sm="
+        },
+        {
+          "title": "GS건설, 'AI 시대 핵심' SMR 강화 나선다…신설 원자력사업단 경...",
+          "source": "아시아경제",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005726542&office_id=277&code=047040&page=1&sm="
+        },
+        {
+          "title": "3월 전국 3만7000가구 분양 예정…수도권 2만4000가구 집중",
+          "source": "뉴스1",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0008794794&office_id=421&code=047040&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "489790",
+      "stock_name": "한화비전",
+      "market": "KOSPI",
+      "signal_date": "2026-02-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "한화세미텍의 초정밀 하이브리드 본더 개발 및 HBM 장비 개발 소식은 긍정적인 투자 모멘텀을 제공할 수 있습니다.",
+        "total": 6
+      },
+      "themes": [
+        "HBM",
+        "반도체 장비"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 86000,
+      "stop_price": 83420,
+      "target_price": 90300,
+      "quantity": 48,
+      "position_size": 4128000,
+      "r_value": 250000.0,
+      "trading_value": 602607133500,
+      "change_pct": 13.46,
+      "foreign_5d": 246133,
+      "inst_5d": -163949,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "한화세미텍, 2세대 하이브리드본더 개발 완료…상반기 시범 투입",
+          "source": "연합뉴스",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015922730&office_id=001&code=489790&page=1&sm="
+        },
+        {
+          "title": "한화세미텍, ‘머리카락 1/1000’ 수준 초정밀 하이브리드본더 개발...",
+          "source": "매일경제",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005642366&office_id=009&code=489790&page=1&sm="
+        },
+        {
+          "title": "한화세미텍,차세대 HBM 장비 개발",
+          "source": "매일경제",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005642065&office_id=009&code=489790&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "018260",
+      "stock_name": "삼성에스디에스",
+      "market": "KOSPI",
+      "signal_date": "2026-02-26",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "이재용 회장의 주식 재산 증가는 삼성 그룹 전반에 대한 긍정적 신호로 해석될 수 있으나, 삼성SDS에 직접적인 영향을 미치는 정보는 부족함",
+        "total": 6
+      },
+      "themes": [
+        "그룹재편",
+        "지배구조"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 191300,
+      "stop_price": 185561,
+      "target_price": 200865,
+      "quantity": 21,
+      "position_size": 4017300,
+      "r_value": 250000.0,
+      "trading_value": 133946640950,
+      "change_pct": 7.05,
+      "foreign_5d": 170473,
+      "inst_5d": -89766,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "'주식부호 1위' 이재용 주식재산 40조원 육박",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000837928&office_id=422&code=018260&page=1&sm="
+        },
+        {
+          "title": "코스피 폭등에…이재용 주식재산 '40조원' 돌파 초읽기",
+          "source": "한국경제",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005255486&office_id=015&code=018260&page=1&sm="
+        },
+        {
+          "title": "코스피 6000피 돌파에 신바람난 이재용 삼성家…주식 재산 평가액이 ...",
+          "source": "매일경제",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005642203&office_id=009&code=018260&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "187660",
+      "stock_name": "현대ADM",
+      "market": "KOSDAQ",
+      "signal_date": "2026-02-26",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 2,
+        "chart": 1,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "한미사이언스 경영권 분쟁 관련 상승 및 임상 본격화 기대감에 따른 상승 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "바이오",
+        "그룹재편"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 18670,
+      "stop_price": 18109,
+      "target_price": 19603,
+      "quantity": 223,
+      "position_size": 4163410,
+      "r_value": 250000.0,
+      "trading_value": 718541728150,
+      "change_pct": 19.14,
+      "foreign_5d": 465177,
+      "inst_5d": 0,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "한미사이언스 ‘경영권 충돌’에 급등...현대ADM·바이오톡스텍도 ↑.....",
+          "source": "이데일리",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006224848&office_id=018&code=187660&page=1&sm="
+        },
+        {
+          "title": "'임상 본격화' 현대바이오·현대ADM 동반 '上'...시지메드텍·엔지켐...",
+          "source": "이데일리",
+          "published_at": "2026-02-25T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0006224034&office_id=018&code=187660&page=1&sm="
+        },
+        {
+          "title": "[서울데이터랩]인트론바이오 30.00% 상한가…금일 증시 상승률 1위로...",
+          "source": "서울신문",
+          "published_at": "2026-02-26T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003621200&office_id=081&code=187660&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 1,
+    "B": 9,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 9,
+    "KOSDAQ": 1
+  },
+  "processing_time_ms": 120824.88226890564,
+  "updated_at": "2026-02-26T16:12:15.079785"
+}

@@ -1,0 +1,157 @@
+{
+  "date": "2026-02-17",
+  "total_candidates": 2,
+  "filtered_count": 2,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "006800",
+      "stock_name": "미래에셋증권",
+      "market": "KOSPI",
+      "signal_date": "2026-02-17",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 3,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "세뱃돈 투자 관련 증권가의 추천 종목으로 언급. 직접적인 호재보다는 투자 심리 개선 기대감.",
+        "total": 7
+      },
+      "themes": [
+        "증권",
+        "투자"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": true,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 61600,
+      "stop_price": 59752,
+      "target_price": 64680,
+      "quantity": 67,
+      "position_size": 4127200,
+      "r_value": 250000.0,
+      "trading_value": 1365693214350,
+      "change_pct": 15.36,
+      "foreign_5d": 337040,
+      "inst_5d": -264909,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "세뱃돈 투자처는 여기?…증권가가 꼽은 '비중 확대' 종목은",
+          "source": "연합뉴스TV",
+          "published_at": "2026-02-17T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000834731&office_id=422&code=006800&page=1&sm="
+        },
+        {
+          "title": "\"세뱃돈 어디에 투자할까\" 증권가 '비중확대' 의견 종목은",
+          "source": "연합뉴스",
+          "published_at": "2026-02-17T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015909117&office_id=001&code=006800&page=1&sm="
+        },
+        {
+          "title": "\"연휴 끝나면 '이 종목'부터\"...증권사 '픽' 봤더니",
+          "source": "한국경제TV",
+          "published_at": "2026-02-17T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001242060&office_id=215&code=006800&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "017670",
+      "stock_name": "SK텔레콤",
+      "market": "KOSPI",
+      "signal_date": "2026-02-17",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "AI 관련 기술 경쟁 심화 및 IT 강국으로서의 입지 강화 기대감",
+        "total": 7
+      },
+      "themes": [
+        "AI"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 86500,
+      "stop_price": 83905,
+      "target_price": 90825,
+      "quantity": 48,
+      "position_size": 4152000,
+      "r_value": 250000.0,
+      "trading_value": 354701925550,
+      "change_pct": 10.9,
+      "foreign_5d": 648940,
+      "inst_5d": 928539,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "게임사가 키운 로봇…피지컬AI 경쟁 점화",
+          "source": "연합뉴스",
+          "published_at": "2026-02-16T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015908375&office_id=001&code=017670&page=1&sm="
+        },
+        {
+          "title": "\"13만원이 고점일 줄\" 주식 판 임원도 '후회'…55만원 뚫었다 [최...",
+          "source": "한국경제",
+          "published_at": "2026-02-16T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005251700&office_id=015&code=017670&page=1&sm="
+        },
+        {
+          "title": "\"IT 강국 안방 지켜라\"…한국 에이전트AI, 어디까지 왔니?",
+          "source": "머니투데이",
+          "published_at": "2026-02-17T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005319004&office_id=008&code=017670&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 2,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 2
+  },
+  "processing_time_ms": 55379.55927848816,
+  "updated_at": "2026-02-17T16:11:56.335453"
+}

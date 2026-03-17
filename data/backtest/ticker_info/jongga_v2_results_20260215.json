@@ -1,0 +1,89 @@
+{
+  "date": "2026-02-15",
+  "total_candidates": 1,
+  "filtered_count": 1,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "017670",
+      "stock_name": "SK텔레콤",
+      "market": "KOSPI",
+      "signal_date": "2026-02-15",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 1,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "쿠팡 해킹으로 인한 통신사 보안 투자 필요성 증대 및 SK-KKR 에너지 동맹으로 인한 AI 청정 전력 테마 발생 가능성. 다만, 실시간 검색 결과가 없고, 직접적인 호재로 보기 어려움.",
+        "total": 7
+      },
+      "themes": [
+        "보안",
+        "AI",
+        "신재생에너지"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": true,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 86500,
+      "stop_price": 83905,
+      "target_price": 90825,
+      "quantity": 48,
+      "position_size": 4152000,
+      "r_value": 250000.0,
+      "trading_value": 354701925550,
+      "change_pct": 10.9,
+      "foreign_5d": 648940,
+      "inst_5d": 928539,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "“언제 털릴지 조마조마”…잇단 해킹사고 막으려면 투자 급한데, K보.....",
+          "source": "매일경제",
+          "published_at": "2026-02-15T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005637721&office_id=009&code=017670&page=1&sm="
+        },
+        {
+          "title": "“AI 돌릴 청정 전력 선점”…SK-KKR 5조 에너지 동맹[이충희의 ...",
+          "source": "서울경제",
+          "published_at": "2026-02-15T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004590589&office_id=011&code=017670&page=1&sm="
+        },
+        {
+          "title": "쿠팡 해킹 3367만 명 정보 털려…'해킹 악재' 통신사 영업익 4조[...",
+          "source": "뉴스1",
+          "published_at": "2026-02-15T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0008776222&office_id=421&code=017670&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 1,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 1
+  },
+  "processing_time_ms": 66272.1016407013,
+  "updated_at": "2026-02-15T16:10:40.259659"
+}

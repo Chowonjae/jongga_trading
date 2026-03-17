@@ -1,0 +1,222 @@
+{
+  "date": "2026-03-11",
+  "total_candidates": 3,
+  "filtered_count": 3,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "218410",
+      "stock_name": "RFHIC",
+      "market": "KOSDAQ",
+      "signal_date": "2026-03-11",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "하나증권 목표가 상향 및 미 방산기업과 계약으로 긍정적 모멘텀 발생",
+        "total": 7
+      },
+      "themes": [
+        "방산",
+        "5G"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 89600,
+      "stop_price": 86912,
+      "target_price": 94080,
+      "quantity": 46,
+      "position_size": 4121600,
+      "r_value": 250000.0,
+      "trading_value": 256445772800,
+      "change_pct": 19.95,
+      "foreign_5d": 63732,
+      "inst_5d": 196456,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "하나증권 \"RFHIC 목표가 10만원으로 상향…어닝서프라이즈 지속\"",
+          "source": "연합뉴스",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015948814&office_id=001&code=218410&page=1&sm="
+        },
+        {
+          "title": "RFHIC, 미 방산기업과 500억 계약에 '불기둥'…\"목표가 10만원...",
+          "source": "머니투데이",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005327654&office_id=008&code=218410&page=1&sm="
+        },
+        {
+          "title": "[특징주] “‘텐베거’ 가능” 증권사 평가에…RFHIC ‘1년 중 최고...",
+          "source": "조선비즈",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001147057&office_id=366&code=218410&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "278470",
+      "stock_name": "에이피알",
+      "market": "KOSPI",
+      "signal_date": "2026-03-11",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "에이피알이 미국 코첼라의 공식 스폰서로 참여하며 K뷰티 최초라는 점에서 긍정적인 모멘텀이 기대되지만, 실적에 직접적인 영향을 줄지는 불확실합니다.",
+        "total": 6
+      },
+      "themes": [
+        "K뷰티",
+        "뷰티 디바이스"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 319000,
+      "stop_price": 309430,
+      "target_price": 334950,
+      "quantity": 13,
+      "position_size": 4147000,
+      "r_value": 250000.0,
+      "trading_value": 144544323000,
+      "change_pct": 5.8,
+      "foreign_5d": 222026,
+      "inst_5d": -79627,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "에이피알, 미국 코첼라에 공식 스폰서로 참여",
+          "source": "연합뉴스",
+          "published_at": "2026-03-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015951125&office_id=001&code=278470&page=1&sm="
+        },
+        {
+          "title": "에이피알, 美 코첼라 공식 스폰서로 참여…\"K뷰티 최초\"",
+          "source": "한국경제",
+          "published_at": "2026-03-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005260753&office_id=015&code=278470&page=1&sm="
+        },
+        {
+          "title": "제2 에이피알 꿈꾼다…‘K뷰티 디바이스’ 듀얼소닉, 신규 투자 유치.....",
+          "source": "매일경제",
+          "published_at": "2026-03-10T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005647963&office_id=009&code=278470&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "027360",
+      "stock_name": "아주IB투자",
+      "market": "KOSDAQ",
+      "signal_date": "2026-03-11",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "스페이스X 나스닥 상장 추진 소식에 급등하여 긍정적 모멘텀 발생",
+        "total": 6
+      },
+      "themes": [
+        "우주항공"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 6130,
+      "stop_price": 5946,
+      "target_price": 6436,
+      "quantity": 679,
+      "position_size": 4162270,
+      "r_value": 250000.0,
+      "trading_value": 166980960930,
+      "change_pct": 19.26,
+      "foreign_5d": 509098,
+      "inst_5d": -4310,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "AI로 합병증 조기 발견… 아크, 200억원 투자 유치 [투자 ABC]",
+          "source": "서울경제",
+          "published_at": "2026-03-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0004597958&office_id=011&code=027360&page=1&sm="
+        },
+        {
+          "title": "스페이스X, 나스닥 상장 추진 소식에 아주IB투자 12% 급등",
+          "source": "머니투데이",
+          "published_at": "2026-03-11T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005328266&office_id=008&code=027360&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 3,
+    "C": 0
+  },
+  "by_market": {
+    "KOSDAQ": 2,
+    "KOSPI": 1
+  },
+  "processing_time_ms": 103557.25240707397,
+  "updated_at": "2026-03-11T16:11:37.262129"
+}

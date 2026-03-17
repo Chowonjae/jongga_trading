@@ -1,0 +1,216 @@
+{
+  "date": "2026-03-02",
+  "total_candidates": 3,
+  "filtered_count": 3,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "042700",
+      "stock_name": "한미반도체",
+      "market": "KOSPI",
+      "signal_date": "2026-03-02",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 3,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "반도체 ETF 수익률 상위권 장악 및 삼성전자, SK하이닉스와 함께 수혜를 받는다는 점에서 긍정적이다.",
+        "total": 9
+      },
+      "themes": [
+        "반도체",
+        "HBM"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 323500,
+      "stop_price": 313795,
+      "target_price": 339675,
+      "quantity": 12,
+      "position_size": 3882000,
+      "r_value": 250000.0,
+      "trading_value": 2162074724000,
+      "change_pct": 17.42,
+      "foreign_5d": 1756709,
+      "inst_5d": 737369,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "삼전닉스·한미반도체 '쌩큐'…반도체 ETF 수익률 상위권 싹쓸이",
+          "source": "연합뉴스",
+          "published_at": "2026-03-01T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015930759&office_id=001&code=042700&page=1&sm="
+        },
+        {
+          "title": "[마켓인사이트] 흔들리는 미국 반도체주…한국 증시 영향은",
+          "source": "연합뉴스",
+          "published_at": "2026-03-01T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015930745&office_id=001&code=042700&page=1&sm="
+        },
+        {
+          "title": "'반도체 투톱' 질주에'…ETF 수익률 상위권 장악",
+          "source": "한국경제TV",
+          "published_at": "2026-03-01T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001243456&office_id=215&code=042700&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "051910",
+      "stock_name": "LG화학",
+      "market": "KOSPI",
+      "signal_date": "2026-03-02",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "LG화학 관련 직접적인 호재성 뉴스는 없으나, 석유화학 판도 변화 가능성 언급이 있어 중립적인 긍정 신호로 해석.",
+        "total": 6
+      },
+      "themes": [
+        "석유화학"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 417500,
+      "stop_price": 404975,
+      "target_price": 438375,
+      "quantity": 9,
+      "position_size": 3757500,
+      "r_value": 250000.0,
+      "trading_value": 475125437500,
+      "change_pct": 7.05,
+      "foreign_5d": 662903,
+      "inst_5d": 340020,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[마켓인사이트] 흔들리는 미국 반도체주…한국 증시 영향은",
+          "source": "연합뉴스",
+          "published_at": "2026-03-01T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015930745&office_id=001&code=051910&page=1&sm="
+        },
+        {
+          "title": "[르포] 서산 산업위기 선제대응지역 지정 6개월…\"나아진 게 없어요\"",
+          "source": "연합뉴스",
+          "published_at": "2026-03-01T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0015930682&office_id=001&code=051910&page=1&sm="
+        },
+        {
+          "title": "\"쓰레기의 대반전\"…정유·석화 판 흔드는 게임체인저 [김리안의 에네.....",
+          "source": "한국경제",
+          "published_at": "2026-03-02T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005256892&office_id=015&code=051910&page=1&sm="
+        }
+      ]
+    },
+    {
+      "id": null,
+      "stock_code": "178320",
+      "stock_name": "서진시스템",
+      "market": "KOSDAQ",
+      "signal_date": "2026-03-02",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "SK온의 ESS 사업 재편에 따른 간접적 수혜 기대감",
+        "total": 6
+      },
+      "themes": [
+        "ESS",
+        "2차전지"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 47550,
+      "stop_price": 46123,
+      "target_price": 49927,
+      "quantity": 87,
+      "position_size": 4136850,
+      "r_value": 250000.0,
+      "trading_value": 416710511400,
+      "change_pct": 21.61,
+      "foreign_5d": 1398390,
+      "inst_5d": 534313,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "[진퇴양난 SK온]⑤ 매각 아닌 '재편'…ESS로 두 번째 승부수",
+          "source": "블로터",
+          "published_at": "2026-03-02T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0000080099&office_id=293&code=178320&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 3,
+    "C": 0
+  },
+  "by_market": {
+    "KOSPI": 2,
+    "KOSDAQ": 1
+  },
+  "processing_time_ms": 56048.32315444946,
+  "updated_at": "2026-03-02T16:10:37.617092"
+}

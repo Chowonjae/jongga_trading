@@ -1,0 +1,76 @@
+{
+  "date": "2026-03-08",
+  "total_candidates": 1,
+  "filtered_count": 1,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "078600",
+      "stock_name": "대주전자재료",
+      "market": "KOSDAQ",
+      "signal_date": "2026-03-08",
+      "grade": "B",
+      "score": {
+        "news": 1,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 2,
+        "llm_reason": "인터배터리 전시회 참가 소식으로 실리콘 음극재 기술 홍보 및 잠재적 수주 기대감이 있으나, 구체적인 계약이나 실적 개선으로 이어질지는 불확실함",
+        "total": 6
+      },
+      "themes": [
+        "2차전지",
+        "실리콘 음극재"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 118800,
+      "stop_price": 115236,
+      "target_price": 124740,
+      "quantity": 35,
+      "position_size": 4158000,
+      "r_value": 250000.0,
+      "trading_value": 239123966400,
+      "change_pct": 23.24,
+      "foreign_5d": 246605,
+      "inst_5d": 633248,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "대주전자재료, '인터배터리 2026'에서 실리콘 음극재 등 전시",
+          "source": "전자신문",
+          "published_at": "2026-03-08T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0003405222&office_id=030&code=078600&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 1,
+    "C": 0
+  },
+  "by_market": {
+    "KOSDAQ": 1
+  },
+  "processing_time_ms": 60639.9621963501,
+  "updated_at": "2026-03-08T16:11:45.769384"
+}

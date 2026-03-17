@@ -1,0 +1,88 @@
+{
+  "date": "2026-03-09",
+  "total_candidates": 1,
+  "filtered_count": 1,
+  "signals": [
+    {
+      "id": null,
+      "stock_code": "263750",
+      "stock_name": "펄어비스",
+      "market": "KOSDAQ",
+      "signal_date": "2026-03-09",
+      "grade": "B",
+      "score": {
+        "news": 2,
+        "volume": 1,
+        "chart": 2,
+        "candle": 0,
+        "consolidation": 0,
+        "supply": 1,
+        "llm_reason": "신작 '붉은사막' 출시 기대감에 52주 신고가 경신. 다만, Perplexity 실시간 검색 결과 및 다른 구체적인 정보가 없어 2점으로 평가.",
+        "total": 6
+      },
+      "themes": [
+        "게임",
+        "신작 기대감"
+      ],
+      "checklist": {
+        "mandatory": {
+          "news": true,
+          "volume": true
+        },
+        "optional": {
+          "chart": true,
+          "candle": false,
+          "consolidation": false,
+          "supply": true
+        },
+        "negative": {
+          "negative_news": false,
+          "upper_wick_long": false,
+          "volume_suspicious": false
+        }
+      },
+      "entry_price": 66100,
+      "stop_price": 64117,
+      "target_price": 69405,
+      "quantity": 63,
+      "position_size": 4164300,
+      "r_value": 250000.0,
+      "trading_value": 133475597800,
+      "change_pct": 12.41,
+      "foreign_5d": -391038,
+      "inst_5d": 717606,
+      "status": "PENDING",
+      "news_items": [
+        {
+          "title": "펄어비스, 신작 ‘붉은사막’ 출시 앞두고 52주 신고가 경신",
+          "source": "매일경제",
+          "published_at": "2026-03-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005647389&office_id=009&code=263750&page=1&sm="
+        },
+        {
+          "title": "외국인 3조 던질 때, 개인 4조 샀다…코스피 5.9% ↓",
+          "source": "한국경제TV",
+          "published_at": "2026-03-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0001244438&office_id=215&code=263750&page=1&sm="
+        },
+        {
+          "title": "출시 임박 코스닥 액티브 ETF...\"코스닥150 쏠림 현상 완화 기대...",
+          "source": "머니투데이",
+          "published_at": "2026-03-09T00:00:00",
+          "url": "https://finance.naver.com/item/news_read.naver?article_id=0005327262&office_id=008&code=263750&page=1&sm="
+        }
+      ]
+    }
+  ],
+  "by_grade": {
+    "S": 0,
+    "A": 0,
+    "B": 1,
+    "C": 0
+  },
+  "by_market": {
+    "KOSDAQ": 1
+  },
+  "processing_time_ms": 55588.04225921631,
+  "updated_at": "2026-03-09T16:10:48.476922"
+}
